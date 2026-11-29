@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-28T17:43:13.105864+00:00",
+  "checked_at_utc": "2026-11-29T18:06:31.964884+00:00",
   "device": {
     "android_version": 13,
     "architecture": "arm64-v8a",
@@ -9039,6 +9039,48 @@
       "error": null,
       "releases": [
         {
+          "tag": "v19-(1405-9-7)",
+          "title": "v19-(1405-9-7)",
+          "published_at": "2026-11-29T07:24:59Z",
+          "prerelease": false,
+          "url": "https://github.com/GFW-knocker/MahsaNG/releases/tag/v19-(1405-9-7)",
+          "notes": "- update Mahsa-Core to v26.11.25\r\n- new creative protocols to break the Islamic regime's firewall (lots of technical improvement, we can't explain here)\r\n- ability to share/import/export of json config via link (only outbound of json, other parts removed for security reason)\r\n- ability to share/import/export of chained config via link\r\n- ability to select multiple config and export/delete at once (long press on share button)\r\n- ability to test configs with real UL/DL (long press on test button)\r\n- ability to scan ip with given config with UP/DL test (ip scanner with config)\r\n- ability to search for configs by pulling down config list\r\n- ability to move config to other subscription\r\n- ability to update internal warp/masque key (long press on update button)\r\n- ability to save full json config to file (without storage permission, use OS file manager)\r\n- better psiphon connectivity power\r\n\r\nUI:\r\n- app icon refined\r\n- huge improvement on app design (chain utility, psiphon settings, all internal pages ...)\r\n- ability to find \"current config\" by holding the \"M\" button.\r\n- ability to sort subscription (hold and drag an item in sub menu)\r\n\r\nminor fixes:\r\n- fix a bug when two fast consecutive tap on \"M\" button make vpn not start.\r\n- fix self signed hy2 not connect when link lacks the allow insecure\r\n- fix ping status cleared when status bar touched\r\n- change psiphon notification icon from v to p (change to m when connected)",
+          "arm64_apks": [
+            {
+              "name": "MahsaNG_19_arm64-v8a.apk",
+              "url": "https://github.com/GFW-knocker/MahsaNG/releases/download/v19-%281405-9-7%29/MahsaNG_19_arm64-v8a.apk",
+              "size": 66816307
+            }
+          ],
+          "assets": [
+            {
+              "name": "MahsaNG_19_arm64-v8a.apk",
+              "url": "https://github.com/GFW-knocker/MahsaNG/releases/download/v19-%281405-9-7%29/MahsaNG_19_arm64-v8a.apk",
+              "size": 66816307
+            },
+            {
+              "name": "MahsaNG_19_armeabi-v7a.apk",
+              "url": "https://github.com/GFW-knocker/MahsaNG/releases/download/v19-%281405-9-7%29/MahsaNG_19_armeabi-v7a.apk",
+              "size": 68205502
+            },
+            {
+              "name": "MahsaNG_19_universal.apk",
+              "url": "https://github.com/GFW-knocker/MahsaNG/releases/download/v19-%281405-9-7%29/MahsaNG_19_universal.apk",
+              "size": 185236414
+            },
+            {
+              "name": "MahsaNG_19_x86.apk",
+              "url": "https://github.com/GFW-knocker/MahsaNG/releases/download/v19-%281405-9-7%29/MahsaNG_19_x86.apk",
+              "size": 71669654
+            },
+            {
+              "name": "MahsaNG_19_x86_64.apk",
+              "url": "https://github.com/GFW-knocker/MahsaNG/releases/download/v19-%281405-9-7%29/MahsaNG_19_x86_64.apk",
+              "size": 70224288
+            }
+          ]
+        },
+        {
           "tag": "v18-(1405-7-10)",
           "title": "v18-(1405-7-10)",
           "published_at": "2026-10-02T06:52:13Z",
@@ -10322,6 +10364,14 @@
       "url": "https://github.com/KaringX/karing/releases/tag/v1.2.27.3001",
       "first_seen": "2026-11-27T19:08:01.546439+00:00",
       "prerelease": true
+    },
+    {
+      "app": "MahsaNG",
+      "repo": "GFW-knocker/MahsaNG",
+      "tag": "v19-(1405-9-7)",
+      "url": "https://github.com/GFW-knocker/MahsaNG/releases/tag/v19-(1405-9-7)",
+      "first_seen": "2026-11-29T18:06:31.964859+00:00",
+      "prerelease": false
     }
   ]
 }

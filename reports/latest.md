@@ -1,6 +1,6 @@
 # گزارش پایش نسخه‌ها
 
-آخرین بررسی (UTC): 2026-11-28T17:43:13.105864+00:00
+آخرین بررسی (UTC): 2026-11-29T18:06:31.964884+00:00
 
 > فقط داده‌های رسمی GitHub گزارش می‌شود؛ این ابزار درباره نصب یا ارتقا توصیه نمی‌کند.
 
@@ -780,6 +780,39 @@ Everything since v1.8.6 in one release — the 1.8.7 / 1.8.71 / 1.8.75 rounds pl
 
 
 ## MahsaNG — `GFW-knocker/MahsaNG`
+### v19-(1405-9-7) (Stable)
+- Tag: `v19-(1405-9-7)`
+- تاریخ انتشار: 2026-11-29T07:24:59Z
+- صفحه رسمی: https://github.com/GFW-knocker/MahsaNG/releases/tag/v19-(1405-9-7)
+- APKهای ARM64:
+  - [MahsaNG_19_arm64-v8a.apk](https://github.com/GFW-knocker/MahsaNG/releases/download/v19-%281405-9-7%29/MahsaNG_19_arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+- update Mahsa-Core to v26.11.25
+- new creative protocols to break the Islamic regime's firewall (lots of technical improvement, we can't explain here)
+- ability to share/import/export of json config via link (only outbound of json, other parts removed for security reason)
+- ability to share/import/export of chained config via link
+- ability to select multiple config and export/delete at once (long press on share button)
+- ability to test configs with real UL/DL (long press on test button)
+- ability to scan ip with given config with UP/DL test (ip scanner with config)
+- ability to search for configs by pulling down config list
+- ability to move config to other subscription
+- ability to update internal warp/masque key (long press on update button)
+- ability to save full json config to file (without storage permission, use OS file manager)
+- better psiphon connectivity power
+
+UI:
+- app icon refined
+- huge improvement on app design (chain utility, psiphon settings, all internal pages ...)
+- ability to find "current config" by holding the "M" button.
+- ability to sort subscription (hold and drag an item in sub menu)
+
+minor fixes:
+- fix a bug when two fast consecutive tap on "M" button make vpn not start.
+- fix self signed hy2 not connect when link lacks the allow insecure
+- fix ping status cleared when status bar touched
+- change psiphon notification icon from v to p (change to m when connected)
+
 ### v18-(1405-7-10) (Stable)
 - Tag: `v18-(1405-7-10)`
 - تاریخ انتشار: 2026-10-02T06:52:13Z
@@ -902,28 +935,6 @@ menu UI improved
 
 
 
-### v15-(1405-1-22) (Stable)
-- Tag: `v15-(1405-1-22)`
-- تاریخ انتشار: 2026-04-12T00:09:40Z
-- صفحه رسمی: https://github.com/GFW-knocker/MahsaNG/releases/tag/v15-(1405-1-22)
-- APKهای ARM64:
-  - [MahsaNG_15_arm64-v8a.apk](https://github.com/GFW-knocker/MahsaNG/releases/download/v15-%281405-1-22%29/MahsaNG_15_arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-- update mahsa-core to v26.3.31
-- add Dnstt & xdns support
-- add Psiphon + Conduit support (thanks to [Samim](https://x.com/pawntopromotion) for adding psiphon core)
-- ability to select country for psiphon
-- ability to run psiphon alone or chain after some v2ray config (using F menu)
-- add DNS-scanner tool
-- much improvement for navigation on TV 
-- add speed test in main screen
-- add dns-backup configs in EMS menu
-- ability to update sub through vpn
-- ability to limit dnstt configs to telegram or github
-- adoption for android edge-to-edge aand 16KB device
-
-
 ## موارد در انتظار تأیید کاربر
 
 - BPB VPN — `v1.3.0` — Stable — https://github.com/bia-pain-bache/BPB-VPN/releases/tag/v1.3.0
@@ -987,5 +998,6 @@ menu UI improved
 - BPB VPN — `v1.3.2` — Stable — https://github.com/bia-pain-bache/BPB-VPN/releases/tag/v1.3.2
 - BPB VPN — `v1.3.1` — Pre-release — https://github.com/bia-pain-bache/BPB-VPN/releases/tag/v1.3.1
 - Karing — `v1.2.27.3001` — Pre-release — https://github.com/KaringX/karing/releases/tag/v1.2.27.3001
+- MahsaNG — `v19-(1405-9-7)` — Stable — https://github.com/GFW-knocker/MahsaNG/releases/tag/v19-(1405-9-7)
 
 برای ثبت آگاهی، پس از اعلام کاربر «متوجه شدم»، مورد مربوط باید از `state/pending_ack.json` حذف شود. تا پیش از آن، موارد pending در گزارش‌های بعدی تکرار می‌شوند.

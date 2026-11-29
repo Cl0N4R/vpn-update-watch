@@ -486,5 +486,13 @@
     "url": "https://github.com/KaringX/karing/releases/tag/v1.2.27.3001",
     "first_seen": "2026-11-27T19:08:01.546439+00:00",
     "prerelease": true
+  },
+  "GFW-knocker/MahsaNG@v19-(1405-9-7)": {
+    "app": "MahsaNG",
+    "repo": "GFW-knocker/MahsaNG",
+    "tag": "v19-(1405-9-7)",
+    "url": "https://github.com/GFW-knocker/MahsaNG/releases/tag/v19-(1405-9-7)",
+    "first_seen": "2026-11-29T18:06:31.964859+00:00",
+    "prerelease": false
   }
 }
