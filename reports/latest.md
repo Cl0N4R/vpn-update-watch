@@ -1,6 +1,6 @@
 # گزارش پایش نسخه‌ها
 
-آخرین بررسی (UTC): 2026-11-29T18:06:31.964884+00:00
+آخرین بررسی (UTC): 2026-11-30T22:50:31.323291+00:00
 
 > فقط داده‌های رسمی GitHub گزارش می‌شود؛ این ابزار درباره نصب یا ارتقا توصیه نمی‌کند.
 
@@ -216,6 +216,24 @@ The Remote DNS only accepts IPv4 and IPv6 now to boost up performance specially 
 .
 
 ## Karing — `KaringX/karing`
+### v1.2.27.3002 (Pre-release)
+- Tag: `v1.2.27.3002`
+- تاریخ انتشار: 2026-11-30T07:47:01Z
+- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.27.3002
+- APKهای ARM64:
+  - [karing_1.2.27.3002_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.27.3002/karing_1.2.27.3002_android_arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+1. Update core.
+2. Added a global toggle:TLS- "Remove Reality-X25519MLKEM768" (enabled by default). If your server requires a version >= v26.9.8, please disable this toggle manually. #2154
+3. Changed the default setting for "Prioritize using DNS specified in the configuration for domain resolution" to "enabled." #2158
+4. iOS: Fixed an issue where the app would fail to open the configuration import screen when triggered via `karing://install-config?url=https://xxx.com` while the app was not already running.
+5. Core: Failures in `powerListener` startup no longer block the application startup process. #2163
+6. Addressed an issue where database files could exceed size limits due to statistics logging. #2151
+
+
+iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
+
 ### v1.2.27.3001 (Pre-release)
 - Tag: `v1.2.27.3001`
 - تاریخ انتشار: 2026-11-27T10:29:29Z
@@ -274,22 +292,6 @@ iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/k
 3. Linux: Fixed an issue where the tray menu would not appear #2082
 4. Android: Fixed an exception in `WidgetsAppState._onUnknownRoute`
 5. Added compatibility for `extra=null` in VLESS #2115
-
-iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
-
-### v1.2.26.2932 (Stable)
-- Tag: `v1.2.26.2932`
-- تاریخ انتشار: 2026-11-16T03:42:41Z
-- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.26.2932
-- APKهای ARM64:
-  - [karing_1.2.26.2932_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.26.2932/karing_1.2.26.2932_android_arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-1. Core: Log improvements #2103
-2. Windows: Crash information is no longer collected for `KaringService` when launched by third-party applications.
-3. Recompiled the core to address potential false-positive detections by certain antivirus software #2109 #2100
-4. Fixed an issue where editing WireGuard (WG) configurations could trigger an exception. #2101
-5. Windows: Added a new system environment variable, `ENABLE_IMPELLER`, to enable the Flutter Impeller engine (set `ENABLE_IMPELLER` to 1). Users experiencing a black screen on Windows may try adding this environment variable #2099 #2106
 
 iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
 
@@ -999,5 +1001,6 @@ menu UI improved
 - BPB VPN — `v1.3.1` — Pre-release — https://github.com/bia-pain-bache/BPB-VPN/releases/tag/v1.3.1
 - Karing — `v1.2.27.3001` — Pre-release — https://github.com/KaringX/karing/releases/tag/v1.2.27.3001
 - MahsaNG — `v19-(1405-9-7)` — Stable — https://github.com/GFW-knocker/MahsaNG/releases/tag/v19-(1405-9-7)
+- Karing — `v1.2.27.3002` — Pre-release — https://github.com/KaringX/karing/releases/tag/v1.2.27.3002
 
 برای ثبت آگاهی، پس از اعلام کاربر «متوجه شدم»، مورد مربوط باید از `state/pending_ack.json` حذف شود. تا پیش از آن، موارد pending در گزارش‌های بعدی تکرار می‌شوند.
