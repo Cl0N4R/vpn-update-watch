@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-30T22:50:31.323291+00:00",
+  "checked_at_utc": "2026-12-02T07:10:41.676854+00:00",
   "device": {
     "android_version": 13,
     "architecture": "arm64-v8a",
@@ -356,6 +356,133 @@
       "installed_version": "2.3.12-P66",
       "error": null,
       "releases": [
+        {
+          "tag": "2.4.3-P77",
+          "title": "PattNG v2.4.3-P77",
+          "published_at": "2026-12-01T20:17:08Z",
+          "prerelease": false,
+          "url": "https://github.com/patterniha/PattNG/releases/tag/2.4.3-P77",
+          "notes": ".",
+          "arm64_apks": [
+            {
+              "name": "PattNG_2.4.3-P77_arm64-v8a.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.3-P77/PattNG_2.4.3-P77_arm64-v8a.apk",
+              "size": 81263043
+            },
+            {
+              "name": "PattNG_fdroid_2.4.3-P77_arm64-v8a.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.3-P77/PattNG_fdroid_2.4.3-P77_arm64-v8a.apk",
+              "size": 81262139
+            }
+          ],
+          "assets": [
+            {
+              "name": "PattNG-public-key.asc",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.3-P77/PattNG-public-key.asc",
+              "size": 1688
+            },
+            {
+              "name": "PattNG_2.4.3-P77_arm64-v8a.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.3-P77/PattNG_2.4.3-P77_arm64-v8a.apk",
+              "size": 81263043
+            },
+            {
+              "name": "PattNG_2.4.3-P77_arm64-v8a.apk.sig",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.3-P77/PattNG_2.4.3-P77_arm64-v8a.apk.sig",
+              "size": 566
+            },
+            {
+              "name": "PattNG_2.4.3-P77_armeabi-v7a.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.3-P77/PattNG_2.4.3-P77_armeabi-v7a.apk",
+              "size": 81846207
+            },
+            {
+              "name": "PattNG_2.4.3-P77_armeabi-v7a.apk.sig",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.3-P77/PattNG_2.4.3-P77_armeabi-v7a.apk.sig",
+              "size": 566
+            },
+            {
+              "name": "PattNG_2.4.3-P77_universal.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.3-P77/PattNG_2.4.3-P77_universal.apk",
+              "size": 167479891
+            },
+            {
+              "name": "PattNG_2.4.3-P77_universal.apk.sig",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.3-P77/PattNG_2.4.3-P77_universal.apk.sig",
+              "size": 566
+            },
+            {
+              "name": "PattNG_2.4.3-P77_x86.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.3-P77/PattNG_2.4.3-P77_x86.apk",
+              "size": 60927314
+            },
+            {
+              "name": "PattNG_2.4.3-P77_x86.apk.sig",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.3-P77/PattNG_2.4.3-P77_x86.apk.sig",
+              "size": 566
+            },
+            {
+              "name": "PattNG_2.4.3-P77_x86_64.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.3-P77/PattNG_2.4.3-P77_x86_64.apk",
+              "size": 84844217
+            },
+            {
+              "name": "PattNG_2.4.3-P77_x86_64.apk.sig",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.3-P77/PattNG_2.4.3-P77_x86_64.apk.sig",
+              "size": 566
+            },
+            {
+              "name": "PattNG_fdroid_2.4.3-P77_arm64-v8a.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.3-P77/PattNG_fdroid_2.4.3-P77_arm64-v8a.apk",
+              "size": 81262139
+            },
+            {
+              "name": "PattNG_fdroid_2.4.3-P77_arm64-v8a.apk.sig",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.3-P77/PattNG_fdroid_2.4.3-P77_arm64-v8a.apk.sig",
+              "size": 566
+            },
+            {
+              "name": "PattNG_fdroid_2.4.3-P77_armeabi-v7a.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.3-P77/PattNG_fdroid_2.4.3-P77_armeabi-v7a.apk",
+              "size": 81845303
+            },
+            {
+              "name": "PattNG_fdroid_2.4.3-P77_armeabi-v7a.apk.sig",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.3-P77/PattNG_fdroid_2.4.3-P77_armeabi-v7a.apk.sig",
+              "size": 566
+            },
+            {
+              "name": "PattNG_fdroid_2.4.3-P77_universal.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.3-P77/PattNG_fdroid_2.4.3-P77_universal.apk",
+              "size": 167478987
+            },
+            {
+              "name": "PattNG_fdroid_2.4.3-P77_universal.apk.sig",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.3-P77/PattNG_fdroid_2.4.3-P77_universal.apk.sig",
+              "size": 566
+            },
+            {
+              "name": "PattNG_fdroid_2.4.3-P77_x86.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.3-P77/PattNG_fdroid_2.4.3-P77_x86.apk",
+              "size": 60926410
+            },
+            {
+              "name": "PattNG_fdroid_2.4.3-P77_x86.apk.sig",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.3-P77/PattNG_fdroid_2.4.3-P77_x86.apk.sig",
+              "size": 566
+            },
+            {
+              "name": "PattNG_fdroid_2.4.3-P77_x86_64.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.3-P77/PattNG_fdroid_2.4.3-P77_x86_64.apk",
+              "size": 84843317
+            },
+            {
+              "name": "PattNG_fdroid_2.4.3-P77_x86_64.apk.sig",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.3-P77/PattNG_fdroid_2.4.3-P77_x86_64.apk.sig",
+              "size": 566
+            }
+          ]
+        },
         {
           "tag": "2.4.1-P76",
           "title": "PattNG v2.4.1-P76",
@@ -2743,128 +2870,6 @@
               "size": 566
             }
           ]
-        },
-        {
-          "tag": "2.3.9-P53",
-          "title": "PattNG v2.3.9-P53",
-          "published_at": "2026-09-24T21:48:23Z",
-          "prerelease": false,
-          "url": "https://github.com/patterniha/PattNG/releases/tag/2.3.9-P53",
-          "notes": ".",
-          "arm64_apks": [
-            {
-              "name": "PattNG_2.3.9-P53-fdroid_arm64-v8a.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.9-P53/PattNG_2.3.9-P53-fdroid_arm64-v8a.apk",
-              "size": 55051101
-            },
-            {
-              "name": "PattNG_2.3.9-P53_arm64-v8a.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.9-P53/PattNG_2.3.9-P53_arm64-v8a.apk",
-              "size": 55051129
-            }
-          ],
-          "assets": [
-            {
-              "name": "PattNG_2.3.9-P53-fdroid_arm64-v8a.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.9-P53/PattNG_2.3.9-P53-fdroid_arm64-v8a.apk",
-              "size": 55051101
-            },
-            {
-              "name": "PattNG_2.3.9-P53-fdroid_arm64-v8a.apk.sig",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.9-P53/PattNG_2.3.9-P53-fdroid_arm64-v8a.apk.sig",
-              "size": 566
-            },
-            {
-              "name": "PattNG_2.3.9-P53-fdroid_armeabi-v7a.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.9-P53/PattNG_2.3.9-P53-fdroid_armeabi-v7a.apk",
-              "size": 55146721
-            },
-            {
-              "name": "PattNG_2.3.9-P53-fdroid_armeabi-v7a.apk.sig",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.9-P53/PattNG_2.3.9-P53-fdroid_armeabi-v7a.apk.sig",
-              "size": 566
-            },
-            {
-              "name": "PattNG_2.3.9-P53-fdroid_universal.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.9-P53/PattNG_2.3.9-P53-fdroid_universal.apk",
-              "size": 142072469
-            },
-            {
-              "name": "PattNG_2.3.9-P53-fdroid_universal.apk.sig",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.9-P53/PattNG_2.3.9-P53-fdroid_universal.apk.sig",
-              "size": 566
-            },
-            {
-              "name": "PattNG_2.3.9-P53-fdroid_x86.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.9-P53/PattNG_2.3.9-P53-fdroid_x86.apk",
-              "size": 34552764
-            },
-            {
-              "name": "PattNG_2.3.9-P53-fdroid_x86.apk.sig",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.9-P53/PattNG_2.3.9-P53-fdroid_x86.apk.sig",
-              "size": 566
-            },
-            {
-              "name": "PattNG_2.3.9-P53-fdroid_x86_64.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.9-P53/PattNG_2.3.9-P53-fdroid_x86_64.apk",
-              "size": 58308291
-            },
-            {
-              "name": "PattNG_2.3.9-P53-fdroid_x86_64.apk.sig",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.9-P53/PattNG_2.3.9-P53-fdroid_x86_64.apk.sig",
-              "size": 566
-            },
-            {
-              "name": "PattNG_2.3.9-P53_arm64-v8a.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.9-P53/PattNG_2.3.9-P53_arm64-v8a.apk",
-              "size": 55051129
-            },
-            {
-              "name": "PattNG_2.3.9-P53_arm64-v8a.apk.sig",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.9-P53/PattNG_2.3.9-P53_arm64-v8a.apk.sig",
-              "size": 566
-            },
-            {
-              "name": "PattNG_2.3.9-P53_armeabi-v7a.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.9-P53/PattNG_2.3.9-P53_armeabi-v7a.apk",
-              "size": 55146749
-            },
-            {
-              "name": "PattNG_2.3.9-P53_armeabi-v7a.apk.sig",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.9-P53/PattNG_2.3.9-P53_armeabi-v7a.apk.sig",
-              "size": 566
-            },
-            {
-              "name": "PattNG_2.3.9-P53_universal.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.9-P53/PattNG_2.3.9-P53_universal.apk",
-              "size": 142072501
-            },
-            {
-              "name": "PattNG_2.3.9-P53_universal.apk.sig",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.9-P53/PattNG_2.3.9-P53_universal.apk.sig",
-              "size": 566
-            },
-            {
-              "name": "PattNG_2.3.9-P53_x86.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.9-P53/PattNG_2.3.9-P53_x86.apk",
-              "size": 34552792
-            },
-            {
-              "name": "PattNG_2.3.9-P53_x86.apk.sig",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.9-P53/PattNG_2.3.9-P53_x86.apk.sig",
-              "size": 566
-            },
-            {
-              "name": "PattNG_2.3.9-P53_x86_64.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.9-P53/PattNG_2.3.9-P53_x86_64.apk",
-              "size": 58308319
-            },
-            {
-              "name": "PattNG_2.3.9-P53_x86_64.apk.sig",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.9-P53/PattNG_2.3.9-P53_x86_64.apk.sig",
-              "size": 566
-            }
-          ]
         }
       ]
     },
@@ -2874,6 +2879,140 @@
       "installed_version": "1.2.21 (2407)",
       "error": null,
       "releases": [
+        {
+          "tag": "v1.2.27.3004",
+          "title": "v1.2.27.3004",
+          "published_at": "2026-12-02T04:50:43Z",
+          "prerelease": true,
+          "url": "https://github.com/KaringX/karing/releases/tag/v1.2.27.3004",
+          "notes": "1. Fixed a panic caused by core logging #2170\r\n2. Improved certain text layouts\r\n\r\niOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552",
+          "arm64_apks": [
+            {
+              "name": "karing_1.2.27.3004_android_arm64-v8a.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3004/karing_1.2.27.3004_android_arm64-v8a.apk",
+              "size": 61562316
+            }
+          ],
+          "assets": [
+            {
+              "name": "karing_1.2.27.3004_android_arm.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3004/karing_1.2.27.3004_android_arm.apk",
+              "size": 108025424
+            },
+            {
+              "name": "karing_1.2.27.3004_android_arm64-v8a.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3004/karing_1.2.27.3004_android_arm64-v8a.apk",
+              "size": 61562316
+            },
+            {
+              "name": "karing_1.2.27.3004_android_armeabi-v7a.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3004/karing_1.2.27.3004_android_armeabi-v7a.apk",
+              "size": 61990274
+            },
+            {
+              "name": "karing_1.2.27.3004_windows_x64.exe",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3004/karing_1.2.27.3004_windows_x64.exe",
+              "size": 52372627
+            },
+            {
+              "name": "karing_1.2.27.3004_windows_x64.zip",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3004/karing_1.2.27.3004_windows_x64.zip",
+              "size": 75504667
+            },
+            {
+              "name": "karing_1.2.27.3004_macos_universal.pkg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3004/karing_1.2.27.3004_macos_universal.pkg",
+              "size": 122083200
+            },
+            {
+              "name": "karing_1.2.27.3004_macos_universal.dmg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3004/karing_1.2.27.3004_macos_universal.dmg",
+              "size": 121295249
+            },
+            {
+              "name": "karing_1.2.27.3004_linux_amd64.deb",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3004/karing_1.2.27.3004_linux_amd64.deb",
+              "size": 50934678
+            },
+            {
+              "name": "karing_1.2.27.3004_linux_amd64.rpm",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3004/karing_1.2.27.3004_linux_amd64.rpm",
+              "size": 62863581
+            },
+            {
+              "name": "karing_1.2.27.3004_linux_amd64.AppImage",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3004/karing_1.2.27.3004_linux_amd64.AppImage",
+              "size": 73652728
+            }
+          ]
+        },
+        {
+          "tag": "v1.2.27.3003",
+          "title": "v1.2.27.3003",
+          "published_at": "2026-12-01T05:49:49Z",
+          "prerelease": true,
+          "url": "https://github.com/KaringX/karing/releases/tag/v1.2.27.3003",
+          "notes": "1. Removed `RealityX25519MLKEM768` from the global TLS settings; it can now be configured individually for each profile. #2154\r\n2. Fixed an issue where the \"Prioritize using the profile's own DNS for domain resolution\" option was disabled by default when adding a profile. #2158\r\n3. Added support for profile announcements. #2159\r\n4. Fixed an issue with the incorrect conversion of certain fields in `xhttp`. #1924\r\n5. iOS/Android: Forced the `system` setting to `false` for `wireguard`, `masque`, `openvpnClient`, and `openconnect` (as `true` requires elevated privileges). #2160\r\n6. When saving a Tailscale auth key, the application can now generate Tailscale configuration details and automatically add routing/splitting rules upon connection.\r\n\r\n\r\niOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552",
+          "arm64_apks": [
+            {
+              "name": "karing_1.2.27.3003_android_arm64-v8a.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3003/karing_1.2.27.3003_android_arm64-v8a.apk",
+              "size": 61558392
+            }
+          ],
+          "assets": [
+            {
+              "name": "karing_1.2.27.3003_windows_x64.exe",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3003/karing_1.2.27.3003_windows_x64.exe",
+              "size": 52372109
+            },
+            {
+              "name": "karing_1.2.27.3003_android_arm.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3003/karing_1.2.27.3003_android_arm.apk",
+              "size": 108020612
+            },
+            {
+              "name": "karing_1.2.27.3003_android_arm64-v8a.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3003/karing_1.2.27.3003_android_arm64-v8a.apk",
+              "size": 61558392
+            },
+            {
+              "name": "karing_1.2.27.3003_android_armeabi-v7a.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3003/karing_1.2.27.3003_android_armeabi-v7a.apk",
+              "size": 61986018
+            },
+            {
+              "name": "karing_1.2.27.3003_windows_x64.zip",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3003/karing_1.2.27.3003_windows_x64.zip",
+              "size": 75505032
+            },
+            {
+              "name": "karing_1.2.27.3003_macos_universal.dmg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3003/karing_1.2.27.3003_macos_universal.dmg",
+              "size": 119026999
+            },
+            {
+              "name": "karing_1.2.27.3003_macos_universal.pkg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3003/karing_1.2.27.3003_macos_universal.pkg",
+              "size": 119819239
+            },
+            {
+              "name": "karing_1.2.27.3003_linux_amd64.deb",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3003/karing_1.2.27.3003_linux_amd64.deb",
+              "size": 50697656
+            },
+            {
+              "name": "karing_1.2.27.3003_linux_amd64.rpm",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3003/karing_1.2.27.3003_linux_amd64.rpm",
+              "size": 62570195
+            },
+            {
+              "name": "karing_1.2.27.3003_linux_amd64.AppImage",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3003/karing_1.2.27.3003_linux_amd64.AppImage",
+              "size": 73378296
+            }
+          ]
+        },
         {
           "tag": "v1.2.27.3002",
           "title": "v1.2.27.3002",
@@ -4002,140 +4141,6 @@
               "size": 118344602
             }
           ]
-        },
-        {
-          "tag": "v1.2.26.2918",
-          "title": "v1.2.26.2918",
-          "published_at": "2026-10-30T02:44:37Z",
-          "prerelease": true,
-          "url": "https://github.com/KaringX/karing/releases/tag/v1.2.26.2918",
-          "notes": "1. Fixed an issue where incorrect configuration parameters for HY2, OpenConnect, or WireGuard could cause connection failures.\r\n2. Removed some obsolete code.\r\n3. Android: Fixed an initialization error that occurred upon the first launch in TV mode.\r\n\r\niOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552",
-          "arm64_apks": [
-            {
-              "name": "karing_1.2.26.2918_android_arm64-v8a.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2918/karing_1.2.26.2918_android_arm64-v8a.apk",
-              "size": 59886402
-            }
-          ],
-          "assets": [
-            {
-              "name": "karing_1.2.26.2918_macos_universal.dmg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2918/karing_1.2.26.2918_macos_universal.dmg",
-              "size": 115401630
-            },
-            {
-              "name": "karing_1.2.26.2918_macos_universal.pkg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2918/karing_1.2.26.2918_macos_universal.pkg",
-              "size": 116166385
-            },
-            {
-              "name": "karing_1.2.26.2918_windows_x64.exe",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2918/karing_1.2.26.2918_windows_x64.exe",
-              "size": 51761388
-            },
-            {
-              "name": "karing_1.2.26.2918_windows_x64.zip",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2918/karing_1.2.26.2918_windows_x64.zip",
-              "size": 74587422
-            },
-            {
-              "name": "karing_1.2.26.2918_linux_amd64.deb",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2918/karing_1.2.26.2918_linux_amd64.deb",
-              "size": 50160904
-            },
-            {
-              "name": "karing_1.2.26.2918_linux_amd64.AppImage",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2918/karing_1.2.26.2918_linux_amd64.AppImage",
-              "size": 72841720
-            },
-            {
-              "name": "karing_1.2.26.2918_linux_amd64.rpm",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2918/karing_1.2.26.2918_linux_amd64.rpm",
-              "size": 61851029
-            },
-            {
-              "name": "karing_1.2.26.2918_android_arm.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2918/karing_1.2.26.2918_android_arm.apk",
-              "size": 104590944
-            },
-            {
-              "name": "karing_1.2.26.2918_android_arm64-v8a.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2918/karing_1.2.26.2918_android_arm64-v8a.apk",
-              "size": 59886402
-            },
-            {
-              "name": "karing_1.2.26.2918_android_armeabi-v7a.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2918/karing_1.2.26.2918_android_armeabi-v7a.apk",
-              "size": 60197346
-            }
-          ]
-        },
-        {
-          "tag": "v1.2.26.2917",
-          "title": "v1.2.26.2917",
-          "published_at": "2026-10-29T05:31:36Z",
-          "prerelease": true,
-          "url": "https://github.com/KaringX/karing/releases/tag/v1.2.26.2917",
-          "notes": "1. Fixed an issue where `domain_resolver` was not correctly configured for outbound connections when the \"prioritize using the configuration's built-in DNS for resolving node domain names\" option was enabled.\r\n2. Improved core logging to facilitate the diagnosis of the causes behind \"Fatal\" errors.\r\n3. Other improvements.\r\n\r\n\r\niOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552",
-          "arm64_apks": [
-            {
-              "name": "karing_.1.2.26.2917_android_arm64-v8a.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2917/karing_.1.2.26.2917_android_arm64-v8a.apk",
-              "size": 59892042
-            }
-          ],
-          "assets": [
-            {
-              "name": "karing_.1.2.26.2917_android_arm.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2917/karing_.1.2.26.2917_android_arm.apk",
-              "size": 104602116
-            },
-            {
-              "name": "karing_.1.2.26.2917_android_arm64-v8a.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2917/karing_.1.2.26.2917_android_arm64-v8a.apk",
-              "size": 59892042
-            },
-            {
-              "name": "karing_.1.2.26.2917_android_armeabi-v7a.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2917/karing_.1.2.26.2917_android_armeabi-v7a.apk",
-              "size": 60202878
-            },
-            {
-              "name": "karing_1.2.26.2917_linux_amd64.AppImage",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2917/karing_1.2.26.2917_linux_amd64.AppImage",
-              "size": 72849912
-            },
-            {
-              "name": "karing_1.2.26.2917_linux_amd64.deb",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2917/karing_1.2.26.2917_linux_amd64.deb",
-              "size": 50170546
-            },
-            {
-              "name": "karing_1.2.26.2917_linux_amd64.rpm",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2917/karing_1.2.26.2917_linux_amd64.rpm",
-              "size": 61856578
-            },
-            {
-              "name": "karing_1.2.26.2917_macos_universal.dmg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2917/karing_1.2.26.2917_macos_universal.dmg",
-              "size": 119050114
-            },
-            {
-              "name": "karing_1.2.26.2917_macos_universal.pkg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2917/karing_1.2.26.2917_macos_universal.pkg",
-              "size": 119515004
-            },
-            {
-              "name": "karing_1.2.26.2917_windows_x64.exe",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2917/karing_1.2.26.2917_windows_x64.exe",
-              "size": 51759952
-            },
-            {
-              "name": "karing_1.2.26.2917_windows_x64.zip",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2917/karing_1.2.26.2917_windows_x64.zip",
-              "size": 74596011
-            }
-          ]
         }
       ]
     },
@@ -4185,6 +4190,130 @@
       "installed_version": "0.17.56",
       "error": null,
       "releases": [
+        {
+          "tag": "0.17.73",
+          "title": "0.17.73",
+          "published_at": "2026-12-01T10:10:58Z",
+          "prerelease": false,
+          "url": "https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.73",
+          "notes": "- Don't send ALPS not within ALPN for uTLS Chrome fingerprint >= 122. [^1][^2]\r\n- Update mieru to 3.40.0.\r\n- Breaking change: Remove REALITY fingerprint `random`, `randomized` and `randomnoalpn`. `randomized` and `randomnoalpn` now matches uTLS behavior instead.\r\n- Remove experimental flag `overrideUTLSFingerprintForTLS` and `overrideUTLSFingerprintForREALITY`.\r\n\r\n[^1]: See https://t.me/acgdaily/61701 but it will not be treated as a \"vulnerability\".\r\n[^2]: uTLS helps circumvent TLS Client Hello fingerprinting, but also exposes many additional patterns because of parroting. Do not use uTLS if the fingerprint of Go is not blocked, and do not rely on uTLS as a long-term solution even if you have to use uTLS.\r\n",
+          "arm64_apks": [
+            {
+              "name": "Exclave-0.17.73-arm64-v8a.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.73/Exclave-0.17.73-arm64-v8a.apk",
+              "size": 25548988
+            },
+            {
+              "name": "Exclave-0.17.73-legacy-arm64-v8a.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.73/Exclave-0.17.73-legacy-arm64-v8a.apk",
+              "size": 25497014
+            }
+          ],
+          "assets": [
+            {
+              "name": "Exclave-0.17.73-arm64-v8a.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.73/Exclave-0.17.73-arm64-v8a.apk",
+              "size": 25548988
+            },
+            {
+              "name": "Exclave-0.17.73-armeabi-v7a.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.73/Exclave-0.17.73-armeabi-v7a.apk",
+              "size": 26208518
+            },
+            {
+              "name": "Exclave-0.17.73-legacy-arm64-v8a.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.73/Exclave-0.17.73-legacy-arm64-v8a.apk",
+              "size": 25497014
+            },
+            {
+              "name": "Exclave-0.17.73-legacy-armeabi-v7a.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.73/Exclave-0.17.73-legacy-armeabi-v7a.apk",
+              "size": 26155620
+            },
+            {
+              "name": "Exclave-0.17.73-legacy-x86.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.73/Exclave-0.17.73-legacy-x86.apk",
+              "size": 27393910
+            },
+            {
+              "name": "Exclave-0.17.73-legacy-x86_64.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.73/Exclave-0.17.73-legacy-x86_64.apk",
+              "size": 26789060
+            },
+            {
+              "name": "Exclave-0.17.73-x86.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.73/Exclave-0.17.73-x86.apk",
+              "size": 27447226
+            },
+            {
+              "name": "Exclave-0.17.73-x86_64.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.73/Exclave-0.17.73-x86_64.apk",
+              "size": 26840231
+            }
+          ]
+        },
+        {
+          "tag": "0.17.71",
+          "title": "0.17.71",
+          "published_at": "2026-12-01T07:19:33Z",
+          "prerelease": false,
+          "url": "https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.71",
+          "notes": "- Don't send ALPS not within ALPN for uTLS Chrome fingerprint >= 122. [^1][^2]\r\n- Update mieru to 3.40.0.\r\n\r\n[^1]: See https://t.me/acgdaily/61701 but it will not be treated as a \"vulnerability\".\r\n[^2]: uTLS helps circumvent TLS Client Hello fingerprinting, but also exposes many additional patterns because of parroting. Do not use uTLS if the fingerprint of Go is not blocked, and do not rely on uTLS as a long-term solution even if you have to use uTLS.",
+          "arm64_apks": [
+            {
+              "name": "Exclave-0.17.71-arm64-v8a.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.71/Exclave-0.17.71-arm64-v8a.apk",
+              "size": 25552608
+            },
+            {
+              "name": "Exclave-0.17.71-legacy-arm64-v8a.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.71/Exclave-0.17.71-legacy-arm64-v8a.apk",
+              "size": 25500919
+            }
+          ],
+          "assets": [
+            {
+              "name": "Exclave-0.17.71-arm64-v8a.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.71/Exclave-0.17.71-arm64-v8a.apk",
+              "size": 25552608
+            },
+            {
+              "name": "Exclave-0.17.71-armeabi-v7a.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.71/Exclave-0.17.71-armeabi-v7a.apk",
+              "size": 26214854
+            },
+            {
+              "name": "Exclave-0.17.71-legacy-arm64-v8a.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.71/Exclave-0.17.71-legacy-arm64-v8a.apk",
+              "size": 25500919
+            },
+            {
+              "name": "Exclave-0.17.71-legacy-armeabi-v7a.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.71/Exclave-0.17.71-legacy-armeabi-v7a.apk",
+              "size": 26162238
+            },
+            {
+              "name": "Exclave-0.17.71-legacy-x86.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.71/Exclave-0.17.71-legacy-x86.apk",
+              "size": 27398831
+            },
+            {
+              "name": "Exclave-0.17.71-legacy-x86_64.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.71/Exclave-0.17.71-legacy-x86_64.apk",
+              "size": 26793942
+            },
+            {
+              "name": "Exclave-0.17.71-x86.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.71/Exclave-0.17.71-x86.apk",
+              "size": 27451874
+            },
+            {
+              "name": "Exclave-0.17.71-x86_64.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.71/Exclave-0.17.71-x86_64.apk",
+              "size": 26844843
+            }
+          ]
+        },
         {
           "tag": "0.17.70",
           "title": "0.17.70",
@@ -5298,130 +5427,6 @@
               "name": "Exclave-0.17.53-beta.0-x86_64.apk",
               "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.53-beta.0/Exclave-0.17.53-beta.0-x86_64.apk",
               "size": 25947394
-            }
-          ]
-        },
-        {
-          "tag": "0.17.52",
-          "title": "0.17.52",
-          "published_at": "2026-08-20T13:41:54Z",
-          "prerelease": false,
-          "url": "https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.52",
-          "notes": "- Fix TUIC and Juicity broken since 0.17.48.\r\n- Workaround 32-bit legacy build crash on Android 5.0 and 5.1.",
-          "arm64_apks": [
-            {
-              "name": "Exclave-0.17.52-arm64-v8a.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.52/Exclave-0.17.52-arm64-v8a.apk",
-              "size": 24815033
-            },
-            {
-              "name": "Exclave-0.17.52-legacy-arm64-v8a.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.52/Exclave-0.17.52-legacy-arm64-v8a.apk",
-              "size": 25451850
-            }
-          ],
-          "assets": [
-            {
-              "name": "Exclave-0.17.52-arm64-v8a.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.52/Exclave-0.17.52-arm64-v8a.apk",
-              "size": 24815033
-            },
-            {
-              "name": "Exclave-0.17.52-armeabi-v7a.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.52/Exclave-0.17.52-armeabi-v7a.apk",
-              "size": 25419901
-            },
-            {
-              "name": "Exclave-0.17.52-legacy-arm64-v8a.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.52/Exclave-0.17.52-legacy-arm64-v8a.apk",
-              "size": 25451850
-            },
-            {
-              "name": "Exclave-0.17.52-legacy-armeabi-v7a.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.52/Exclave-0.17.52-legacy-armeabi-v7a.apk",
-              "size": 26055806
-            },
-            {
-              "name": "Exclave-0.17.52-legacy-x86.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.52/Exclave-0.17.52-legacy-x86.apk",
-              "size": 27259256
-            },
-            {
-              "name": "Exclave-0.17.52-legacy-x86_64.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.52/Exclave-0.17.52-legacy-x86_64.apk",
-              "size": 26612659
-            },
-            {
-              "name": "Exclave-0.17.52-x86.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.52/Exclave-0.17.52-x86.apk",
-              "size": 26622313
-            },
-            {
-              "name": "Exclave-0.17.52-x86_64.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.52/Exclave-0.17.52-x86_64.apk",
-              "size": 25975060
-            }
-          ]
-        },
-        {
-          "tag": "0.17.51",
-          "title": "0.17.51",
-          "published_at": "2026-08-16T12:09:34Z",
-          "prerelease": false,
-          "url": "https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.51",
-          "notes": "- Fix ListPreference title truncated when the text is long.\r\n- Fix XHTTP RandConfig crash when `from > to`.\r\n- Optimize JSON preprocessing (by @123jjck).",
-          "arm64_apks": [
-            {
-              "name": "Exclave-0.17.51-arm64-v8a.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.51/Exclave-0.17.51-arm64-v8a.apk",
-              "size": 24783869
-            },
-            {
-              "name": "Exclave-0.17.51-legacy-arm64-v8a.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.51/Exclave-0.17.51-legacy-arm64-v8a.apk",
-              "size": 24561809
-            }
-          ],
-          "assets": [
-            {
-              "name": "Exclave-0.17.51-arm64-v8a.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.51/Exclave-0.17.51-arm64-v8a.apk",
-              "size": 24783869
-            },
-            {
-              "name": "Exclave-0.17.51-armeabi-v7a.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.51/Exclave-0.17.51-armeabi-v7a.apk",
-              "size": 25394245
-            },
-            {
-              "name": "Exclave-0.17.51-legacy-arm64-v8a.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.51/Exclave-0.17.51-legacy-arm64-v8a.apk",
-              "size": 24561809
-            },
-            {
-              "name": "Exclave-0.17.51-legacy-armeabi-v7a.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.51/Exclave-0.17.51-legacy-armeabi-v7a.apk",
-              "size": 25171311
-            },
-            {
-              "name": "Exclave-0.17.51-legacy-x86.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.51/Exclave-0.17.51-legacy-x86.apk",
-              "size": 26372043
-            },
-            {
-              "name": "Exclave-0.17.51-legacy-x86_64.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.51/Exclave-0.17.51-legacy-x86_64.apk",
-              "size": 25723738
-            },
-            {
-              "name": "Exclave-0.17.51-x86.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.51/Exclave-0.17.51-x86.apk",
-              "size": 26593985
-            },
-            {
-              "name": "Exclave-0.17.51-x86_64.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.51/Exclave-0.17.51-x86_64.apk",
-              "size": 25944989
             }
           ]
         }
@@ -10380,6 +10385,46 @@
       "url": "https://github.com/KaringX/karing/releases/tag/v1.2.27.3002",
       "first_seen": "2026-11-30T22:50:29.233867+00:00",
       "prerelease": true
+    },
+    {
+      "app": "PattNG",
+      "repo": "patterniha/PattNG",
+      "tag": "2.4.3-P77",
+      "url": "https://github.com/patterniha/PattNG/releases/tag/2.4.3-P77",
+      "first_seen": "2026-12-02T07:10:38.384620+00:00",
+      "prerelease": false
+    },
+    {
+      "app": "Karing",
+      "repo": "KaringX/karing",
+      "tag": "v1.2.27.3004",
+      "url": "https://github.com/KaringX/karing/releases/tag/v1.2.27.3004",
+      "first_seen": "2026-12-02T07:10:38.922276+00:00",
+      "prerelease": true
+    },
+    {
+      "app": "Karing",
+      "repo": "KaringX/karing",
+      "tag": "v1.2.27.3003",
+      "url": "https://github.com/KaringX/karing/releases/tag/v1.2.27.3003",
+      "first_seen": "2026-12-02T07:10:38.922295+00:00",
+      "prerelease": true
+    },
+    {
+      "app": "Exclave",
+      "repo": "ExclaveNetwork/Exclave",
+      "tag": "0.17.73",
+      "url": "https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.73",
+      "first_seen": "2026-12-02T07:10:39.820930+00:00",
+      "prerelease": false
+    },
+    {
+      "app": "Exclave",
+      "repo": "ExclaveNetwork/Exclave",
+      "tag": "0.17.71",
+      "url": "https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.71",
+      "first_seen": "2026-12-02T07:10:39.820952+00:00",
+      "prerelease": false
     }
   ]
 }

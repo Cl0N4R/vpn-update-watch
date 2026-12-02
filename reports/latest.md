@@ -1,6 +1,6 @@
 # گزارش پایش نسخه‌ها
 
-آخرین بررسی (UTC): 2026-11-30T22:50:31.323291+00:00
+آخرین بررسی (UTC): 2026-12-02T07:10:41.676854+00:00
 
 > فقط داده‌های رسمی GitHub گزارش می‌شود؛ این ابزار درباره نصب یا ارتقا توصیه نمی‌کند.
 
@@ -160,6 +160,17 @@ The Remote DNS only accepts IPv4 and IPv6 now to boost up performance specially 
 
 
 ## PattNG — `patterniha/PattNG`
+### PattNG v2.4.3-P77 (Stable)
+- Tag: `2.4.3-P77`
+- تاریخ انتشار: 2026-12-01T20:17:08Z
+- صفحه رسمی: https://github.com/patterniha/PattNG/releases/tag/2.4.3-P77
+- APKهای ARM64:
+  - [PattNG_2.4.3-P77_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.3-P77/PattNG_2.4.3-P77_arm64-v8a.apk)
+  - [PattNG_fdroid_2.4.3-P77_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.3-P77/PattNG_fdroid_2.4.3-P77_arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+.
+
 ### PattNG v2.4.1-P76 (Stable)
 - Tag: `2.4.1-P76`
 - تاریخ انتشار: 2026-11-25T15:01:28Z
@@ -204,18 +215,38 @@ The Remote DNS only accepts IPv4 and IPv6 now to boost up performance specially 
 **یادداشت توسعه‌دهنده:**
 .
 
-### PattNG v2.4.0-P72 (Stable)
-- Tag: `2.4.0-P72`
-- تاریخ انتشار: 2026-11-14T01:13:36Z
-- صفحه رسمی: https://github.com/patterniha/PattNG/releases/tag/2.4.0-P72
+## Karing — `KaringX/karing`
+### v1.2.27.3004 (Pre-release)
+- Tag: `v1.2.27.3004`
+- تاریخ انتشار: 2026-12-02T04:50:43Z
+- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.27.3004
 - APKهای ARM64:
-  - [PattNG_2.4.0-P72_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.0-P72/PattNG_2.4.0-P72_arm64-v8a.apk)
-  - [PattNG_fdroid_2.4.0-P72_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.0-P72/PattNG_fdroid_2.4.0-P72_arm64-v8a.apk)
+  - [karing_1.2.27.3004_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.27.3004/karing_1.2.27.3004_android_arm64-v8a.apk)
 
 **یادداشت توسعه‌دهنده:**
-.
+1. Fixed a panic caused by core logging #2170
+2. Improved certain text layouts
 
-## Karing — `KaringX/karing`
+iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
+
+### v1.2.27.3003 (Pre-release)
+- Tag: `v1.2.27.3003`
+- تاریخ انتشار: 2026-12-01T05:49:49Z
+- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.27.3003
+- APKهای ARM64:
+  - [karing_1.2.27.3003_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.27.3003/karing_1.2.27.3003_android_arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+1. Removed `RealityX25519MLKEM768` from the global TLS settings; it can now be configured individually for each profile. #2154
+2. Fixed an issue where the "Prioritize using the profile's own DNS for domain resolution" option was disabled by default when adding a profile. #2158
+3. Added support for profile announcements. #2159
+4. Fixed an issue with the incorrect conversion of certain fields in `xhttp`. #1924
+5. iOS/Android: Forced the `system` setting to `false` for `wireguard`, `masque`, `openvpnClient`, and `openconnect` (as `true` requires elevated privileges). #2160
+6. When saving a Tailscale auth key, the application can now generate Tailscale configuration details and automatically add routing/splitting rules upon connection.
+
+
+iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
+
 ### v1.2.27.3002 (Pre-release)
 - Tag: `v1.2.27.3002`
 - تاریخ انتشار: 2026-11-30T07:47:01Z
@@ -265,36 +296,6 @@ iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/k
 
 iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
 
-### v1.2.26.2934 (Stable)
-- Tag: `v1.2.26.2934`
-- تاریخ انتشار: 2026-11-19T03:17:40Z
-- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.26.2934
-- APKهای ARM64:
-  - [karing_1.2.26.2934_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.26.2934/karing_1.2.26.2934_android_arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-1. Fixed a crash occurring in the core.
-2. Windows: Renamed the environment variable `ENABLE_IMPELLER` to `KARING_ENABLE_IMPELLER` to avoid conflicts.
-3. Improved automatic update checks: if the check via the primary domain fails, the application will now attempt to use a backup domain.
-
-iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
-
-### v1.2.26.2933 (Stable)
-- Tag: `v1.2.26.2933`
-- تاریخ انتشار: 2026-11-17T04:50:59Z
-- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.26.2933
-- APKهای ARM64:
-  - [karing_1.2.26.2933_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.26.2933/karing_1.2.26.2933_android_arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-1. Windows: Fixed an issue where the third-party dependency `permission_handler` caused problems when retrieving the current location #2114
-2. Windows: Improved the addition of firewall rules (rules are now added only when running with administrator privileges)
-3. Linux: Fixed an issue where the tray menu would not appear #2082
-4. Android: Fixed an exception in `WidgetsAppState._onUnknownRoute`
-5. Added compatibility for `extra=null` in VLESS #2115
-
-iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
-
 ## MLM VPN — `mlmvpn/mlmvpn_android`
 ### v1.2.49 — گروه‌های لحظه‌ای مثل تلگرام، خبر پاسخ و سنجاق، و اینترنت و باتری کمتر در گره (Stable)
 - Tag: `v1.2.49`
@@ -331,6 +332,39 @@ iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/k
 
 
 ## Exclave — `ExclaveNetwork/Exclave`
+### 0.17.73 (Stable)
+- Tag: `0.17.73`
+- تاریخ انتشار: 2026-12-01T10:10:58Z
+- صفحه رسمی: https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.73
+- APKهای ARM64:
+  - [Exclave-0.17.73-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.73/Exclave-0.17.73-arm64-v8a.apk)
+  - [Exclave-0.17.73-legacy-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.73/Exclave-0.17.73-legacy-arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+- Don't send ALPS not within ALPN for uTLS Chrome fingerprint >= 122. [^1][^2]
+- Update mieru to 3.40.0.
+- Breaking change: Remove REALITY fingerprint `random`, `randomized` and `randomnoalpn`. `randomized` and `randomnoalpn` now matches uTLS behavior instead.
+- Remove experimental flag `overrideUTLSFingerprintForTLS` and `overrideUTLSFingerprintForREALITY`.
+
+[^1]: See https://t.me/acgdaily/61701 but it will not be treated as a "vulnerability".
+[^2]: uTLS helps circumvent TLS Client Hello fingerprinting, but also exposes many additional patterns because of parroting. Do not use uTLS if the fingerprint of Go is not blocked, and do not rely on uTLS as a long-term solution even if you have to use uTLS.
+
+
+### 0.17.71 (Stable)
+- Tag: `0.17.71`
+- تاریخ انتشار: 2026-12-01T07:19:33Z
+- صفحه رسمی: https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.71
+- APKهای ARM64:
+  - [Exclave-0.17.71-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.71/Exclave-0.17.71-arm64-v8a.apk)
+  - [Exclave-0.17.71-legacy-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.71/Exclave-0.17.71-legacy-arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+- Don't send ALPS not within ALPN for uTLS Chrome fingerprint >= 122. [^1][^2]
+- Update mieru to 3.40.0.
+
+[^1]: See https://t.me/acgdaily/61701 but it will not be treated as a "vulnerability".
+[^2]: uTLS helps circumvent TLS Client Hello fingerprinting, but also exposes many additional patterns because of parroting. Do not use uTLS if the fingerprint of Go is not blocked, and do not rely on uTLS as a long-term solution even if you have to use uTLS.
+
 ### 0.17.70 (Stable)
 - Tag: `0.17.70`
 - تاریخ انتشار: 2026-11-23T14:00:56Z
@@ -372,43 +406,6 @@ iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/k
 - For Snell protocol, domain address is no longer resolved to IP when sending UDP packets.
 - Update Mozilla CA certificate store and 6 CA certificates are removed.
 - The memory usage of rule matcher is reduced (maybe).
-
-### 0.17.67 (Stable)
-- Tag: `0.17.67`
-- تاریخ انتشار: 2026-11-05T12:14:56Z
-- صفحه رسمی: https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.67
-- APKهای ARM64:
-  - [Exclave-0.17.67-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.67/Exclave-0.17.67-arm64-v8a.apk)
-  - [Exclave-0.17.67-legacy-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.67/Exclave-0.17.67-legacy-arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-- Ignore certificates that can't be parsed by Go in AndroidCAstore (e.g. certificates with [negative serial number](https://crt.sh/?q=28903A635B5280FAE6774C0B6DA7D6BAA64AF2E8)).
-- Fix chain proxy with the combination of some protocols unable to connect.
-- Add [developer options](https://github.com/ExclaveNetwork/Exclave/wiki/Experiments) to set GODEBUG and environment variables for the Go library. They are set after Go runtime initialization, therefore not all GODEBUG and environment variables can take effect.
-- Re-enable R8 optimizations for the legacy flavor.
-- Update Java version from 21 to 25.
-
----
-
-About CVE-2026-98432 ([NVD](https://nvd.nist.gov/vuln/detail/cve-2026-98432), [golang-announce](https://groups.google.com/g/golang-announce/c/PCoQcdxoScw)):
-
-- Almost all the Linux kernels used by Android devices come without MPTCP support, so it is a no-op to disable MPTCP.
-- Mitigating the vulnerability by disabling MPTCP is not the appropriate way. While the demonstrated exploit requires MPTCP, the underlying bug resides within TCP and is not specific to MPTCP. The fix for this vulnerability is to upgrade to a patched kernel version. Even if this vulnerability can be mitigated by disabling MPTCP, an outdated kernel is still vulnerable to tons of other RCE vulnerabilities.
-- Therefore, Exclave will not explicitly disable MPTCP like many other proxy software and network tools written in Go.
-- If you did compile the kernel with MPTCP support, or you insist that MPTCP must be explicitly disabled like some other Go-written software, set the related GODEBUG value through developer options yourself.
-
-### 0.17.66 (Stable)
-- Tag: `0.17.66`
-- تاریخ انتشار: 2026-10-26T13:50:32Z
-- صفحه رسمی: https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.66
-- APKهای ARM64:
-  - [Exclave-0.17.66-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.66/Exclave-0.17.66-arm64-v8a.apk)
-  - [Exclave-0.17.66-legacy-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.66/Exclave-0.17.66-legacy-arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-- Fix high CPU usage after proxy closed or network switching for Hysteria 2 (maybe other QUIC-based protocols too).
-- Fix connections not closed correctly on proxy closed.
-- Fix the `/proc/net/` based UID dumper on Android 9 or earlier (similar to https://github.com/SagerNet/sing-box/commit/40bc411e8d024e3f8c8f435c2a2ad5e4c0e04bce).
 
 ## ArasClient — `ArasTey/ArasClient`
 ### ArasClient 1.9.0 (Stable)
@@ -1002,5 +999,10 @@ menu UI improved
 - Karing — `v1.2.27.3001` — Pre-release — https://github.com/KaringX/karing/releases/tag/v1.2.27.3001
 - MahsaNG — `v19-(1405-9-7)` — Stable — https://github.com/GFW-knocker/MahsaNG/releases/tag/v19-(1405-9-7)
 - Karing — `v1.2.27.3002` — Pre-release — https://github.com/KaringX/karing/releases/tag/v1.2.27.3002
+- PattNG — `2.4.3-P77` — Stable — https://github.com/patterniha/PattNG/releases/tag/2.4.3-P77
+- Karing — `v1.2.27.3004` — Pre-release — https://github.com/KaringX/karing/releases/tag/v1.2.27.3004
+- Karing — `v1.2.27.3003` — Pre-release — https://github.com/KaringX/karing/releases/tag/v1.2.27.3003
+- Exclave — `0.17.73` — Stable — https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.73
+- Exclave — `0.17.71` — Stable — https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.71
 
 برای ثبت آگاهی، پس از اعلام کاربر «متوجه شدم»، مورد مربوط باید از `state/pending_ack.json` حذف شود. تا پیش از آن، موارد pending در گزارش‌های بعدی تکرار می‌شوند.
