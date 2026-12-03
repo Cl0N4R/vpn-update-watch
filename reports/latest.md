@@ -1,10 +1,95 @@
 # گزارش پایش نسخه‌ها
 
-آخرین بررسی (UTC): 2026-12-02T07:10:41.676854+00:00
+آخرین بررسی (UTC): 2026-12-03T11:57:29.858710+00:00
 
 > فقط داده‌های رسمی GitHub گزارش می‌شود؛ این ابزار درباره نصب یا ارتقا توصیه نمی‌کند.
 
 ## BPB VPN — `bia-pain-bache/BPB-VPN`
+### BPB 1.3.4 (Pre-release)
+- Tag: `v1.3.4`
+- تاریخ انتشار: 2026-12-02T21:09:52Z
+- صفحه رسمی: https://github.com/bia-pain-bache/BPB-VPN/releases/tag/v1.3.4
+- APKهای ARM64:
+  - [bpb-1.3.4-arm64-v8a.apk](https://github.com/bia-pain-bache/BPB-VPN/releases/download/v1.3.4/bpb-1.3.4-arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+# 💡 Bug fixes and improvements
+
+- Made Chain Proxy MUX optional: Xray-core has removed global MUX and now only VLESS and VMess support it on TCP, WS and HTTPUpgrade transport. #20
+- Updated domain fronting config and Psiphon combination, fixed leaks and routing.
+- Fixed domain fronting ping bug.
+- Updated worker script to reduce races, errors etc. This worker update is optional but recommended.
+- Some other bug fixes and improvements.
+- Added MarkDown renderer for better release notes readability.
+
+**Full Changelog**: https://github.com/bia-pain-bache/BPB-VPN/compare/v1.3.2...v1.3.4
+
+<table>
+  <thead>
+    <tr><th>OS</th><th>Download</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan="4">Android</td>
+      <td><a href="https://github.com/bia-pain-bache/BPB-VPN/releases/download/v1.3.4/bpb-1.3.4-universal.apk"><img alt="APK Universal" src="https://img.shields.io/badge/APK-Universal-green?logo=android"></a></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/bia-pain-bache/BPB-VPN/releases/download/v1.3.4/bpb-1.3.4-arm64-v8a.apk"><img alt="APK ARM64" src="https://img.shields.io/badge/APK-arm64--v8a-green?logo=android"></a></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/bia-pain-bache/BPB-VPN/releases/download/v1.3.4/bpb-1.3.4-armeabi-v7a.apk"><img alt="APK ARMv7" src="https://img.shields.io/badge/APK-armeabi--v7a-green?logo=android"></a></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/bia-pain-bache/BPB-VPN/releases/download/v1.3.4/bpb-1.3.4-x86_64.apk"><img alt="APK x86_64" src="https://img.shields.io/badge/APK-x86__64-green?logo=android"></a></td>
+    </tr>
+  </tbody>
+</table>
+
+![GitHub Downloads (all assets, specific tag)](https://img.shields.io/github/downloads/bia-pain-bache/BPB-VPN/v1.3.4/total)
+
+
+### BPB 1.3.3 (Pre-release)
+- Tag: `v1.3.3`
+- تاریخ انتشار: 2026-12-02T19:09:19Z
+- صفحه رسمی: https://github.com/bia-pain-bache/BPB-VPN/releases/tag/v1.3.3
+- APKهای ARM64:
+  - [bpb-1.3.3-arm64-v8a.apk](https://github.com/bia-pain-bache/BPB-VPN/releases/download/v1.3.3/bpb-1.3.3-arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+# 💡 Bug fixes and improvements
+
+- Made Chain Proxy MUX optional: Xray-core has removed global MUX and now only VLESS and VMess support it on TCP, WS and HTTPUpgrade transport. #20
+- Updated domain fronting configs and Psiphon combination.
+- Updated worker script to reduce races, errors etc. This worker update is optional but recommended.
+- Some other bug fixes and improvements.
+- Added MarkDown renderer for better release notes readability.
+
+**Full Changelog**: https://github.com/bia-pain-bache/BPB-VPN/compare/v1.3.2...v1.3.3
+
+<table>
+  <thead>
+    <tr><th>OS</th><th>Download</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan="4">Android</td>
+      <td><a href="https://github.com/bia-pain-bache/BPB-VPN/releases/download/v1.3.3/bpb-1.3.3-universal.apk"><img alt="APK Universal" src="https://img.shields.io/badge/APK-Universal-green?logo=android"></a></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/bia-pain-bache/BPB-VPN/releases/download/v1.3.3/bpb-1.3.3-arm64-v8a.apk"><img alt="APK ARM64" src="https://img.shields.io/badge/APK-arm64--v8a-green?logo=android"></a></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/bia-pain-bache/BPB-VPN/releases/download/v1.3.3/bpb-1.3.3-armeabi-v7a.apk"><img alt="APK ARMv7" src="https://img.shields.io/badge/APK-armeabi--v7a-green?logo=android"></a></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/bia-pain-bache/BPB-VPN/releases/download/v1.3.3/bpb-1.3.3-x86_64.apk"><img alt="APK x86_64" src="https://img.shields.io/badge/APK-x86__64-green?logo=android"></a></td>
+    </tr>
+  </tbody>
+</table>
+
+![GitHub Downloads (all assets, specific tag)](https://img.shields.io/github/downloads/bia-pain-bache/BPB-VPN/v1.3.3/total)
+
+
 ### BPB 1.3.2 (Stable)
 - Tag: `v1.3.2`
 - تاریخ انتشار: 2026-11-27T13:56:07Z
@@ -109,57 +194,18 @@ The Remote DNS only accepts IPv4 and IPv6 now to boost up performance specially 
 ![GitHub Downloads (all assets, specific tag)](https://img.shields.io/github/downloads/bia-pain-bache/BPB-VPN/v1.3.0/total)
 
 
-### BPB 1.2.2 (Pre-release)
-- Tag: `v1.2.2`
-- تاریخ انتشار: 2026-11-20T14:21:07Z
-- صفحه رسمی: https://github.com/bia-pain-bache/BPB-VPN/releases/tag/v1.2.2
-- APKهای ARM64:
-  - [bpb-1.2.2-arm64-v8a.apk](https://github.com/bia-pain-bache/BPB-VPN/releases/download/v1.2.2/bpb-1.2.2-arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-# 🌟 Global Remote DNS
-
-Merged all protocols' **Remote DNS** servers into one field in Global settings. VLESS now supports Cloudflare DNS servers and hijacks them into related DoH servers within worker.  
-The Remote DNS only accepts IPv4 and IPv6 now to boost up performance specially for **VLESS**.
-
-> [!IMPORTANT]
-> The worker scripts get updated in the background after you update to this version. however it needs to connect to the internet, You can confirm worker update by checking `Settings` > `VLESS` > `Cloudflare accounts`, there will be a manual update button in case the update was not successful.
-
-## 💡 Bug fixes and improvements
-
-- Made Remote DNS global, improved VLESS DNS performance and added Cloudflare DNS support to.
-- Updated worker minification setup.
-- Fixed scanner pause bug.
-
-**Full Changelog**: https://github.com/bia-pain-bache/BPB-VPN/compare/v1.2.1...v1.2.2
-
-![GitHub Downloads (all assets, specific tag)](https://img.shields.io/github/downloads/bia-pain-bache/BPB-VPN/v1.2.2/total)
-
-
-### BPB 1.2.1 (Stable)
-- Tag: `v1.2.1`
-- تاریخ انتشار: 2026-11-18T13:12:17Z
-- صفحه رسمی: https://github.com/bia-pain-bache/BPB-VPN/releases/tag/v1.2.1
-- APKهای ARM64:
-  - [bpb-1.2.1-arm64-v8a.apk](https://github.com/bia-pain-bache/BPB-VPN/releases/download/v1.2.1/bpb-1.2.1-arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-# 💡 Bug fixes and Improvements
-
-- Made some revisions to **Domain Fronting** config to fix DNS issues and TLS repacks.
-- Set default Per-app page behaviour to show system apps (slower but more convinient). #17
-- Fixed Region selection UI bug when Android nav bar is enabled.
-- Renamed **Worker** connection type to **VLESS** to fit settings' sections.
-
-> [!IMPORTANT]
-> Some default settings have been changed since 1.0.0 and 1.1.0, so I recommend to reset settings after this update just to be sure. Don't worry, this will preserve your clean IPs and endpoints.
-
-**Full Changelog**: https://github.com/bia-pain-bache/BPB-VPN/compare/v1.2.0...v1.2.1
-
-![GitHub Downloads (all assets, specific tag)](https://img.shields.io/github/downloads/bia-pain-bache/BPB-VPN/v1.2.1/total)
-
-
 ## PattNG — `patterniha/PattNG`
+### PattNG v2.4.4-P78 (Stable)
+- Tag: `2.4.4-P78`
+- تاریخ انتشار: 2026-12-02T11:17:16Z
+- صفحه رسمی: https://github.com/patterniha/PattNG/releases/tag/2.4.4-P78
+- APKهای ARM64:
+  - [PattNG_2.4.4-P78_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.4-P78/PattNG_2.4.4-P78_arm64-v8a.apk)
+  - [PattNG_fdroid_2.4.4-P78_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.4-P78/PattNG_fdroid_2.4.4-P78_arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+.
+
 ### PattNG v2.4.3-P77 (Stable)
 - Tag: `2.4.3-P77`
 - تاریخ انتشار: 2026-12-01T20:17:08Z
@@ -200,17 +246,6 @@ The Remote DNS only accepts IPv4 and IPv6 now to boost up performance specially 
 - APKهای ARM64:
   - [PattNG_2.4.0-P74_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.0-P74/PattNG_2.4.0-P74_arm64-v8a.apk)
   - [PattNG_fdroid_2.4.0-P74_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.0-P74/PattNG_fdroid_2.4.0-P74_arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-.
-
-### PattNG v2.4.0-P73 (Stable)
-- Tag: `2.4.0-P73`
-- تاریخ انتشار: 2026-11-17T01:24:25Z
-- صفحه رسمی: https://github.com/patterniha/PattNG/releases/tag/2.4.0-P73
-- APKهای ARM64:
-  - [PattNG_2.4.0-P73_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.0-P73/PattNG_2.4.0-P73_arm64-v8a.apk)
-  - [PattNG_fdroid_2.4.0-P73_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.0-P73/PattNG_fdroid_2.4.0-P73_arm64-v8a.apk)
 
 **یادداشت توسعه‌دهنده:**
 .
@@ -573,6 +608,44 @@ Everything since v1.8.6 in one release — the 1.8.7 / 1.8.71 / 1.8.75 rounds pl
 
 
 ## Shroudly — `umutxyp/Shroudly`
+### Shroudly v2.6.91 (Stable)
+- Tag: `v2.6.91`
+- تاریخ انتشار: 2026-12-02T23:44:55Z
+- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.6.91
+- APKهای ARM64:
+  - [Shroudly-2.6.91-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.6.91/Shroudly-2.6.91-Android-arm64.apk)
+
+**یادداشت توسعه‌دهنده:**
+## Shroudly 2.6.91
+
+**Downloads over plain HTTP are faster, and share links open with ad blocking on.**
+
+### Every system (Windows, macOS, Linux, Android, Android TV, iPhone, iPad, Mac, Apple TV)
+- Plain `http://` requests keep their server connection (issue #100: Epic Games downloads crawled). The engine used to send every plain HTTP request with "Connection: close", so each piece of a download waited for a new connection: DNS, TCP handshake, slow start and the technique's first exchange again. Now a request without a body keeps its server connection. The engine follows each answer to its end (Content-Length, chunked, HEAD, 204, 304, 1xx) and sends the next request for the same site on the same connection, with the same technique. Anything it cannot carry that way (a body, another site, the server closing in between) goes to the engine again as a new connection of its own, so it works as before. Measured: 10 requests through the engine reused one connection, as without it (0 of 10 before).
+- Plain HTTP downloads from the big CDNs go to their copy nearest to you. The engine resolves names over encrypted DNS, and the CDNs answer with the servers nearest to whoever asks. That meant servers abroad instead of the copies inside your provider's network: Akamai connected in 48 ms instead of 15, CloudFront in 47 instead of 20. A connection to port 80 now goes where the network's DNS says, but only when that answer is a CDN's (an alias ending in Akamai's, CloudFront's, Fastly's, Lumen's… own domain), the address is public and none of the answers is a known block page. Its request names the site in plain text anyway, so the network learns nothing new. If that address fails, encrypted DNS's addresses are used again, for ten minutes. Not with "Only this server".
+- Share links that pass through a link service open with "Block ads and trackers" on (issue #101). Trendyol's `ty.gl` goes through Adjust's `adj.st`, which a tracker list blocks, so the link stopped halfway. The stops share links make (Adjust `adj.st`, `go.link`, `app.adjust.com`; Branch `app.link`, `bnc.lt`; AppsFlyer `onelink.me`; Firebase `page.link`; Singular `sng.link`) are no longer blocked. The trackers that count in the background (`analytics.adjust.com`, `api.branch.io`…) stay blocked.
+
+### Tests
+- `tests/net/engine-http-keepalive.test.js` (42 checks, with and without the ladder): six requests on one server connection; chunked, HEAD, 204, 304, 103 and 300 KB answers; another site on the same client connection and back; a server that closes between requests; an answer with "Connection: close"; POST with a body; a client's own close; pipelined requests. The engine's unit tests check which requests are kept open, the CDN domains, and the share-link names. The engine network tests also run with AddressSanitizer.
+
+### Downloads
+| OS | Intel / AMD (x64) | ARM |
+|----|-------------------|-----|
+| Windows 10 / 11 | `Shroudly-2.6.91-Windows-x64-Setup.exe` · 32-bit: `Shroudly-2.6.91-Windows-ia32-Setup.exe` | `Shroudly-2.6.91-Windows-arm64-Setup.exe` |
+| **Windows 7 / 8 / 8.1** | `Shroudly-2.6.91-Windows7-8-Setup.exe` (32- and 64-bit) | |
+| macOS 12+ | `Shroudly-2.6.91-macOS-x64.dmg` (Intel) | `Shroudly-2.6.91-macOS-arm64.dmg` (Apple Silicon) |
+| Debian / Ubuntu | `Shroudly-2.6.91-Linux-amd64.deb` | `Shroudly-2.6.91-Linux-arm64.AppImage` |
+| Arch / Manjaro | `Shroudly-2.6.91-Linux-x64.pacman` | AppImage |
+| Fedora / openSUSE / RHEL | `Shroudly-2.6.91-Linux-x86_64.rpm` | AppImage |
+| Any distribution | `Shroudly-2.6.91-Linux-x86_64.AppImage` | `Shroudly-2.6.91-Linux-arm64.AppImage` |
+| 32-bit ARM (armhf) | | `Shroudly-2.6.91-Linux-armv7l.AppImage` · `Shroudly-2.6.91-Linux-armv7l.deb` |
+| **Android 8+, Android TV, Google TV** | `Shroudly-2.6.91-Android.apk` (one APK for every device) | same |
+| Android, smaller | `Shroudly-2.6.91-Android-arm64.apk` (64-bit ARM phones only, most of them) · `Shroudly-2.6.91-Android-lite.apk` (every phone, without Tor) | same |
+| **iPhone / iPad (iOS 16+), Mac (macOS 13+)** | | [Get it on the App Store](https://apps.apple.com/app/id6830329471) (iPhone, iPad and Mac) · 2.6.91 with the TestFlight testers first · `Shroudly-2.6.91-iOS.ipa` for TrollStore · Apple TV (tvOS 17+): TestFlight testers |
+| **Google Play** (Android, Android TV) | [Get it on Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) | same |
+| **A Linux server** | [one line](https://github.com/umutxyp/Shroudly#on-a-server) | same |
+
+
 ### Shroudly v2.6.90 (Stable)
 - Tag: `v2.6.90`
 - تاریخ انتشار: 2026-11-23T18:44:02Z
@@ -608,9 +681,10 @@ Everything since v1.8.6 in one release — the 1.8.7 / 1.8.71 / 1.8.75 rounds pl
 | 32-bit ARM (armhf) | | `Shroudly-2.6.90-Linux-armv7l.AppImage` · `Shroudly-2.6.90-Linux-armv7l.deb` |
 | **Android 8+, Android TV, Google TV** | `Shroudly-2.6.90-Android.apk` (one APK for every device) | same |
 | Android, smaller | `Shroudly-2.6.90-Android-arm64.apk` (64-bit ARM phones only, most of them) · `Shroudly-2.6.90-Android-lite.apk` (every phone, without Tor) | same |
-| **iPhone / iPad (iOS 16+), Mac, Apple TV (tvOS 17+)** | | App Store: Mac 2.6.87 (2.6.90 in review), iPhone/iPad 2.6.82 in review; 2.6.90 with the TestFlight testers; `Shroudly-2.6.90-iOS.ipa` for TrollStore |
+| **iPhone / iPad (iOS 16+), Mac (macOS 13+)** | | [Get it on the App Store](https://apps.apple.com/app/id6830329471) (iPhone, iPad and Mac: 2.6.90) · `Shroudly-2.6.90-iOS.ipa` for TrollStore · Apple TV (tvOS 17+): TestFlight testers |
 | **Google Play** (Android, Android TV) | [Get it on Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) | same |
 | **A Linux server** | [one line](https://github.com/umutxyp/Shroudly#on-a-server) | same |
+
 
 
 ### Shroudly v2.6.89 (Stable)
@@ -737,43 +811,6 @@ Everything since v1.8.6 in one release — the 1.8.7 / 1.8.71 / 1.8.75 rounds pl
 | **Android 8+, Android TV, Google TV** | `Shroudly-2.6.87-Android.apk` (one APK for every device) | same |
 | Android, smaller | `Shroudly-2.6.87-Android-arm64.apk` (64-bit ARM phones only, most of them) · `Shroudly-2.6.87-Android-lite.apk` (every phone, without Tor) | same |
 | **iPhone / iPad (iOS 16+), Mac, Apple TV (tvOS 17+)** | | App Store: iPhone/iPad 2.6.82 in review, Mac 2.6.84 in review; 2.6.87 with the TestFlight testers; `Shroudly-2.6.87-iOS.ipa` for TrollStore |
-| **Google Play** (Android, Android TV) | [Get it on Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) | same |
-| **A Linux server** | [one line](https://github.com/umutxyp/Shroudly#on-a-server) | same |
-
-
-### Shroudly v2.6.86 (Stable)
-- Tag: `v2.6.86`
-- تاریخ انتشار: 2026-11-20T05:07:56Z
-- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.6.86
-- APKهای ARM64:
-  - [Shroudly-2.6.86-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.6.86/Shroudly-2.6.86-Android-arm64.apk)
-
-**یادداشت توسعه‌دهنده:**
-## Shroudly 2.6.86
-
-**Apps with a protocol of their own that no technique opens (Telegram in Jordan) go through the last way out (Tor); Advanced mode gives a site cut after its first kilobytes the stronger way before Tor, and says which servers got it.**
-
-### Every system with the last way out (Windows, macOS, Linux, Android, the Mac App Store app)
-- A destination of an app's own protocol (not TLS or HTTP: Telegram, straight to its addresses) that every technique failed on was only left alone for a while: its connections never went to the last way out, even with Tor ready beside them (a report from Jordan: Telegram did not connect, Tor ready, nothing carried). Now its next connections go through the last way out, where it is allowed, and one not running is asked for; after ten minutes the techniques are tried again. A destination a technique opens goes exactly as before; the iPhone and iPad app has no last way out and is unchanged.
-
-### Windows and Linux (Advanced mode)
-- A connection frozen after its first 16 to 20 KB sent its site to the last way out at once, a Tor that cannot start on Rostelecom, so the stronger way 2.6.85 gives that server never had its chance (x.com and Discord stayed white). With Advanced mode on, the site goes to the last way out only if the cuts go on. Without Advanced mode, as before.
-- The log says which server got the stronger way after a cut, once per address, and a report carries Advanced mode's counters (servers escalated, first segments sent the stronger way, with timestamps).
-
-### Downloads
-| OS | Intel / AMD (x64) | ARM |
-|----|-------------------|-----|
-| Windows 10 / 11 | `Shroudly-2.6.86-Windows-x64-Setup.exe` · 32-bit: `Shroudly-2.6.86-Windows-ia32-Setup.exe` | `Shroudly-2.6.86-Windows-arm64-Setup.exe` |
-| **Windows 7 / 8 / 8.1** | `Shroudly-2.6.86-Windows7-8-Setup.exe` (32- and 64-bit) | |
-| macOS 12+ | `Shroudly-2.6.86-macOS-x64.dmg` (Intel) | `Shroudly-2.6.86-macOS-arm64.dmg` (Apple Silicon) |
-| Debian / Ubuntu | `Shroudly-2.6.86-Linux-amd64.deb` | `Shroudly-2.6.86-Linux-arm64.AppImage` |
-| Arch / Manjaro | `Shroudly-2.6.86-Linux-x64.pacman` | AppImage |
-| Fedora / openSUSE / RHEL | `Shroudly-2.6.86-Linux-x86_64.rpm` | AppImage |
-| Any distribution | `Shroudly-2.6.86-Linux-x86_64.AppImage` | `Shroudly-2.6.86-Linux-arm64.AppImage` |
-| 32-bit ARM (armhf) | | `Shroudly-2.6.86-Linux-armv7l.AppImage` · `Shroudly-2.6.86-Linux-armv7l.deb` |
-| **Android 8+, Android TV, Google TV** | `Shroudly-2.6.86-Android.apk` (one APK for every device) | same |
-| Android, smaller | `Shroudly-2.6.86-Android-arm64.apk` (64-bit ARM phones only, most of them) · `Shroudly-2.6.86-Android-lite.apk` (every phone, without Tor) | same |
-| **iPhone / iPad (iOS 16+), Mac, Apple TV (tvOS 17+)** | | App Store: iPhone/iPad 2.6.82 in review, Mac 2.6.84 in review; 2.6.86 with the TestFlight testers; `Shroudly-2.6.86-iOS.ipa` for TrollStore |
 | **Google Play** (Android, Android TV) | [Get it on Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) | same |
 | **A Linux server** | [one line](https://github.com/umutxyp/Shroudly#on-a-server) | same |
 
@@ -1004,5 +1041,9 @@ menu UI improved
 - Karing — `v1.2.27.3003` — Pre-release — https://github.com/KaringX/karing/releases/tag/v1.2.27.3003
 - Exclave — `0.17.73` — Stable — https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.73
 - Exclave — `0.17.71` — Stable — https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.71
+- BPB VPN — `v1.3.4` — Pre-release — https://github.com/bia-pain-bache/BPB-VPN/releases/tag/v1.3.4
+- BPB VPN — `v1.3.3` — Pre-release — https://github.com/bia-pain-bache/BPB-VPN/releases/tag/v1.3.3
+- PattNG — `2.4.4-P78` — Stable — https://github.com/patterniha/PattNG/releases/tag/2.4.4-P78
+- Shroudly — `v2.6.91` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.6.91
 
 برای ثبت آگاهی، پس از اعلام کاربر «متوجه شدم»، مورد مربوط باید از `state/pending_ack.json` حذف شود. تا پیش از آن، موارد pending در گزارش‌های بعدی تکرار می‌شوند.

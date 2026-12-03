@@ -542,5 +542,37 @@
     "url": "https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.71",
     "first_seen": "2026-12-02T07:10:39.820952+00:00",
     "prerelease": false
+  },
+  "bia-pain-bache/BPB-VPN@v1.3.4": {
+    "app": "BPB VPN",
+    "repo": "bia-pain-bache/BPB-VPN",
+    "tag": "v1.3.4",
+    "url": "https://github.com/bia-pain-bache/BPB-VPN/releases/tag/v1.3.4",
+    "first_seen": "2026-12-03T11:57:23.149040+00:00",
+    "prerelease": true
+  },
+  "bia-pain-bache/BPB-VPN@v1.3.3": {
+    "app": "BPB VPN",
+    "repo": "bia-pain-bache/BPB-VPN",
+    "tag": "v1.3.3",
+    "url": "https://github.com/bia-pain-bache/BPB-VPN/releases/tag/v1.3.3",
+    "first_seen": "2026-12-03T11:57:23.149060+00:00",
+    "prerelease": true
+  },
+  "patterniha/PattNG@2.4.4-P78": {
+    "app": "PattNG",
+    "repo": "patterniha/PattNG",
+    "tag": "2.4.4-P78",
+    "url": "https://github.com/patterniha/PattNG/releases/tag/2.4.4-P78",
+    "first_seen": "2026-12-03T11:57:24.263825+00:00",
+    "prerelease": false
+  },
+  "umutxyp/Shroudly@v2.6.91": {
+    "app": "Shroudly",
+    "repo": "umutxyp/Shroudly",
+    "tag": "v2.6.91",
+    "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.6.91",
+    "first_seen": "2026-12-03T11:57:29.030131+00:00",
+    "prerelease": false
   }
 }
