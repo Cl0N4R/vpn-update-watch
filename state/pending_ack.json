@@ -574,5 +574,13 @@
     "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.6.91",
     "first_seen": "2026-12-03T11:57:29.030131+00:00",
     "prerelease": false
+  },
+  "umutxyp/Shroudly@v2.6.93": {
+    "app": "Shroudly",
+    "repo": "umutxyp/Shroudly",
+    "tag": "v2.6.93",
+    "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.6.93",
+    "first_seen": "2026-12-04T18:16:24.633243+00:00",
+    "prerelease": false
   }
 }

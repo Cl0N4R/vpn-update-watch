@@ -1,6 +1,6 @@
 # گزارش پایش نسخه‌ها
 
-آخرین بررسی (UTC): 2026-12-03T11:57:29.858710+00:00
+آخرین بررسی (UTC): 2026-12-04T18:16:25.113185+00:00
 
 > فقط داده‌های رسمی GitHub گزارش می‌شود؛ این ابزار درباره نصب یا ارتقا توصیه نمی‌کند.
 
@@ -608,6 +608,55 @@ Everything since v1.8.6 in one release — the 1.8.7 / 1.8.71 / 1.8.75 rounds pl
 
 
 ## Shroudly — `umutxyp/Shroudly`
+### Shroudly v2.6.93 (Stable)
+- Tag: `v2.6.93`
+- تاریخ انتشار: 2026-12-04T17:32:25Z
+- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.6.93
+- APKهای ARM64:
+  - [Shroudly-2.6.93-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.6.93/Shroudly-2.6.93-Android-arm64.apk)
+
+**یادداشت توسعه‌دهنده:**
+## Shroudly 2.6.93
+
+(2.6.92 was tagged but never released: its CI found that a site with addresses on one family only was looked up on the other family at every try. 2.6.93 is 2.6.92 with that fixed.)
+
+**Fixes from your reports: IPv6 when IPv4 is blocked, Riot games that kept dropping, Tor downloads, protection after sleep, and a clear message when Android refuses the VPN.**
+
+### Every system (Windows, macOS, Linux, Android, Android TV, iPhone, iPad, Mac, Apple TV)
+- A site every technique failed on over IPv4 is tried over IPv6 first for ten minutes. In an Iranian report, `pbs.twimg.com` and `video.twimg.com` (X's images and videos) were blocked over IPv4 after all 24 techniques, and opened over IPv6 in 3 to 13 tries. The IPv4 address kept connecting first (the connection itself works there), so every new connection went through the whole IPv4 ladder again, and X was slow or did not load. Now the other family goes first for that name. If it has no address there, this ends at once (no lookup per connection), and if it does not connect, the first family is used as before. A technique that gets through on IPv4 again ends it, and so does a new start. Not with "IPv4 only".
+
+### Windows, macOS, Linux
+- League of Legends and Valorant no longer drop every few minutes (Vanguard error 293 in a report). The autopilot saw a "network change" every few minutes because virtual adapters (Hyper-V, WSL, VirtualBox, VMware, Docker, Npcap, Bluetooth) changed their addresses. Each change cleared what it knew and moved Riot's connections between the proxy and the direct route. Now virtual adapters are not counted, a change must be seen twice in a row, and Riot's direct route is kept for two minutes after a change until it is checked again. The log says which adapter came or went.
+- Tor downloads again the first time a site needs it. dist.torproject.org keeps only the newest Tor Browser, so the pinned 16.0.1 answered 404 there (Iran). Shroudly's own copy on GitHub is tried first, then the Tor Project's archive, then dist. Every copy is checked against the same pinned SHA-256.
+- CI also tests the 32-bit Windows engine (start, use and stop, again and again) on Windows.
+
+### iPhone, iPad, Mac (App Store)
+- Protection no longer turns itself off after the device wakes from sleep. The tunnel checks every 15 seconds that the engine answers. Its clock kept running during sleep, so after waking it saw "the engine stopped answering" and ended protection (three times in a Russian report). Now the wait is measured in time the device was awake.
+
+### Android, Android TV
+- When Android refuses to start the VPN ("Cannot bind ShroudlyVpnService": seen after another VPN app, or on Xiaomi with Autostart off, until a restart), Shroudly says what to do instead of showing the error: restart the phone, and on Xiaomi, Redmi and POCO turn on Autostart. In 31 languages.
+
+### Tests
+- Engine unit test for the blocked family (kept, cleared by a technique that works, expired, bounded, forgotten on a new start, never with IPv4 only). Autopilot tests for virtual adapters and the two-minute hold. The Tor download test checks the new source order.
+
+### Downloads
+| OS | Intel / AMD (x64) | ARM |
+|----|-------------------|-----|
+| Windows 10 / 11 | `Shroudly-2.6.93-Windows-x64-Setup.exe` · 32-bit: `Shroudly-2.6.93-Windows-ia32-Setup.exe` | `Shroudly-2.6.93-Windows-arm64-Setup.exe` |
+| **Windows 7 / 8 / 8.1** | `Shroudly-2.6.93-Windows7-8-Setup.exe` (32- and 64-bit) | |
+| macOS 12+ | `Shroudly-2.6.93-macOS-x64.dmg` (Intel) | `Shroudly-2.6.93-macOS-arm64.dmg` (Apple Silicon) |
+| Debian / Ubuntu | `Shroudly-2.6.93-Linux-amd64.deb` | `Shroudly-2.6.93-Linux-arm64.AppImage` |
+| Arch / Manjaro | `Shroudly-2.6.93-Linux-x64.pacman` | AppImage |
+| Fedora / openSUSE / RHEL | `Shroudly-2.6.93-Linux-x86_64.rpm` | AppImage |
+| Any distribution | `Shroudly-2.6.93-Linux-x86_64.AppImage` | `Shroudly-2.6.93-Linux-arm64.AppImage` |
+| 32-bit ARM (armhf) | | `Shroudly-2.6.93-Linux-armv7l.AppImage` · `Shroudly-2.6.93-Linux-armv7l.deb` |
+| **Android 8+, Android TV, Google TV** | `Shroudly-2.6.93-Android.apk` (one APK for every device) | same |
+| Android, smaller | `Shroudly-2.6.93-Android-arm64.apk` (64-bit ARM phones only, most of them) · `Shroudly-2.6.93-Android-lite.apk` (every phone, without Tor) | same |
+| **iPhone / iPad (iOS 16+), Mac (macOS 13+)** | | [Get it on the App Store](https://apps.apple.com/app/id6830329471) (iPhone, iPad and Mac) · 2.6.93 with the TestFlight testers first · `Shroudly-2.6.93-iOS.ipa` for TrollStore · Apple TV (tvOS 17+): TestFlight testers |
+| **Google Play** (Android, Android TV) | [Get it on Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) | same |
+| **A Linux server** | [one line](https://github.com/umutxyp/Shroudly#on-a-server) | same |
+
+
 ### Shroudly v2.6.91 (Stable)
 - Tag: `v2.6.91`
 - تاریخ انتشار: 2026-12-02T23:44:55Z
@@ -775,42 +824,6 @@ Everything since v1.8.6 in one release — the 1.8.7 / 1.8.71 / 1.8.75 rounds pl
 | **Android 8+, Android TV, Google TV** | `Shroudly-2.6.88-Android.apk` (one APK for every device) | same |
 | Android, smaller | `Shroudly-2.6.88-Android-arm64.apk` (64-bit ARM phones only, most of them) · `Shroudly-2.6.88-Android-lite.apk` (every phone, without Tor) | same |
 | **iPhone / iPad (iOS 16+), Mac, Apple TV (tvOS 17+)** | | App Store: Mac 2.6.84 (2.6.87 in review), iPhone/iPad 2.6.82 in review; 2.6.88 with the TestFlight testers; `Shroudly-2.6.88-iOS.ipa` for TrollStore |
-| **Google Play** (Android, Android TV) | [Get it on Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) | same |
-| **A Linux server** | [one line](https://github.com/umutxyp/Shroudly#on-a-server) | same |
-
-
-### Shroudly v2.6.87 (Stable)
-- Tag: `v2.6.87`
-- تاریخ انتشار: 2026-11-20T13:22:13Z
-- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.6.87
-- APKهای ARM64:
-  - [Shroudly-2.6.87-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.6.87/Shroudly-2.6.87-Android-arm64.apk)
-
-**یادداشت توسعه‌دهنده:**
-## Shroudly 2.6.87
-
-**Advanced mode no longer asks for the administrator's permission again after a game or a Stop and Start; a site the last way out (Tor) does not reach no longer waits on it.**
-
-### Windows and Linux (Advanced mode)
-- Advanced mode stepped aside for a game's anti-cheat, or for the user's Stop, by ending its elevated engine, so coming back asked for the administrator's permission every time (a "shroudly-core" prompt after each game). Now it goes on standby instead: the packet hook let go and the WinDivert driver unloaded, so the anti-cheat sees no driver as before, while the engine waits; coming back takes the hook again with no prompt. Turned off by hand, at quit and before an update it stops for good, as before; an engine that cannot come back is started anew (one prompt). On Linux the same with the firewall rules and pkexec's password.
-
-### Every system with the last way out (Windows, macOS, Linux, Android, the Mac App Store app)
-- A name sent to the last way out first (the user's Tor list, or a name the network keeps cutting) waited up to 45 seconds on Tor at every connection when Tor was running but could not reach it, and an app gave up first (a report from India: Roblox Studio stuck at "Setting up server"). After two such misses the name goes the usual way at once for ten minutes, said once in the log.
-
-### Downloads
-| OS | Intel / AMD (x64) | ARM |
-|----|-------------------|-----|
-| Windows 10 / 11 | `Shroudly-2.6.87-Windows-x64-Setup.exe` · 32-bit: `Shroudly-2.6.87-Windows-ia32-Setup.exe` | `Shroudly-2.6.87-Windows-arm64-Setup.exe` |
-| **Windows 7 / 8 / 8.1** | `Shroudly-2.6.87-Windows7-8-Setup.exe` (32- and 64-bit) | |
-| macOS 12+ | `Shroudly-2.6.87-macOS-x64.dmg` (Intel) | `Shroudly-2.6.87-macOS-arm64.dmg` (Apple Silicon) |
-| Debian / Ubuntu | `Shroudly-2.6.87-Linux-amd64.deb` | `Shroudly-2.6.87-Linux-arm64.AppImage` |
-| Arch / Manjaro | `Shroudly-2.6.87-Linux-x64.pacman` | AppImage |
-| Fedora / openSUSE / RHEL | `Shroudly-2.6.87-Linux-x86_64.rpm` | AppImage |
-| Any distribution | `Shroudly-2.6.87-Linux-x86_64.AppImage` | `Shroudly-2.6.87-Linux-arm64.AppImage` |
-| 32-bit ARM (armhf) | | `Shroudly-2.6.87-Linux-armv7l.AppImage` · `Shroudly-2.6.87-Linux-armv7l.deb` |
-| **Android 8+, Android TV, Google TV** | `Shroudly-2.6.87-Android.apk` (one APK for every device) | same |
-| Android, smaller | `Shroudly-2.6.87-Android-arm64.apk` (64-bit ARM phones only, most of them) · `Shroudly-2.6.87-Android-lite.apk` (every phone, without Tor) | same |
-| **iPhone / iPad (iOS 16+), Mac, Apple TV (tvOS 17+)** | | App Store: iPhone/iPad 2.6.82 in review, Mac 2.6.84 in review; 2.6.87 with the TestFlight testers; `Shroudly-2.6.87-iOS.ipa` for TrollStore |
 | **Google Play** (Android, Android TV) | [Get it on Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) | same |
 | **A Linux server** | [one line](https://github.com/umutxyp/Shroudly#on-a-server) | same |
 
@@ -1045,5 +1058,6 @@ menu UI improved
 - BPB VPN — `v1.3.3` — Pre-release — https://github.com/bia-pain-bache/BPB-VPN/releases/tag/v1.3.3
 - PattNG — `2.4.4-P78` — Stable — https://github.com/patterniha/PattNG/releases/tag/2.4.4-P78
 - Shroudly — `v2.6.91` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.6.91
+- Shroudly — `v2.6.93` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.6.93
 
 برای ثبت آگاهی، پس از اعلام کاربر «متوجه شدم»، مورد مربوط باید از `state/pending_ack.json` حذف شود. تا پیش از آن، موارد pending در گزارش‌های بعدی تکرار می‌شوند.
