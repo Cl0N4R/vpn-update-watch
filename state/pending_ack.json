@@ -582,5 +582,37 @@
     "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.6.93",
     "first_seen": "2026-12-04T18:16:24.633243+00:00",
     "prerelease": false
+  },
+  "patterniha/PattNG@2.4.5-P79": {
+    "app": "PattNG",
+    "repo": "patterniha/PattNG",
+    "tag": "2.4.5-P79",
+    "url": "https://github.com/patterniha/PattNG/releases/tag/2.4.5-P79",
+    "first_seen": "2026-12-05T18:20:16.556324+00:00",
+    "prerelease": false
+  },
+  "KaringX/karing@v1.2.27.3005": {
+    "app": "Karing",
+    "repo": "KaringX/karing",
+    "tag": "v1.2.27.3005",
+    "url": "https://github.com/KaringX/karing/releases/tag/v1.2.27.3005",
+    "first_seen": "2026-12-05T18:20:17.074560+00:00",
+    "prerelease": true
+  },
+  "umutxyp/Shroudly@v2.6.95": {
+    "app": "Shroudly",
+    "repo": "umutxyp/Shroudly",
+    "tag": "v2.6.95",
+    "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.6.95",
+    "first_seen": "2026-12-05T18:20:19.292215+00:00",
+    "prerelease": false
+  },
+  "umutxyp/Shroudly@v2.6.94": {
+    "app": "Shroudly",
+    "repo": "umutxyp/Shroudly",
+    "tag": "v2.6.94",
+    "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.6.94",
+    "first_seen": "2026-12-05T18:20:19.292232+00:00",
+    "prerelease": false
   }
 }
