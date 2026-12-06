@@ -614,5 +614,13 @@
     "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.6.94",
     "first_seen": "2026-12-05T18:20:19.292232+00:00",
     "prerelease": false
+  },
+  "patterniha/PattNG@2.4.5-P80": {
+    "app": "PattNG",
+    "repo": "patterniha/PattNG",
+    "tag": "2.4.5-P80",
+    "url": "https://github.com/patterniha/PattNG/releases/tag/2.4.5-P80",
+    "first_seen": "2026-12-06T18:07:03.002101+00:00",
+    "prerelease": false
   }
 }

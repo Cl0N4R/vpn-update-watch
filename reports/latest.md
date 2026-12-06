@@ -1,6 +1,6 @@
 # گزارش پایش نسخه‌ها
 
-آخرین بررسی (UTC): 2026-12-05T18:20:19.838443+00:00
+آخرین بررسی (UTC): 2026-12-06T18:07:06.572445+00:00
 
 > فقط داده‌های رسمی GitHub گزارش می‌شود؛ این ابزار درباره نصب یا ارتقا توصیه نمی‌کند.
 
@@ -195,6 +195,17 @@ The Remote DNS only accepts IPv4 and IPv6 now to boost up performance specially 
 
 
 ## PattNG — `patterniha/PattNG`
+### PattNG v2.4.5-P80 (Stable)
+- Tag: `2.4.5-P80`
+- تاریخ انتشار: 2026-12-05T21:11:39Z
+- صفحه رسمی: https://github.com/patterniha/PattNG/releases/tag/2.4.5-P80
+- APKهای ARM64:
+  - [PattNG_2.4.5-P80_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.5-P80/PattNG_2.4.5-P80_arm64-v8a.apk)
+  - [PattNG_fdroid_2.4.5-P80_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.5-P80/PattNG_fdroid_2.4.5-P80_arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+Fix geo files update bug
+
 ### PattNG v2.4.5-P79 (Stable)
 - Tag: `2.4.5-P79`
 - تاریخ انتشار: 2026-12-05T12:15:00Z
@@ -235,17 +246,6 @@ The Remote DNS only accepts IPv4 and IPv6 now to boost up performance specially 
 - APKهای ARM64:
   - [PattNG_2.4.1-P76_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.1-P76/PattNG_2.4.1-P76_arm64-v8a.apk)
   - [PattNG_fdroid_2.4.1-P76_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.1-P76/PattNG_fdroid_2.4.1-P76_arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-.
-
-### PattNG v2.4.1-P75 (Stable)
-- Tag: `2.4.1-P75`
-- تاریخ انتشار: 2026-11-24T23:42:10Z
-- صفحه رسمی: https://github.com/patterniha/PattNG/releases/tag/2.4.1-P75
-- APKهای ARM64:
-  - [PattNG_2.4.1-P75_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.1-P75/PattNG_2.4.1-P75_arm64-v8a.apk)
-  - [PattNG_fdroid_2.4.1-P75_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.1-P75/PattNG_fdroid_2.4.1-P75_arm64-v8a.apk)
 
 **یادداشت توسعه‌دهنده:**
 .
@@ -1051,5 +1051,6 @@ menu UI improved
 - Karing — `v1.2.27.3005` — Pre-release — https://github.com/KaringX/karing/releases/tag/v1.2.27.3005
 - Shroudly — `v2.6.95` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.6.95
 - Shroudly — `v2.6.94` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.6.94
+- PattNG — `2.4.5-P80` — Stable — https://github.com/patterniha/PattNG/releases/tag/2.4.5-P80
 
 برای ثبت آگاهی، پس از اعلام کاربر «متوجه شدم»، مورد مربوط باید از `state/pending_ack.json` حذف شود. تا پیش از آن، موارد pending در گزارش‌های بعدی تکرار می‌شوند.

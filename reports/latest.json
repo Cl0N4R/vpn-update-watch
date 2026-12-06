@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-05T18:20:19.838443+00:00",
+  "checked_at_utc": "2026-12-06T18:07:06.572445+00:00",
   "device": {
     "android_version": 13,
     "architecture": "arm64-v8a",
@@ -440,6 +440,133 @@
       "installed_version": "2.3.12-P66",
       "error": null,
       "releases": [
+        {
+          "tag": "2.4.5-P80",
+          "title": "PattNG v2.4.5-P80",
+          "published_at": "2026-12-05T21:11:39Z",
+          "prerelease": false,
+          "url": "https://github.com/patterniha/PattNG/releases/tag/2.4.5-P80",
+          "notes": "Fix geo files update bug",
+          "arm64_apks": [
+            {
+              "name": "PattNG_2.4.5-P80_arm64-v8a.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.5-P80/PattNG_2.4.5-P80_arm64-v8a.apk",
+              "size": 83031531
+            },
+            {
+              "name": "PattNG_fdroid_2.4.5-P80_arm64-v8a.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.5-P80/PattNG_fdroid_2.4.5-P80_arm64-v8a.apk",
+              "size": 83030631
+            }
+          ],
+          "assets": [
+            {
+              "name": "PattNG-public-key.asc",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.5-P80/PattNG-public-key.asc",
+              "size": 1688
+            },
+            {
+              "name": "PattNG_2.4.5-P80_arm64-v8a.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.5-P80/PattNG_2.4.5-P80_arm64-v8a.apk",
+              "size": 83031531
+            },
+            {
+              "name": "PattNG_2.4.5-P80_arm64-v8a.apk.sig",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.5-P80/PattNG_2.4.5-P80_arm64-v8a.apk.sig",
+              "size": 566
+            },
+            {
+              "name": "PattNG_2.4.5-P80_armeabi-v7a.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.5-P80/PattNG_2.4.5-P80_armeabi-v7a.apk",
+              "size": 83616887
+            },
+            {
+              "name": "PattNG_2.4.5-P80_armeabi-v7a.apk.sig",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.5-P80/PattNG_2.4.5-P80_armeabi-v7a.apk.sig",
+              "size": 566
+            },
+            {
+              "name": "PattNG_2.4.5-P80_universal.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.5-P80/PattNG_2.4.5-P80_universal.apk",
+              "size": 169288879
+            },
+            {
+              "name": "PattNG_2.4.5-P80_universal.apk.sig",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.5-P80/PattNG_2.4.5-P80_universal.apk.sig",
+              "size": 566
+            },
+            {
+              "name": "PattNG_2.4.5-P80_x86.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.5-P80/PattNG_2.4.5-P80_x86.apk",
+              "size": 62700994
+            },
+            {
+              "name": "PattNG_2.4.5-P80_x86.apk.sig",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.5-P80/PattNG_2.4.5-P80_x86.apk.sig",
+              "size": 566
+            },
+            {
+              "name": "PattNG_2.4.5-P80_x86_64.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.5-P80/PattNG_2.4.5-P80_x86_64.apk",
+              "size": 86615577
+            },
+            {
+              "name": "PattNG_2.4.5-P80_x86_64.apk.sig",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.5-P80/PattNG_2.4.5-P80_x86_64.apk.sig",
+              "size": 566
+            },
+            {
+              "name": "PattNG_fdroid_2.4.5-P80_arm64-v8a.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.5-P80/PattNG_fdroid_2.4.5-P80_arm64-v8a.apk",
+              "size": 83030631
+            },
+            {
+              "name": "PattNG_fdroid_2.4.5-P80_arm64-v8a.apk.sig",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.5-P80/PattNG_fdroid_2.4.5-P80_arm64-v8a.apk.sig",
+              "size": 566
+            },
+            {
+              "name": "PattNG_fdroid_2.4.5-P80_armeabi-v7a.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.5-P80/PattNG_fdroid_2.4.5-P80_armeabi-v7a.apk",
+              "size": 83615991
+            },
+            {
+              "name": "PattNG_fdroid_2.4.5-P80_armeabi-v7a.apk.sig",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.5-P80/PattNG_fdroid_2.4.5-P80_armeabi-v7a.apk.sig",
+              "size": 566
+            },
+            {
+              "name": "PattNG_fdroid_2.4.5-P80_universal.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.5-P80/PattNG_fdroid_2.4.5-P80_universal.apk",
+              "size": 169287979
+            },
+            {
+              "name": "PattNG_fdroid_2.4.5-P80_universal.apk.sig",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.5-P80/PattNG_fdroid_2.4.5-P80_universal.apk.sig",
+              "size": 566
+            },
+            {
+              "name": "PattNG_fdroid_2.4.5-P80_x86.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.5-P80/PattNG_fdroid_2.4.5-P80_x86.apk",
+              "size": 62700094
+            },
+            {
+              "name": "PattNG_fdroid_2.4.5-P80_x86.apk.sig",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.5-P80/PattNG_fdroid_2.4.5-P80_x86.apk.sig",
+              "size": 566
+            },
+            {
+              "name": "PattNG_fdroid_2.4.5-P80_x86_64.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.5-P80/PattNG_fdroid_2.4.5-P80_x86_64.apk",
+              "size": 86614681
+            },
+            {
+              "name": "PattNG_fdroid_2.4.5-P80_x86_64.apk.sig",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.5-P80/PattNG_fdroid_2.4.5-P80_x86_64.apk.sig",
+              "size": 566
+            }
+          ]
+        },
         {
           "tag": "2.4.5-P79",
           "title": "PattNG v2.4.5-P79",
@@ -2839,128 +2966,6 @@
             {
               "name": "PattNG_2.3.10-P60_x86_64.apk.sig",
               "url": "https://github.com/patterniha/PattNG/releases/download/2.3.10-P60/PattNG_2.3.10-P60_x86_64.apk.sig",
-              "size": 566
-            }
-          ]
-        },
-        {
-          "tag": "2.3.10-P59",
-          "title": "PattNG v2.3.10-P59",
-          "published_at": "2026-10-03T23:47:34Z",
-          "prerelease": false,
-          "url": "https://github.com/patterniha/PattNG/releases/tag/2.3.10-P59",
-          "notes": ".",
-          "arm64_apks": [
-            {
-              "name": "PattNG_2.3.10-P59-fdroid_arm64-v8a.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.10-P59/PattNG_2.3.10-P59-fdroid_arm64-v8a.apk",
-              "size": 76218211
-            },
-            {
-              "name": "PattNG_2.3.10-P59_arm64-v8a.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.10-P59/PattNG_2.3.10-P59_arm64-v8a.apk",
-              "size": 76218707
-            }
-          ],
-          "assets": [
-            {
-              "name": "PattNG_2.3.10-P59-fdroid_arm64-v8a.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.10-P59/PattNG_2.3.10-P59-fdroid_arm64-v8a.apk",
-              "size": 76218211
-            },
-            {
-              "name": "PattNG_2.3.10-P59-fdroid_arm64-v8a.apk.sig",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.10-P59/PattNG_2.3.10-P59-fdroid_arm64-v8a.apk.sig",
-              "size": 566
-            },
-            {
-              "name": "PattNG_2.3.10-P59-fdroid_armeabi-v7a.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.10-P59/PattNG_2.3.10-P59-fdroid_armeabi-v7a.apk",
-              "size": 76747815
-            },
-            {
-              "name": "PattNG_2.3.10-P59-fdroid_armeabi-v7a.apk.sig",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.10-P59/PattNG_2.3.10-P59-fdroid_armeabi-v7a.apk.sig",
-              "size": 566
-            },
-            {
-              "name": "PattNG_2.3.10-P59-fdroid_universal.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.10-P59/PattNG_2.3.10-P59-fdroid_universal.apk",
-              "size": 162949239
-            },
-            {
-              "name": "PattNG_2.3.10-P59-fdroid_universal.apk.sig",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.10-P59/PattNG_2.3.10-P59-fdroid_universal.apk.sig",
-              "size": 566
-            },
-            {
-              "name": "PattNG_2.3.10-P59-fdroid_x86.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.10-P59/PattNG_2.3.10-P59-fdroid_x86.apk",
-              "size": 55969278
-            },
-            {
-              "name": "PattNG_2.3.10-P59-fdroid_x86.apk.sig",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.10-P59/PattNG_2.3.10-P59-fdroid_x86.apk.sig",
-              "size": 566
-            },
-            {
-              "name": "PattNG_2.3.10-P59-fdroid_x86_64.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.10-P59/PattNG_2.3.10-P59-fdroid_x86_64.apk",
-              "size": 79768433
-            },
-            {
-              "name": "PattNG_2.3.10-P59-fdroid_x86_64.apk.sig",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.10-P59/PattNG_2.3.10-P59-fdroid_x86_64.apk.sig",
-              "size": 566
-            },
-            {
-              "name": "PattNG_2.3.10-P59_arm64-v8a.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.10-P59/PattNG_2.3.10-P59_arm64-v8a.apk",
-              "size": 76218707
-            },
-            {
-              "name": "PattNG_2.3.10-P59_arm64-v8a.apk.sig",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.10-P59/PattNG_2.3.10-P59_arm64-v8a.apk.sig",
-              "size": 566
-            },
-            {
-              "name": "PattNG_2.3.10-P59_armeabi-v7a.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.10-P59/PattNG_2.3.10-P59_armeabi-v7a.apk",
-              "size": 76748311
-            },
-            {
-              "name": "PattNG_2.3.10-P59_armeabi-v7a.apk.sig",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.10-P59/PattNG_2.3.10-P59_armeabi-v7a.apk.sig",
-              "size": 566
-            },
-            {
-              "name": "PattNG_2.3.10-P59_universal.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.10-P59/PattNG_2.3.10-P59_universal.apk",
-              "size": 162949735
-            },
-            {
-              "name": "PattNG_2.3.10-P59_universal.apk.sig",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.10-P59/PattNG_2.3.10-P59_universal.apk.sig",
-              "size": 566
-            },
-            {
-              "name": "PattNG_2.3.10-P59_x86.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.10-P59/PattNG_2.3.10-P59_x86.apk",
-              "size": 55969774
-            },
-            {
-              "name": "PattNG_2.3.10-P59_x86.apk.sig",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.10-P59/PattNG_2.3.10-P59_x86.apk.sig",
-              "size": 566
-            },
-            {
-              "name": "PattNG_2.3.10-P59_x86_64.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.10-P59/PattNG_2.3.10-P59_x86_64.apk",
-              "size": 79768929
-            },
-            {
-              "name": "PattNG_2.3.10-P59_x86_64.apk.sig",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.10-P59/PattNG_2.3.10-P59_x86_64.apk.sig",
               "size": 566
             }
           ]
@@ -10590,6 +10595,14 @@
       "tag": "v2.6.94",
       "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.6.94",
       "first_seen": "2026-12-05T18:20:19.292232+00:00",
+      "prerelease": false
+    },
+    {
+      "app": "PattNG",
+      "repo": "patterniha/PattNG",
+      "tag": "2.4.5-P80",
+      "url": "https://github.com/patterniha/PattNG/releases/tag/2.4.5-P80",
+      "first_seen": "2026-12-06T18:07:03.002101+00:00",
       "prerelease": false
     }
   ]
