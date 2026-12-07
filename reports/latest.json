@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-06T18:07:06.572445+00:00",
+  "checked_at_utc": "2026-12-07T23:10:21.518592+00:00",
   "device": {
     "android_version": 13,
     "architecture": "arm64-v8a",
@@ -2979,6 +2979,73 @@
       "error": null,
       "releases": [
         {
+          "tag": "v1.2.27.3006",
+          "title": "v1.2.27.3006",
+          "published_at": "2026-12-07T04:23:51Z",
+          "prerelease": true,
+          "url": "https://github.com/KaringX/karing/releases/tag/v1.2.27.3006",
+          "notes": "1. Fixed a layout error that prevented content from being displayed (introduced in 3005) #2188\r\n2. Renamed `removeRealityX25519MLKEM768` to `supportX25519MLKEM768`; the `support_x25519mlkem768` attribute can now be configured for individual nodes via Clash (`support_x25519mlkem768`) or V2Ray (`supportX25519MLKEM768`) configurations.\r\n3. Fixed an issue where ISP-related notifications would persist after an ISP was unbound.\r\n\r\n\r\niOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552",
+          "arm64_apks": [
+            {
+              "name": "karing_1.2.27.3006_android_arm64-v8a.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3006/karing_1.2.27.3006_android_arm64-v8a.apk",
+              "size": 61550352
+            }
+          ],
+          "assets": [
+            {
+              "name": "karing_1.2.27.3006_android_arm.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3006/karing_1.2.27.3006_android_arm.apk",
+              "size": 108004548
+            },
+            {
+              "name": "karing_1.2.27.3006_android_arm64-v8a.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3006/karing_1.2.27.3006_android_arm64-v8a.apk",
+              "size": 61550352
+            },
+            {
+              "name": "karing_1.2.27.3006_android_armeabi-v7a.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3006/karing_1.2.27.3006_android_armeabi-v7a.apk",
+              "size": 61979258
+            },
+            {
+              "name": "karing_1.2.27.3006_linux_amd64.AppImage",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3006/karing_1.2.27.3006_linux_amd64.AppImage",
+              "size": 73636344
+            },
+            {
+              "name": "karing_1.2.27.3006_linux_amd64.deb",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3006/karing_1.2.27.3006_linux_amd64.deb",
+              "size": 50901334
+            },
+            {
+              "name": "karing_1.2.27.3006_linux_amd64.rpm",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3006/karing_1.2.27.3006_linux_amd64.rpm",
+              "size": 62844573
+            },
+            {
+              "name": "karing_1.2.27.3006_macos_universal.dmg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3006/karing_1.2.27.3006_macos_universal.dmg",
+              "size": 121289305
+            },
+            {
+              "name": "karing_1.2.27.3006_macos_universal.pkg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3006/karing_1.2.27.3006_macos_universal.pkg",
+              "size": 122071559
+            },
+            {
+              "name": "karing_1.2.27.3006_windows_x64.exe",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3006/karing_1.2.27.3006_windows_x64.exe",
+              "size": 52360980
+            },
+            {
+              "name": "karing_1.2.27.3006_windows_x64.zip",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3006/karing_1.2.27.3006_windows_x64.zip",
+              "size": 75490798
+            }
+          ]
+        },
+        {
           "tag": "v1.2.27.3005",
           "title": "v1.2.27.3005",
           "published_at": "2026-12-05T03:29:53Z",
@@ -2993,26 +3060,6 @@
             }
           ],
           "assets": [
-            {
-              "name": "karing_1.2.27.3005_windows_x64.exe",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3005/karing_1.2.27.3005_windows_x64.exe",
-              "size": 52370507
-            },
-            {
-              "name": "karing_1.2.27.3005_windows_x64.zip",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3005/karing_1.2.27.3005_windows_x64.zip",
-              "size": 75495626
-            },
-            {
-              "name": "karing_1.2.27.3005_macos_universal.dmg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3005/karing_1.2.27.3005_macos_universal.dmg",
-              "size": 121283711
-            },
-            {
-              "name": "karing_1.2.27.3005_macos_universal.pkg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3005/karing_1.2.27.3005_macos_universal.pkg",
-              "size": 122068043
-            },
             {
               "name": "karing_1.2.27.3005_android_arm.apk",
               "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3005/karing_1.2.27.3005_android_arm.apk",
@@ -3029,6 +3076,11 @@
               "size": 61975798
             },
             {
+              "name": "karing_1.2.27.3005_linux_amd64.AppImage",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3005/karing_1.2.27.3005_linux_amd64.AppImage",
+              "size": 73632248
+            },
+            {
               "name": "karing_1.2.27.3005_linux_amd64.deb",
               "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3005/karing_1.2.27.3005_linux_amd64.deb",
               "size": 50903598
@@ -3039,9 +3091,24 @@
               "size": 62839143
             },
             {
-              "name": "karing_1.2.27.3005_linux_amd64.AppImage",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3005/karing_1.2.27.3005_linux_amd64.AppImage",
-              "size": 73632248
+              "name": "karing_1.2.27.3005_macos_universal.dmg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3005/karing_1.2.27.3005_macos_universal.dmg",
+              "size": 121283711
+            },
+            {
+              "name": "karing_1.2.27.3005_macos_universal.pkg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3005/karing_1.2.27.3005_macos_universal.pkg",
+              "size": 122068043
+            },
+            {
+              "name": "karing_1.2.27.3005_windows_x64.exe",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3005/karing_1.2.27.3005_windows_x64.exe",
+              "size": 52370507
+            },
+            {
+              "name": "karing_1.2.27.3005_windows_x64.zip",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3005/karing_1.2.27.3005_windows_x64.zip",
+              "size": 75495626
             }
           ]
         },
@@ -3076,24 +3143,9 @@
               "size": 61990274
             },
             {
-              "name": "karing_1.2.27.3004_windows_x64.exe",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3004/karing_1.2.27.3004_windows_x64.exe",
-              "size": 52372627
-            },
-            {
-              "name": "karing_1.2.27.3004_windows_x64.zip",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3004/karing_1.2.27.3004_windows_x64.zip",
-              "size": 75504667
-            },
-            {
-              "name": "karing_1.2.27.3004_macos_universal.pkg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3004/karing_1.2.27.3004_macos_universal.pkg",
-              "size": 122083200
-            },
-            {
-              "name": "karing_1.2.27.3004_macos_universal.dmg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3004/karing_1.2.27.3004_macos_universal.dmg",
-              "size": 121295249
+              "name": "karing_1.2.27.3004_linux_amd64.AppImage",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3004/karing_1.2.27.3004_linux_amd64.AppImage",
+              "size": 73652728
             },
             {
               "name": "karing_1.2.27.3004_linux_amd64.deb",
@@ -3106,9 +3158,24 @@
               "size": 62863581
             },
             {
-              "name": "karing_1.2.27.3004_linux_amd64.AppImage",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3004/karing_1.2.27.3004_linux_amd64.AppImage",
-              "size": 73652728
+              "name": "karing_1.2.27.3004_macos_universal.dmg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3004/karing_1.2.27.3004_macos_universal.dmg",
+              "size": 121295249
+            },
+            {
+              "name": "karing_1.2.27.3004_macos_universal.pkg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3004/karing_1.2.27.3004_macos_universal.pkg",
+              "size": 122083200
+            },
+            {
+              "name": "karing_1.2.27.3004_windows_x64.exe",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3004/karing_1.2.27.3004_windows_x64.exe",
+              "size": 52372627
+            },
+            {
+              "name": "karing_1.2.27.3004_windows_x64.zip",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3004/karing_1.2.27.3004_windows_x64.zip",
+              "size": 75504667
             }
           ]
         },
@@ -3128,11 +3195,6 @@
           ],
           "assets": [
             {
-              "name": "karing_1.2.27.3003_windows_x64.exe",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3003/karing_1.2.27.3003_windows_x64.exe",
-              "size": 52372109
-            },
-            {
               "name": "karing_1.2.27.3003_android_arm.apk",
               "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3003/karing_1.2.27.3003_android_arm.apk",
               "size": 108020612
@@ -3148,19 +3210,9 @@
               "size": 61986018
             },
             {
-              "name": "karing_1.2.27.3003_windows_x64.zip",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3003/karing_1.2.27.3003_windows_x64.zip",
-              "size": 75505032
-            },
-            {
-              "name": "karing_1.2.27.3003_macos_universal.dmg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3003/karing_1.2.27.3003_macos_universal.dmg",
-              "size": 119026999
-            },
-            {
-              "name": "karing_1.2.27.3003_macos_universal.pkg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3003/karing_1.2.27.3003_macos_universal.pkg",
-              "size": 119819239
+              "name": "karing_1.2.27.3003_linux_amd64.AppImage",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3003/karing_1.2.27.3003_linux_amd64.AppImage",
+              "size": 73378296
             },
             {
               "name": "karing_1.2.27.3003_linux_amd64.deb",
@@ -3173,9 +3225,24 @@
               "size": 62570195
             },
             {
-              "name": "karing_1.2.27.3003_linux_amd64.AppImage",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3003/karing_1.2.27.3003_linux_amd64.AppImage",
-              "size": 73378296
+              "name": "karing_1.2.27.3003_macos_universal.dmg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3003/karing_1.2.27.3003_macos_universal.dmg",
+              "size": 119026999
+            },
+            {
+              "name": "karing_1.2.27.3003_macos_universal.pkg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3003/karing_1.2.27.3003_macos_universal.pkg",
+              "size": 119819239
+            },
+            {
+              "name": "karing_1.2.27.3003_windows_x64.exe",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3003/karing_1.2.27.3003_windows_x64.exe",
+              "size": 52372109
+            },
+            {
+              "name": "karing_1.2.27.3003_windows_x64.zip",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3003/karing_1.2.27.3003_windows_x64.zip",
+              "size": 75505032
             }
           ]
         },
@@ -3210,6 +3277,26 @@
               "size": 61969454
             },
             {
+              "name": "karing_1.2.27.3002_linux_amd64.AppImage",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3002/karing_1.2.27.3002_linux_amd64.AppImage",
+              "size": 73644536
+            },
+            {
+              "name": "karing_1.2.27.3002_linux_amd64.deb",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3002/karing_1.2.27.3002_linux_amd64.deb",
+              "size": 50932490
+            },
+            {
+              "name": "karing_1.2.27.3002_linux_amd64.rpm",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3002/karing_1.2.27.3002_linux_amd64.rpm",
+              "size": 62852667
+            },
+            {
+              "name": "karing_1.2.27.3002_macos_universal.dmg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3002/karing_1.2.27.3002_macos_universal.dmg",
+              "size": 119006751
+            },
+            {
               "name": "karing_1.2.27.3002_macos_universal.pkg",
               "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3002/karing_1.2.27.3002_macos_universal.pkg",
               "size": 119788088
@@ -3223,26 +3310,6 @@
               "name": "karing_1.2.27.3002_windows_x64.zip",
               "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3002/karing_1.2.27.3002_windows_x64.zip",
               "size": 75498384
-            },
-            {
-              "name": "karing_1.2.27.3002_macos_universal.dmg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3002/karing_1.2.27.3002_macos_universal.dmg",
-              "size": 119006751
-            },
-            {
-              "name": "karing_1.2.27.3002_linux_amd64.deb",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3002/karing_1.2.27.3002_linux_amd64.deb",
-              "size": 50932490
-            },
-            {
-              "name": "karing_1.2.27.3002_linux_amd64.rpm",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3002/karing_1.2.27.3002_linux_amd64.rpm",
-              "size": 62852667
-            },
-            {
-              "name": "karing_1.2.27.3002_linux_amd64.AppImage",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3002/karing_1.2.27.3002_linux_amd64.AppImage",
-              "size": 73644536
             }
           ]
         },
@@ -3277,9 +3344,19 @@
               "size": 61718006
             },
             {
+              "name": "karing_1.2.27.3001_linux_amd64.AppImage",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3001/karing_1.2.27.3001_linux_amd64.AppImage",
+              "size": 73542136
+            },
+            {
               "name": "karing_1.2.27.3001_linux_amd64.deb",
               "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3001/karing_1.2.27.3001_linux_amd64.deb",
               "size": 50837454
+            },
+            {
+              "name": "karing_1.2.27.3001_linux_amd64.rpm",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3001/karing_1.2.27.3001_linux_amd64.rpm",
+              "size": 62750136
             },
             {
               "name": "karing_1.2.27.3001_macos_universal.dmg",
@@ -3300,16 +3377,6 @@
               "name": "karing_1.2.27.3001_windows_x64.zip",
               "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3001/karing_1.2.27.3001_windows_x64.zip",
               "size": 75419134
-            },
-            {
-              "name": "karing_1.2.27.3001_linux_amd64.rpm",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3001/karing_1.2.27.3001_linux_amd64.rpm",
-              "size": 62750136
-            },
-            {
-              "name": "karing_1.2.27.3001_linux_amd64.AppImage",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3001/karing_1.2.27.3001_linux_amd64.AppImage",
-              "size": 73542136
             }
           ]
         },
@@ -3344,6 +3411,21 @@
               "size": 62026732
             },
             {
+              "name": "karing_1.2.27.3000_linux_amd64.AppImage",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3000/karing_1.2.27.3000_linux_amd64.AppImage",
+              "size": 73701880
+            },
+            {
+              "name": "karing_1.2.27.3000_linux_amd64.deb",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3000/karing_1.2.27.3000_linux_amd64.deb",
+              "size": 50990624
+            },
+            {
+              "name": "karing_1.2.27.3000_linux_amd64.rpm",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3000/karing_1.2.27.3000_linux_amd64.rpm",
+              "size": 62936975
+            },
+            {
               "name": "karing_1.2.27.3000_macos_universal.dmg",
               "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3000/karing_1.2.27.3000_macos_universal.dmg",
               "size": 117028723
@@ -3362,21 +3444,6 @@
               "name": "karing_1.2.27.3000_windows_x64.zip",
               "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3000/karing_1.2.27.3000_windows_x64.zip",
               "size": 75091547
-            },
-            {
-              "name": "karing_1.2.27.3000_linux_amd64.deb",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3000/karing_1.2.27.3000_linux_amd64.deb",
-              "size": 50990624
-            },
-            {
-              "name": "karing_1.2.27.3000_linux_amd64.rpm",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3000/karing_1.2.27.3000_linux_amd64.rpm",
-              "size": 62936975
-            },
-            {
-              "name": "karing_1.2.27.3000_linux_amd64.AppImage",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3000/karing_1.2.27.3000_linux_amd64.AppImage",
-              "size": 73701880
             }
           ]
         },
@@ -3411,6 +3478,21 @@
               "size": 61187466
             },
             {
+              "name": "karing_1.2.26.2934_linux_amd64.AppImage",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2934/karing_1.2.26.2934_linux_amd64.AppImage",
+              "size": 73660920
+            },
+            {
+              "name": "karing_1.2.26.2934_linux_amd64.deb",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2934/karing_1.2.26.2934_linux_amd64.deb",
+              "size": 50941916
+            },
+            {
+              "name": "karing_1.2.26.2934_linux_amd64.rpm",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2934/karing_1.2.26.2934_linux_amd64.rpm",
+              "size": 62880356
+            },
+            {
               "name": "karing_1.2.26.2934_macos_universal.dmg",
               "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2934/karing_1.2.26.2934_macos_universal.dmg",
               "size": 116908954
@@ -3429,21 +3511,6 @@
               "name": "karing_1.2.26.2934_windows_x64.zip",
               "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2934/karing_1.2.26.2934_windows_x64.zip",
               "size": 75023225
-            },
-            {
-              "name": "karing_1.2.26.2934_linux_amd64.deb",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2934/karing_1.2.26.2934_linux_amd64.deb",
-              "size": 50941916
-            },
-            {
-              "name": "karing_1.2.26.2934_linux_amd64.rpm",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2934/karing_1.2.26.2934_linux_amd64.rpm",
-              "size": 62880356
-            },
-            {
-              "name": "karing_1.2.26.2934_linux_amd64.AppImage",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2934/karing_1.2.26.2934_linux_amd64.AppImage",
-              "size": 73660920
             }
           ]
         },
@@ -3463,26 +3530,6 @@
           ],
           "assets": [
             {
-              "name": "karing_1.2.26.2933_windows_x64.exe",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2933/karing_1.2.26.2933_windows_x64.exe",
-              "size": 52022018
-            },
-            {
-              "name": "karing_1.2.26.2933_windows_x64.zip",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2933/karing_1.2.26.2933_windows_x64.zip",
-              "size": 74998934
-            },
-            {
-              "name": "karing_1.2.26.2933_macos_universal.pkg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2933/karing_1.2.26.2933_macos_universal.pkg",
-              "size": 117619662
-            },
-            {
-              "name": "karing_1.2.26.2933_macos_universal.dmg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2933/karing_1.2.26.2933_macos_universal.dmg",
-              "size": 116858838
-            },
-            {
               "name": "karing_1.2.26.2933_android_arm.apk",
               "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2933/karing_1.2.26.2933_android_arm.apk",
               "size": 106530112
@@ -3498,6 +3545,11 @@
               "size": 61165690
             },
             {
+              "name": "karing_1.2.26.2933_linux_amd64.AppImage",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2933/karing_1.2.26.2933_linux_amd64.AppImage",
+              "size": 73628152
+            },
+            {
               "name": "karing_1.2.26.2933_linux_amd64.deb",
               "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2933/karing_1.2.26.2933_linux_amd64.deb",
               "size": 50943330
@@ -3508,9 +3560,24 @@
               "size": 62859727
             },
             {
-              "name": "karing_1.2.26.2933_linux_amd64.AppImage",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2933/karing_1.2.26.2933_linux_amd64.AppImage",
-              "size": 73628152
+              "name": "karing_1.2.26.2933_macos_universal.dmg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2933/karing_1.2.26.2933_macos_universal.dmg",
+              "size": 116858838
+            },
+            {
+              "name": "karing_1.2.26.2933_macos_universal.pkg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2933/karing_1.2.26.2933_macos_universal.pkg",
+              "size": 117619662
+            },
+            {
+              "name": "karing_1.2.26.2933_windows_x64.exe",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2933/karing_1.2.26.2933_windows_x64.exe",
+              "size": 52022018
+            },
+            {
+              "name": "karing_1.2.26.2933_windows_x64.zip",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2933/karing_1.2.26.2933_windows_x64.zip",
+              "size": 74998934
             }
           ]
         },
@@ -3530,26 +3597,6 @@
           ],
           "assets": [
             {
-              "name": "karing_1.2.26.2932_windows_x64.exe",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2932/karing_1.2.26.2932_windows_x64.exe",
-              "size": 52031011
-            },
-            {
-              "name": "karing_1.2.26.2932_windows_x64.zip",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2932/karing_1.2.26.2932_windows_x64.zip",
-              "size": 75000978
-            },
-            {
-              "name": "karing_1.2.26.2932_macos_universal.dmg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2932/karing_1.2.26.2932_macos_universal.dmg",
-              "size": 116879271
-            },
-            {
-              "name": "karing_1.2.26.2932_macos_universal.pkg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2932/karing_1.2.26.2932_macos_universal.pkg",
-              "size": 117639447
-            },
-            {
               "name": "karing_1.2.26.2932_android_arm.apk",
               "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2932/karing_1.2.26.2932_android_arm.apk",
               "size": 105279046
@@ -3565,6 +3612,11 @@
               "size": 60576000
             },
             {
+              "name": "karing_1.2.26.2932_linux_amd64.AppImage",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2932/karing_1.2.26.2932_linux_amd64.AppImage",
+              "size": 73144824
+            },
+            {
               "name": "karing_1.2.26.2932_linux_amd64.deb",
               "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2932/karing_1.2.26.2932_linux_amd64.deb",
               "size": 50430722
@@ -3575,9 +3627,24 @@
               "size": 62159391
             },
             {
-              "name": "karing_1.2.26.2932_linux_amd64.AppImage",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2932/karing_1.2.26.2932_linux_amd64.AppImage",
-              "size": 73144824
+              "name": "karing_1.2.26.2932_macos_universal.dmg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2932/karing_1.2.26.2932_macos_universal.dmg",
+              "size": 116879271
+            },
+            {
+              "name": "karing_1.2.26.2932_macos_universal.pkg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2932/karing_1.2.26.2932_macos_universal.pkg",
+              "size": 117639447
+            },
+            {
+              "name": "karing_1.2.26.2932_windows_x64.exe",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2932/karing_1.2.26.2932_windows_x64.exe",
+              "size": 52031011
+            },
+            {
+              "name": "karing_1.2.26.2932_windows_x64.zip",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2932/karing_1.2.26.2932_windows_x64.zip",
+              "size": 75000978
             }
           ]
         },
@@ -3612,24 +3679,9 @@
               "size": 60576644
             },
             {
-              "name": "karing_1.2.26.2931_windows_x64.exe",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2931/karing_1.2.26.2931_windows_x64.exe",
-              "size": 52038253
-            },
-            {
-              "name": "karing_1.2.26.2931_windows_x64.zip",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2931/karing_1.2.26.2931_windows_x64.zip",
-              "size": 74999841
-            },
-            {
-              "name": "karing_1.2.26.2931_macos_universal.dmg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2931/karing_1.2.26.2931_macos_universal.dmg",
-              "size": 119253885
-            },
-            {
-              "name": "karing_1.2.26.2931_macos_universal.pkg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2931/karing_1.2.26.2931_macos_universal.pkg",
-              "size": 117640054
+              "name": "karing_1.2.26.2931_linux_amd64.AppImage",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2931/karing_1.2.26.2931_linux_amd64.AppImage",
+              "size": 73157112
             },
             {
               "name": "karing_1.2.26.2931_linux_amd64.deb",
@@ -3642,9 +3694,24 @@
               "size": 62159613
             },
             {
-              "name": "karing_1.2.26.2931_linux_amd64.AppImage",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2931/karing_1.2.26.2931_linux_amd64.AppImage",
-              "size": 73157112
+              "name": "karing_1.2.26.2931_macos_universal.dmg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2931/karing_1.2.26.2931_macos_universal.dmg",
+              "size": 119253885
+            },
+            {
+              "name": "karing_1.2.26.2931_macos_universal.pkg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2931/karing_1.2.26.2931_macos_universal.pkg",
+              "size": 117640054
+            },
+            {
+              "name": "karing_1.2.26.2931_windows_x64.exe",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2931/karing_1.2.26.2931_windows_x64.exe",
+              "size": 52038253
+            },
+            {
+              "name": "karing_1.2.26.2931_windows_x64.zip",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2931/karing_1.2.26.2931_windows_x64.zip",
+              "size": 74999841
             }
           ]
         },
@@ -3679,24 +3746,9 @@
               "size": 60567072
             },
             {
-              "name": "karing_1.2.26.2930_windows_x64.exe",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2930/karing_1.2.26.2930_windows_x64.exe",
-              "size": 52030788
-            },
-            {
-              "name": "karing_1.2.26.2930_windows_x64.zip",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2930/karing_1.2.26.2930_windows_x64.zip",
-              "size": 74998862
-            },
-            {
-              "name": "karing_1.2.26.2930_macos_universal.dmg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2930/karing_1.2.26.2930_macos_universal.dmg",
-              "size": 116860924
-            },
-            {
-              "name": "karing_1.2.26.2930_macos_universal.pkg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2930/karing_1.2.26.2930_macos_universal.pkg",
-              "size": 117643037
+              "name": "karing_1.2.26.2930_linux_amd64.AppImage",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2930/karing_1.2.26.2930_linux_amd64.AppImage",
+              "size": 73165304
             },
             {
               "name": "karing_1.2.26.2930_linux_amd64.deb",
@@ -3709,9 +3761,24 @@
               "size": 62158118
             },
             {
-              "name": "karing_1.2.26.2930_linux_amd64.AppImage",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2930/karing_1.2.26.2930_linux_amd64.AppImage",
-              "size": 73165304
+              "name": "karing_1.2.26.2930_macos_universal.dmg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2930/karing_1.2.26.2930_macos_universal.dmg",
+              "size": 116860924
+            },
+            {
+              "name": "karing_1.2.26.2930_macos_universal.pkg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2930/karing_1.2.26.2930_macos_universal.pkg",
+              "size": 117643037
+            },
+            {
+              "name": "karing_1.2.26.2930_windows_x64.exe",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2930/karing_1.2.26.2930_windows_x64.exe",
+              "size": 52030788
+            },
+            {
+              "name": "karing_1.2.26.2930_windows_x64.zip",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2930/karing_1.2.26.2930_windows_x64.zip",
+              "size": 74998862
             }
           ]
         },
@@ -3746,6 +3813,21 @@
               "size": 60572664
             },
             {
+              "name": "karing_1.2.26.2929_linux_amd64.AppImage",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2929/karing_1.2.26.2929_linux_amd64.AppImage",
+              "size": 114440696
+            },
+            {
+              "name": "karing_1.2.26.2929_linux_amd64.deb",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2929/karing_1.2.26.2929_linux_amd64.deb",
+              "size": 86024432
+            },
+            {
+              "name": "karing_1.2.26.2929_linux_amd64.rpm",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2929/karing_1.2.26.2929_linux_amd64.rpm",
+              "size": 109754487
+            },
+            {
               "name": "karing_1.2.26.2929_macos_universal.dmg",
               "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2929/karing_1.2.26.2929_macos_universal.dmg",
               "size": 116870543
@@ -3764,21 +3846,6 @@
               "name": "karing_1.2.26.2929_windows_x64.zip",
               "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2929/karing_1.2.26.2929_windows_x64.zip",
               "size": 74991617
-            },
-            {
-              "name": "karing_1.2.26.2929_linux_amd64.deb",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2929/karing_1.2.26.2929_linux_amd64.deb",
-              "size": 86024432
-            },
-            {
-              "name": "karing_1.2.26.2929_linux_amd64.rpm",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2929/karing_1.2.26.2929_linux_amd64.rpm",
-              "size": 109754487
-            },
-            {
-              "name": "karing_1.2.26.2929_linux_amd64.AppImage",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2929/karing_1.2.26.2929_linux_amd64.AppImage",
-              "size": 114440696
             }
           ]
         },
@@ -3823,24 +3890,9 @@
               "size": 61165470
             },
             {
-              "name": "karing_1.2.26.2927_windows_x64.exe",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2927/karing_1.2.26.2927_windows_x64.exe",
-              "size": 52031516
-            },
-            {
-              "name": "karing_1.2.26.2927_windows_x64.zip",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2927/karing_1.2.26.2927_windows_x64.zip",
-              "size": 75006214
-            },
-            {
-              "name": "karing_1.2.26.2927_macos_universal.dmg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2927/karing_1.2.26.2927_macos_universal.dmg",
-              "size": 116845009
-            },
-            {
-              "name": "karing_1.2.26.2927_macos_universal.pkg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2927/karing_1.2.26.2927_macos_universal.pkg",
-              "size": 117612524
+              "name": "karing_1.2.26.2927_linux_amd64.AppImage",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2927/karing_1.2.26.2927_linux_amd64.AppImage",
+              "size": 73628152
             },
             {
               "name": "karing_1.2.26.2927_linux_amd64.deb",
@@ -3853,9 +3905,24 @@
               "size": 62850854
             },
             {
-              "name": "karing_1.2.26.2927_linux_amd64.AppImage",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2927/karing_1.2.26.2927_linux_amd64.AppImage",
-              "size": 73628152
+              "name": "karing_1.2.26.2927_macos_universal.dmg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2927/karing_1.2.26.2927_macos_universal.dmg",
+              "size": 116845009
+            },
+            {
+              "name": "karing_1.2.26.2927_macos_universal.pkg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2927/karing_1.2.26.2927_macos_universal.pkg",
+              "size": 117612524
+            },
+            {
+              "name": "karing_1.2.26.2927_windows_x64.exe",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2927/karing_1.2.26.2927_windows_x64.exe",
+              "size": 52031516
+            },
+            {
+              "name": "karing_1.2.26.2927_windows_x64.zip",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2927/karing_1.2.26.2927_windows_x64.zip",
+              "size": 75006214
             }
           ]
         },
@@ -3890,24 +3957,9 @@
               "size": 61163762
             },
             {
-              "name": "karing_1.2.26.2926_windows_x64.exe",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2926/karing_1.2.26.2926_windows_x64.exe",
-              "size": 52027113
-            },
-            {
-              "name": "karing_1.2.26.2926_windows_x64.zip",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2926/karing_1.2.26.2926_windows_x64.zip",
-              "size": 75004076
-            },
-            {
-              "name": "karing_1.2.26.2926_macos_universal.dmg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2926/karing_1.2.26.2926_macos_universal.dmg",
-              "size": 116844856
-            },
-            {
-              "name": "karing_1.2.26.2926_macos_universal.pkg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2926/karing_1.2.26.2926_macos_universal.pkg",
-              "size": 117610051
+              "name": "karing_1.2.26.2926_linux_amd64.AppImage",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2926/karing_1.2.26.2926_linux_amd64.AppImage",
+              "size": 73624056
             },
             {
               "name": "karing_1.2.26.2926_linux_amd64.deb",
@@ -3920,9 +3972,24 @@
               "size": 62850533
             },
             {
-              "name": "karing_1.2.26.2926_linux_amd64.AppImage",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2926/karing_1.2.26.2926_linux_amd64.AppImage",
-              "size": 73624056
+              "name": "karing_1.2.26.2926_macos_universal.dmg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2926/karing_1.2.26.2926_macos_universal.dmg",
+              "size": 116844856
+            },
+            {
+              "name": "karing_1.2.26.2926_macos_universal.pkg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2926/karing_1.2.26.2926_macos_universal.pkg",
+              "size": 117610051
+            },
+            {
+              "name": "karing_1.2.26.2926_windows_x64.exe",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2926/karing_1.2.26.2926_windows_x64.exe",
+              "size": 52027113
+            },
+            {
+              "name": "karing_1.2.26.2926_windows_x64.zip",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2926/karing_1.2.26.2926_windows_x64.zip",
+              "size": 75004076
             }
           ]
         },
@@ -3957,6 +4024,21 @@
               "size": 61163922
             },
             {
+              "name": "karing_1.2.26.2925_linux_amd64.deb",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2925/karing_1.2.26.2925_linux_amd64.deb",
+              "size": 50930862
+            },
+            {
+              "name": "karing_1.2.26.2925_macos_universal.dmg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2925/karing_1.2.26.2925_macos_universal.dmg",
+              "size": 116842732
+            },
+            {
+              "name": "karing_1.2.26.2925_macos_universal.pkg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2925/karing_1.2.26.2925_macos_universal.pkg",
+              "size": 117608650
+            },
+            {
               "name": "karing_1.2.26.2925_windows_x64.exe",
               "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2925/karing_1.2.26.2925_windows_x64.exe",
               "size": 52034502
@@ -3965,21 +4047,6 @@
               "name": "karing_1.2.26.2925_windows_x64.zip",
               "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2925/karing_1.2.26.2925_windows_x64.zip",
               "size": 75006531
-            },
-            {
-              "name": "karing_1.2.26.2925_macos_universal.pkg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2925/karing_1.2.26.2925_macos_universal.pkg",
-              "size": 117608650
-            },
-            {
-              "name": "karing_1.2.26.2925_macos_universal.dmg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2925/karing_1.2.26.2925_macos_universal.dmg",
-              "size": 116842732
-            },
-            {
-              "name": "karing_1.2.26.2925_linux_amd64.deb",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2925/karing_1.2.26.2925_linux_amd64.deb",
-              "size": 50930862
             }
           ]
         },
@@ -4014,24 +4081,9 @@
               "size": 61164658
             },
             {
-              "name": "karing_1.2.26.2924_windows_x64.exe",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2924/karing_1.2.26.2924_windows_x64.exe",
-              "size": 52036515
-            },
-            {
-              "name": "karing_1.2.26.2924_windows_x64.zip",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2924/karing_1.2.26.2924_windows_x64.zip",
-              "size": 75006445
-            },
-            {
-              "name": "karing_1.2.26.2924_macos_universal.dmg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2924/karing_1.2.26.2924_macos_universal.dmg",
-              "size": 116841795
-            },
-            {
-              "name": "karing_1.2.26.2924_macos_universal.pkg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2924/karing_1.2.26.2924_macos_universal.pkg",
-              "size": 117604829
+              "name": "karing_1.2.26.2924_linux_amd64.AppImage",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2924/karing_1.2.26.2924_linux_amd64.AppImage",
+              "size": 73595384
             },
             {
               "name": "karing_1.2.26.2924_linux_amd64.deb",
@@ -4044,9 +4096,24 @@
               "size": 62853026
             },
             {
-              "name": "karing_1.2.26.2924_linux_amd64.AppImage",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2924/karing_1.2.26.2924_linux_amd64.AppImage",
-              "size": 73595384
+              "name": "karing_1.2.26.2924_macos_universal.dmg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2924/karing_1.2.26.2924_macos_universal.dmg",
+              "size": 116841795
+            },
+            {
+              "name": "karing_1.2.26.2924_macos_universal.pkg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2924/karing_1.2.26.2924_macos_universal.pkg",
+              "size": 117604829
+            },
+            {
+              "name": "karing_1.2.26.2924_windows_x64.exe",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2924/karing_1.2.26.2924_windows_x64.exe",
+              "size": 52036515
+            },
+            {
+              "name": "karing_1.2.26.2924_windows_x64.zip",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2924/karing_1.2.26.2924_windows_x64.zip",
+              "size": 75006445
             }
           ]
         },
@@ -4081,19 +4148,19 @@
               "size": 61159466
             },
             {
-              "name": "karing_1.2.26.2923_windows_x64.exe",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2923/karing_1.2.26.2923_windows_x64.exe",
-              "size": 52042382
-            },
-            {
-              "name": "karing_1.2.26.2923_windows_x64.zip",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2923/karing_1.2.26.2923_windows_x64.zip",
-              "size": 75005661
+              "name": "karing_1.2.26.2923_linux_amd64.AppImage",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2923/karing_1.2.26.2923_linux_amd64.AppImage",
+              "size": 73599480
             },
             {
               "name": "karing_1.2.26.2923_linux_amd64.deb",
               "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2923/karing_1.2.26.2923_linux_amd64.deb",
               "size": 50933776
+            },
+            {
+              "name": "karing_1.2.26.2923_linux_amd64.rpm",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2923/karing_1.2.26.2923_linux_amd64.rpm",
+              "size": 62852615
             },
             {
               "name": "karing_1.2.26.2923_macos_universal.dmg",
@@ -4106,14 +4173,14 @@
               "size": 117611481
             },
             {
-              "name": "karing_1.2.26.2923_linux_amd64.rpm",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2923/karing_1.2.26.2923_linux_amd64.rpm",
-              "size": 62852615
+              "name": "karing_1.2.26.2923_windows_x64.exe",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2923/karing_1.2.26.2923_windows_x64.exe",
+              "size": 52042382
             },
             {
-              "name": "karing_1.2.26.2923_linux_amd64.AppImage",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2923/karing_1.2.26.2923_linux_amd64.AppImage",
-              "size": 73599480
+              "name": "karing_1.2.26.2923_windows_x64.zip",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2923/karing_1.2.26.2923_windows_x64.zip",
+              "size": 75005661
             }
           ]
         },
@@ -4133,41 +4200,6 @@
           ],
           "assets": [
             {
-              "name": "karing_1.2.26.2922_windows_x64.exe",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2922/karing_1.2.26.2922_windows_x64.exe",
-              "size": 52039395
-            },
-            {
-              "name": "karing_1.2.26.2922_windows_x64.zip",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2922/karing_1.2.26.2922_windows_x64.zip",
-              "size": 75007955
-            },
-            {
-              "name": "karing_1.2.26.2922_macos_universal.pkg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2922/karing_1.2.26.2922_macos_universal.pkg",
-              "size": 117624860
-            },
-            {
-              "name": "karing_1.2.26.2922_macos_universal.dmg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2922/karing_1.2.26.2922_macos_universal.dmg",
-              "size": 116863871
-            },
-            {
-              "name": "karing_1.2.26.2922_linux_amd64.deb",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2922/karing_1.2.26.2922_linux_amd64.deb",
-              "size": 50922254
-            },
-            {
-              "name": "karing_1.2.26.2922_linux_amd64.rpm",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2922/karing_1.2.26.2922_linux_amd64.rpm",
-              "size": 62848146
-            },
-            {
-              "name": "karing_1.2.26.2922_linux_amd64.AppImage",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2922/karing_1.2.26.2922_linux_amd64.AppImage",
-              "size": 73574904
-            },
-            {
               "name": "karing_1.2.26.2922_android_arm.apk",
               "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2922/karing_1.2.26.2922_android_arm.apk",
               "size": 106522204
@@ -4181,63 +4213,41 @@
               "name": "karing_1.2.26.2922_android_armeabi-v7a.apk",
               "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2922/karing_1.2.26.2922_android_armeabi-v7a.apk",
               "size": 61160930
-            }
-          ]
-        },
-        {
-          "tag": "v1.2.26.2920",
-          "title": "v1.2.26.2920",
-          "published_at": "2026-11-04T06:18:34Z",
-          "prerelease": true,
-          "url": "https://github.com/KaringX/karing/releases/tag/v1.2.26.2920",
-          "notes": "1. Fixed a panic in the core triggered by logging.\r\n2. Fixed an error occurring upon connection failure—\"default DNS server not found\"—which was introduced in version 2901.\r\n3. Fixed an issue where the \"Block\" option was missing from the \"Select Server\" screen.\r\n4. Fixed a connection failure issue caused by missing configuration conversion for AmneziaWG 3.1.\r\n\r\niOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552",
-          "arm64_apks": [
-            {
-              "name": "karing_1.2.26.2920_android_arm64-v8a.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2920/karing_1.2.26.2920_android_arm64-v8a.apk",
-              "size": 60182668
-            }
-          ],
-          "assets": [
-            {
-              "name": "karing_1.2.26.2920_windows_x64.exe",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2920/karing_1.2.26.2920_windows_x64.exe",
-              "size": 52020113
             },
             {
-              "name": "karing_1.2.26.2920_windows_x64.zip",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2920/karing_1.2.26.2920_windows_x64.zip",
-              "size": 74993538
+              "name": "karing_1.2.26.2922_linux_amd64.AppImage",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2922/karing_1.2.26.2922_linux_amd64.AppImage",
+              "size": 73574904
             },
             {
-              "name": "karing_1.2.26.2920_android_arm.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2920/karing_1.2.26.2920_android_arm.apk",
-              "size": 105256562
+              "name": "karing_1.2.26.2922_linux_amd64.deb",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2922/karing_1.2.26.2922_linux_amd64.deb",
+              "size": 50922254
             },
             {
-              "name": "karing_1.2.26.2920_android_arm64-v8a.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2920/karing_1.2.26.2920_android_arm64-v8a.apk",
-              "size": 60182668
+              "name": "karing_1.2.26.2922_linux_amd64.rpm",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2922/karing_1.2.26.2922_linux_amd64.rpm",
+              "size": 62848146
             },
             {
-              "name": "karing_1.2.26.2920_android_armeabi-v7a.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2920/karing_1.2.26.2920_android_armeabi-v7a.apk",
-              "size": 60566360
+              "name": "karing_1.2.26.2922_macos_universal.dmg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2922/karing_1.2.26.2922_macos_universal.dmg",
+              "size": 116863871
             },
             {
-              "name": "karing_1.2.26.2920_macos_universal.pkg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2920/karing_1.2.26.2920_macos_universal.pkg",
-              "size": 116728359
+              "name": "karing_1.2.26.2922_macos_universal.pkg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2922/karing_1.2.26.2922_macos_universal.pkg",
+              "size": 117624860
             },
             {
-              "name": "karing_1.2.26.2920_linux_amd64.deb",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2920/karing_1.2.26.2920_linux_amd64.deb",
-              "size": 50412940
+              "name": "karing_1.2.26.2922_windows_x64.exe",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2922/karing_1.2.26.2922_windows_x64.exe",
+              "size": 52039395
             },
             {
-              "name": "karing_1.2.26.2920_linux_amd64.rpm",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2920/karing_1.2.26.2920_linux_amd64.rpm",
-              "size": 62141747
+              "name": "karing_1.2.26.2922_windows_x64.zip",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2922/karing_1.2.26.2922_windows_x64.zip",
+              "size": 75007955
             }
           ]
         }
@@ -6380,6 +6390,410 @@
       "installed_version": "2.6.75",
       "error": null,
       "releases": [
+        {
+          "tag": "v2.6.98",
+          "title": "Shroudly v2.6.98",
+          "published_at": "2026-12-07T22:08:41Z",
+          "prerelease": false,
+          "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.6.98",
+          "notes": "## Shroudly 2.6.98\n\n**YouTube's pictures and Google's pages on networks that block some of Google's addresses, and Roblox connecting sooner after a computer starts.**\n\n### Google's servers that answer (every platform)\n- Google serves YouTube's pictures (i.ytimg.com, yt3.ggpht.com), the YouTube app's data (youtubei.googleapis.com), Google's static files and its own pages from the same front-end servers, and any of them answers for any of these names. A network that blocks some of Google's addresses leaves others open: a report from a Russian mobile operator (t2) showed i.ytimg.com getting no answer after every technique, at the only address any DNS gave for it, while www.google.com and youtubei.googleapis.com opened. YouTube loaded with grey boxes where the pictures should be.\n- Now the address one of these names last got an answer at is kept for ten minutes, and a name of theirs whose own addresses get nowhere tries it, the same way Shroudly already tries the address the network's own DNS gives. The log says so (\"trying another of Google's servers that answers here\").\n- YouTube's videos come from other servers (googlevideo.com), which this does not change. Where the network blocks those too, Tor or \"Your own server\" still carry them.\n\n### Roblox after a computer starts (Windows)\n- Roblox opened at login, a few seconds before Shroudly was ready, could not connect, and Shroudly restarted it through itself only 25 seconds later: Roblox already open is given that long, so a game in progress is never closed on a guess. A Roblox that started less than a minute before Shroudly could see its requests cannot be in a game yet, so it is now restarted after 10 seconds. From a TTNet report: Shroudly was ready 2 seconds after it started, and Roblox connected only 28 seconds after that.\n\n### Tests\n- Engine: Google's names and only those (never googlevideo.com, never a look-alike), a private address never kept, the kept address forgotten after ten minutes; the whole engine suite.\n- Roblox's programs on a simulated clock: the shorter wait only for a player started less than a minute before Shroudly could see requests; installers, players started earlier or later and ones whose start time is unknown keep theirs, and a request from Roblox still spares any of them.\n\n### Downloads\n| OS | Intel / AMD (x64) | ARM |\n|----|-------------------|-----|\n| Windows 10 / 11 | `Shroudly-2.6.98-Windows-x64-Setup.exe` · 32-bit: `Shroudly-2.6.98-Windows-ia32-Setup.exe` | `Shroudly-2.6.98-Windows-arm64-Setup.exe` |\n| **Windows 7 / 8 / 8.1** | `Shroudly-2.6.98-Windows7-8-Setup.exe` (32- and 64-bit) | |\n| macOS 12+ | `Shroudly-2.6.98-macOS-x64.dmg` (Intel) | `Shroudly-2.6.98-macOS-arm64.dmg` (Apple Silicon) |\n| Debian / Ubuntu (22.04, Debian 12 and later) | `Shroudly-2.6.98-Linux-amd64.deb` | `Shroudly-2.6.98-Linux-arm64.deb` |\n| Arch / Manjaro | `Shroudly-2.6.98-Linux-x64.pacman` | AppImage |\n| Fedora / openSUSE | `Shroudly-2.6.98-Linux-x86_64.rpm` | AppImage |\n| Any distribution with WebKitGTK 4.1 | `Shroudly-2.6.98-Linux-x86_64.AppImage` | `Shroudly-2.6.98-Linux-arm64.AppImage` |\n| **Older Linux** (Ubuntu 18.04/20.04, Debian 10/11, RHEL 8/9) | `Shroudly-2.6.98-Linux-Compat-x86_64.AppImage` · `-Linux-Compat-amd64.deb` · `-Linux-Compat-x86_64.rpm` · `-Linux-Compat-x64.pacman` | `Shroudly-2.6.98-Linux-Compat-arm64.AppImage` |\n| **Old Linux** (CentOS / RHEL 7, Debian 9, Ubuntu 16.04) | `Shroudly-2.6.98-OldLinux-x86_64.AppImage` · `Shroudly-2.6.98-OldLinux-amd64.deb` · `Shroudly-2.6.98-OldLinux-x86_64.rpm` | |\n| 32-bit ARM (armhf) | | `Shroudly-2.6.98-Linux-Compat-armv7l.AppImage` · `Shroudly-2.6.98-Linux-Compat-armv7l.deb` |\n| **Android 8+, Android TV, Google TV** | `Shroudly-2.6.98-Android.apk` (one APK for every device) | same |\n| Android, smaller | `Shroudly-2.6.98-Android-arm64.apk` (64-bit ARM phones only, most of them) · `Shroudly-2.6.98-Android-lite.apk` (every phone, without Tor) | same |\n| **iPhone / iPad (iOS 16+), Mac (macOS 13+)** | | [Get it on the App Store](https://apps.apple.com/app/id6830329471) (iPhone, iPad and Mac) · 2.6.98 with the TestFlight testers first · `Shroudly-2.6.98-iOS.ipa` for TrollStore · Apple TV (tvOS 17+): TestFlight testers |\n| **Google Play** (Android, Android TV) | [Get it on Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) | same |\n| **A Linux server** | [one line](https://github.com/umutxyp/Shroudly#on-a-server) | same |\n",
+          "arm64_apks": [
+            {
+              "name": "Shroudly-2.6.98-Android-arm64.apk",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/Shroudly-2.6.98-Android-arm64.apk",
+              "size": 12155169
+            }
+          ],
+          "assets": [
+            {
+              "name": "latest-linux-arm.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/latest-linux-arm.yml",
+              "size": 580
+            },
+            {
+              "name": "latest-linux-arm64.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/latest-linux-arm64.yml",
+              "size": 409
+            },
+            {
+              "name": "latest-linux.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/latest-linux.yml",
+              "size": 917
+            },
+            {
+              "name": "latest-mac.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/latest-mac.yml",
+              "size": 516
+            },
+            {
+              "name": "latest.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/latest.yml",
+              "size": 651
+            },
+            {
+              "name": "legacy-linux.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/legacy-linux.yml",
+              "size": 730
+            },
+            {
+              "name": "legacy.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/legacy.yml",
+              "size": 350
+            },
+            {
+              "name": "Shroudly-2.6.98-Android-arm64.apk",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/Shroudly-2.6.98-Android-arm64.apk",
+              "size": 12155169
+            },
+            {
+              "name": "Shroudly-2.6.98-Android-lite.apk",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/Shroudly-2.6.98-Android-lite.apk",
+              "size": 3397794
+            },
+            {
+              "name": "Shroudly-2.6.98-Android.apk",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/Shroudly-2.6.98-Android.apk",
+              "size": 32099073
+            },
+            {
+              "name": "Shroudly-2.6.98-iOS.ipa",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/Shroudly-2.6.98-iOS.ipa",
+              "size": 8450720
+            },
+            {
+              "name": "Shroudly-2.6.98-Linux-amd64.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/Shroudly-2.6.98-Linux-amd64.deb",
+              "size": 50790648
+            },
+            {
+              "name": "Shroudly-2.6.98-Linux-arm64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/Shroudly-2.6.98-Linux-arm64.AppImage",
+              "size": 61980815
+            },
+            {
+              "name": "Shroudly-2.6.98-Linux-arm64.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/Shroudly-2.6.98-Linux-arm64.deb",
+              "size": 49096460
+            },
+            {
+              "name": "Shroudly-2.6.98-Linux-Compat-amd64.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/Shroudly-2.6.98-Linux-Compat-amd64.deb",
+              "size": 97725208
+            },
+            {
+              "name": "Shroudly-2.6.98-Linux-Compat-arm64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/Shroudly-2.6.98-Linux-Compat-arm64.AppImage",
+              "size": 116147236
+            },
+            {
+              "name": "Shroudly-2.6.98-Linux-Compat-armv7l.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/Shroudly-2.6.98-Linux-Compat-armv7l.AppImage",
+              "size": 115230302
+            },
+            {
+              "name": "Shroudly-2.6.98-Linux-Compat-armv7l.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/Shroudly-2.6.98-Linux-Compat-armv7l.deb",
+              "size": 95872100
+            },
+            {
+              "name": "Shroudly-2.6.98-Linux-Compat-x64.pacman",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/Shroudly-2.6.98-Linux-Compat-x64.pacman",
+              "size": 89266100
+            },
+            {
+              "name": "Shroudly-2.6.98-Linux-Compat-x86_64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/Shroudly-2.6.98-Linux-Compat-x86_64.AppImage",
+              "size": 116025457
+            },
+            {
+              "name": "Shroudly-2.6.98-Linux-Compat-x86_64.rpm",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/Shroudly-2.6.98-Linux-Compat-x86_64.rpm",
+              "size": 85659095
+            },
+            {
+              "name": "Shroudly-2.6.98-Linux-x64.pacman",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/Shroudly-2.6.98-Linux-x64.pacman",
+              "size": 45833372
+            },
+            {
+              "name": "Shroudly-2.6.98-Linux-x86_64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/Shroudly-2.6.98-Linux-x86_64.AppImage",
+              "size": 62794705
+            },
+            {
+              "name": "Shroudly-2.6.98-Linux-x86_64.rpm",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/Shroudly-2.6.98-Linux-x86_64.rpm",
+              "size": 44851293
+            },
+            {
+              "name": "Shroudly-2.6.98-macOS-arm64.dmg",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/Shroudly-2.6.98-macOS-arm64.dmg",
+              "size": 56658756
+            },
+            {
+              "name": "Shroudly-2.6.98-macOS-arm64.zip",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/Shroudly-2.6.98-macOS-arm64.zip",
+              "size": 57208042
+            },
+            {
+              "name": "Shroudly-2.6.98-macOS-x64.dmg",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/Shroudly-2.6.98-macOS-x64.dmg",
+              "size": 59370084
+            },
+            {
+              "name": "Shroudly-2.6.98-macOS-x64.zip",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/Shroudly-2.6.98-macOS-x64.zip",
+              "size": 59946145
+            },
+            {
+              "name": "Shroudly-2.6.98-OldLinux-amd64.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/Shroudly-2.6.98-OldLinux-amd64.deb",
+              "size": 75411512
+            },
+            {
+              "name": "Shroudly-2.6.98-OldLinux-x86_64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/Shroudly-2.6.98-OldLinux-x86_64.AppImage",
+              "size": 88487114
+            },
+            {
+              "name": "Shroudly-2.6.98-OldLinux-x86_64.rpm",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/Shroudly-2.6.98-OldLinux-x86_64.rpm",
+              "size": 66802005
+            },
+            {
+              "name": "Shroudly-2.6.98-Windows-arm64-Setup.exe",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/Shroudly-2.6.98-Windows-arm64-Setup.exe",
+              "size": 33365255
+            },
+            {
+              "name": "Shroudly-2.6.98-Windows-ia32-Setup.exe",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/Shroudly-2.6.98-Windows-ia32-Setup.exe",
+              "size": 34341350
+            },
+            {
+              "name": "Shroudly-2.6.98-Windows-x64-Setup.exe",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/Shroudly-2.6.98-Windows-x64-Setup.exe",
+              "size": 36745630
+            },
+            {
+              "name": "Shroudly-2.6.98-Windows7-8-Setup.exe",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/Shroudly-2.6.98-Windows7-8-Setup.exe",
+              "size": 132868470
+            },
+            {
+              "name": "tauri-linux-arm64.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/tauri-linux-arm64.yml",
+              "size": 554
+            },
+            {
+              "name": "tauri-linux.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.98/tauri-linux.yml",
+              "size": 880
+            }
+          ]
+        },
+        {
+          "tag": "v2.6.97",
+          "title": "Shroudly v2.6.97",
+          "published_at": "2026-12-07T16:29:34Z",
+          "prerelease": false,
+          "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.6.97",
+          "notes": "## Shroudly 2.6.97\n\n**A lighter desktop app, calls and games through \"Your own server\", and a build for old Linux systems.**\n\n### A lighter desktop app (Windows 10 and 11, macOS, Linux)\n- Shroudly on the computer no longer carries a whole browser of its own. Its window is drawn by the system's web view (WebView2 on Windows, WebKit on macOS and Linux), and the app runs on Node.js beside a small window shell (Tauri). The window, the settings, the engine, Advanced mode, Tor and sharing are all as before.\n- About half the download and a third less memory in the background. Downloads: Windows x64 35 MB (2.6.95: 95 MB), macOS Apple Silicon 54 MB (111 MB), Linux .deb 48 MB (93 MB), AppImage 60 MB (111 MB). In the tray, measured on CI: Windows 32 MB (Electron: 56 MB), macOS 42 MB (66 MB), Linux 48 MB (71 MB); with the window closed again it goes back to about that.\n- Copies of 2.6.95 update into it by themselves, keeping every setting, the way any update installs.\n- \"Help people in censored countries\" now runs the Tor Project's own Snowflake proxy as a small program, not a hidden browser page.\n- Windows: where Microsoft Edge WebView2 is missing (rare: Windows 10 LTSC, offline machines), the installer downloads it from Microsoft and runs it only after checking Microsoft's signature.\n- Linux: the new packages need glibc 2.35 and WebKitGTK 4.1 (Ubuntu 22.04, Debian 12, Fedora 36 and later); the .deb, .rpm and .pacman bring WebKitGTK with them. There is now a .deb for 64-bit ARM too. Older systems (Ubuntu 18.04 and 20.04, Debian 10 and 11, RHEL 8 and 9) and 32-bit ARM keep the app as it was, now named \"Linux-Compat\"; a copy there moves to the new build by itself once its system can run it.\n- Windows 7 and 8 keep their own build.\n\n### Calls and games through \"Your own server\" (Android, iPhone, iPad, Mac App Store; Windows and Linux in Advanced mode)\n- With a server of your own set (Shadowsocks, VLESS, Trojan or SOCKS5), calls and games now leave from that server too, not only websites. Where a network blocks calls but not messages (WhatsApp calls in the UAE, for example), they work through a server abroad, and a call's address check (STUN) no longer shows this device's own address.\n- Shadowsocks seals each datagram to the server's UDP port; VLESS and Trojan carry them inside their connection, over TCP, WebSocket or HTTPUpgrade, with TLS or without.\n- On Windows and Linux this needs Advanced mode, which hands other programs' datagrams to Shroudly. DNS, the local network and the server's own addresses are left alone, and nothing can loop back into itself.\n- A server that turns datagrams down, or takes them and never answers, is noticed within about 10 seconds; datagrams then go as before, and the log says whether your server carries calls and games.\n\n### Old Linux (new)\n- A separate download for systems older than glibc 2.28: CentOS / RHEL 7, Debian 9, Ubuntu 16.04 and their like (64-bit Intel/AMD), as AppImage, .deb and .rpm. It is the same app and engine, and it updates from its own feed. Advanced mode and Tor work there too.\n- Debian 9 needs a newer libgbm1 from stretch-backports first (`apt install -t stretch-backports libgbm1`). On a server it runs on a virtual display (Xvfb), which the server script installs.\n- Each package was installed and started on real CentOS 7, Debian 9, Ubuntu 16.04 and Ubuntu 18.04 systems before this release.\n\n### Fixes\n- Desktop: a new install refused the whole list of blocked sites it ships with, because one name in it is no longer allowed, and waited for the list's first download. Now only that name is left out and the rest is used at once. The same list downloaded is still checked as strictly as before.\n- iPhone, iPad and Mac App Store: \"Your own server\" (Shadowsocks, VLESS) could fail to start when the device was slow to open its local port. It now waits up to 20 seconds and says why if it still cannot.\n\n### Tests\n- The new desktop app built for every system and processor and started on each as a computer starts it (at login into the tray, its window opened and closed, nothing left running after it); a 2.6.95 install updated into it on Windows (x64, ARM64, 32-bit) and macOS (Apple Silicon, Intel); its packages installed on Ubuntu 22.04 and 24.04, Debian 12, Fedora and Arch, the AppImage started on FUSE 3 alone, and the server helper set up from its .deb.\n- The engine's datagrams through an upstream server, the UDP gate against a stand-in engine (also under ASan/UBSan), Android and Apple datagram tests for each protocol and transport, the shipped site list on a new install, and the old Linux packages installed on each system.\n\n### Downloads\n| OS | Intel / AMD (x64) | ARM |\n|----|-------------------|-----|\n| Windows 10 / 11 | `Shroudly-2.6.97-Windows-x64-Setup.exe` · 32-bit: `Shroudly-2.6.97-Windows-ia32-Setup.exe` | `Shroudly-2.6.97-Windows-arm64-Setup.exe` |\n| **Windows 7 / 8 / 8.1** | `Shroudly-2.6.97-Windows7-8-Setup.exe` (32- and 64-bit) | |\n| macOS 12+ | `Shroudly-2.6.97-macOS-x64.dmg` (Intel) | `Shroudly-2.6.97-macOS-arm64.dmg` (Apple Silicon) |\n| Debian / Ubuntu (22.04, Debian 12 and later) | `Shroudly-2.6.97-Linux-amd64.deb` | `Shroudly-2.6.97-Linux-arm64.deb` |\n| Arch / Manjaro | `Shroudly-2.6.97-Linux-x64.pacman` | AppImage |\n| Fedora / openSUSE | `Shroudly-2.6.97-Linux-x86_64.rpm` | AppImage |\n| Any distribution with WebKitGTK 4.1 | `Shroudly-2.6.97-Linux-x86_64.AppImage` | `Shroudly-2.6.97-Linux-arm64.AppImage` |\n| **Older Linux** (Ubuntu 18.04/20.04, Debian 10/11, RHEL 8/9) | `Shroudly-2.6.97-Linux-Compat-x86_64.AppImage` · `-Linux-Compat-amd64.deb` · `-Linux-Compat-x86_64.rpm` · `-Linux-Compat-x64.pacman` | `Shroudly-2.6.97-Linux-Compat-arm64.AppImage` |\n| **Old Linux** (CentOS / RHEL 7, Debian 9, Ubuntu 16.04) | `Shroudly-2.6.97-OldLinux-x86_64.AppImage` · `Shroudly-2.6.97-OldLinux-amd64.deb` · `Shroudly-2.6.97-OldLinux-x86_64.rpm` | |\n| 32-bit ARM (armhf) | | `Shroudly-2.6.97-Linux-Compat-armv7l.AppImage` · `Shroudly-2.6.97-Linux-Compat-armv7l.deb` |\n| **Android 8+, Android TV, Google TV** | `Shroudly-2.6.97-Android.apk` (one APK for every device) | same |\n| Android, smaller | `Shroudly-2.6.97-Android-arm64.apk` (64-bit ARM phones only, most of them) · `Shroudly-2.6.97-Android-lite.apk` (every phone, without Tor) | same |\n| **iPhone / iPad (iOS 16+), Mac (macOS 13+)** | | [Get it on the App Store](https://apps.apple.com/app/id6830329471) (iPhone, iPad and Mac) · 2.6.97 with the TestFlight testers first · `Shroudly-2.6.97-iOS.ipa` for TrollStore · Apple TV (tvOS 17+): TestFlight testers |\n| **Google Play** (Android, Android TV) | [Get it on Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) | same |\n| **A Linux server** | [one line](https://github.com/umutxyp/Shroudly#on-a-server) | same |\n",
+          "arm64_apks": [
+            {
+              "name": "Shroudly-2.6.97-Android-arm64.apk",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/Shroudly-2.6.97-Android-arm64.apk",
+              "size": 12155117
+            }
+          ],
+          "assets": [
+            {
+              "name": "latest-linux-arm.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/latest-linux-arm.yml",
+              "size": 580
+            },
+            {
+              "name": "latest-linux-arm64.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/latest-linux-arm64.yml",
+              "size": 409
+            },
+            {
+              "name": "latest-linux.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/latest-linux.yml",
+              "size": 917
+            },
+            {
+              "name": "latest-mac.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/latest-mac.yml",
+              "size": 516
+            },
+            {
+              "name": "latest.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/latest.yml",
+              "size": 651
+            },
+            {
+              "name": "legacy-linux.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/legacy-linux.yml",
+              "size": 730
+            },
+            {
+              "name": "legacy.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/legacy.yml",
+              "size": 350
+            },
+            {
+              "name": "Shroudly-2.6.97-Android-arm64.apk",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/Shroudly-2.6.97-Android-arm64.apk",
+              "size": 12155117
+            },
+            {
+              "name": "Shroudly-2.6.97-Android-lite.apk",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/Shroudly-2.6.97-Android-lite.apk",
+              "size": 3396346
+            },
+            {
+              "name": "Shroudly-2.6.97-Android.apk",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/Shroudly-2.6.97-Android.apk",
+              "size": 32097665
+            },
+            {
+              "name": "Shroudly-2.6.97-iOS.ipa",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/Shroudly-2.6.97-iOS.ipa",
+              "size": 8452477
+            },
+            {
+              "name": "Shroudly-2.6.97-Linux-amd64.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/Shroudly-2.6.97-Linux-amd64.deb",
+              "size": 50738056
+            },
+            {
+              "name": "Shroudly-2.6.97-Linux-arm64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/Shroudly-2.6.97-Linux-arm64.AppImage",
+              "size": 61951822
+            },
+            {
+              "name": "Shroudly-2.6.97-Linux-arm64.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/Shroudly-2.6.97-Linux-arm64.deb",
+              "size": 49141668
+            },
+            {
+              "name": "Shroudly-2.6.97-Linux-Compat-amd64.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/Shroudly-2.6.97-Linux-Compat-amd64.deb",
+              "size": 97700456
+            },
+            {
+              "name": "Shroudly-2.6.97-Linux-Compat-arm64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/Shroudly-2.6.97-Linux-Compat-arm64.AppImage",
+              "size": 116147219
+            },
+            {
+              "name": "Shroudly-2.6.97-Linux-Compat-armv7l.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/Shroudly-2.6.97-Linux-Compat-armv7l.AppImage",
+              "size": 115234604
+            },
+            {
+              "name": "Shroudly-2.6.97-Linux-Compat-armv7l.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/Shroudly-2.6.97-Linux-Compat-armv7l.deb",
+              "size": 95848408
+            },
+            {
+              "name": "Shroudly-2.6.97-Linux-Compat-x64.pacman",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/Shroudly-2.6.97-Linux-Compat-x64.pacman",
+              "size": 89220900
+            },
+            {
+              "name": "Shroudly-2.6.97-Linux-Compat-x86_64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/Shroudly-2.6.97-Linux-Compat-x86_64.AppImage",
+              "size": 116025335
+            },
+            {
+              "name": "Shroudly-2.6.97-Linux-Compat-x86_64.rpm",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/Shroudly-2.6.97-Linux-Compat-x86_64.rpm",
+              "size": 85652267
+            },
+            {
+              "name": "Shroudly-2.6.97-Linux-x64.pacman",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/Shroudly-2.6.97-Linux-x64.pacman",
+              "size": 45802972
+            },
+            {
+              "name": "Shroudly-2.6.97-Linux-x86_64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/Shroudly-2.6.97-Linux-x86_64.AppImage",
+              "size": 62770382
+            },
+            {
+              "name": "Shroudly-2.6.97-Linux-x86_64.rpm",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/Shroudly-2.6.97-Linux-x86_64.rpm",
+              "size": 44834205
+            },
+            {
+              "name": "Shroudly-2.6.97-macOS-arm64.dmg",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/Shroudly-2.6.97-macOS-arm64.dmg",
+              "size": 56643528
+            },
+            {
+              "name": "Shroudly-2.6.97-macOS-arm64.zip",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/Shroudly-2.6.97-macOS-arm64.zip",
+              "size": 57184244
+            },
+            {
+              "name": "Shroudly-2.6.97-macOS-x64.dmg",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/Shroudly-2.6.97-macOS-x64.dmg",
+              "size": 59338300
+            },
+            {
+              "name": "Shroudly-2.6.97-macOS-x64.zip",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/Shroudly-2.6.97-macOS-x64.zip",
+              "size": 59919313
+            },
+            {
+              "name": "Shroudly-2.6.97-OldLinux-amd64.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/Shroudly-2.6.97-OldLinux-amd64.deb",
+              "size": 75428012
+            },
+            {
+              "name": "Shroudly-2.6.97-OldLinux-x86_64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/Shroudly-2.6.97-OldLinux-x86_64.AppImage",
+              "size": 88486956
+            },
+            {
+              "name": "Shroudly-2.6.97-OldLinux-x86_64.rpm",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/Shroudly-2.6.97-OldLinux-x86_64.rpm",
+              "size": 66805917
+            },
+            {
+              "name": "Shroudly-2.6.97-Windows-arm64-Setup.exe",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/Shroudly-2.6.97-Windows-arm64-Setup.exe",
+              "size": 33365552
+            },
+            {
+              "name": "Shroudly-2.6.97-Windows-ia32-Setup.exe",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/Shroudly-2.6.97-Windows-ia32-Setup.exe",
+              "size": 34327222
+            },
+            {
+              "name": "Shroudly-2.6.97-Windows-x64-Setup.exe",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/Shroudly-2.6.97-Windows-x64-Setup.exe",
+              "size": 36725474
+            },
+            {
+              "name": "Shroudly-2.6.97-Windows7-8-Setup.exe",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/Shroudly-2.6.97-Windows7-8-Setup.exe",
+              "size": 132862403
+            },
+            {
+              "name": "tauri-linux-arm64.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/tauri-linux-arm64.yml",
+              "size": 554
+            },
+            {
+              "name": "tauri-linux.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.97/tauri-linux.yml",
+              "size": 880
+            }
+          ]
+        },
         {
           "tag": "v2.6.95",
           "title": "Shroudly v2.6.95",
@@ -8849,290 +9263,6 @@
               "size": 132649738
             }
           ]
-        },
-        {
-          "tag": "v2.6.76",
-          "title": "Shroudly v2.6.76",
-          "published_at": "2026-11-13T11:47:32Z",
-          "prerelease": false,
-          "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.6.76",
-          "notes": "## Shroudly 2.6.76\n\n**A 32-bit Shroudly on a 64-bit Windows moves to the 64-bit one; sharing finds a free port; the icon choice on Android shows every icon.**\n\n### Desktop\n- Windows: a 32-bit Shroudly installed on a 64-bit Windows kept updating to the 32-bit installer, where Advanced mode cannot run (#86). The update now installs the 64-bit one over it; settings stay. A real 32-bit Windows and Windows on ARM are not touched.\n- Sharing this connection: Windows (Hyper-V, WSL) keeps ranges of ports for itself, and they move at each start. When the port Sharing had was in one of them, Sharing did not start; it now takes another port and keeps it.\n\n### Android\n- Settings > Appearance: every icon in the choice looked like the classic one (the Play and GitHub builds left out the pictures the list looks up), although tapping one changed the home-screen icon correctly. Each icon shows its own picture again.\n\n### Downloads\n| OS | Intel / AMD (x64) | ARM |\n|----|-------------------|-----|\n| Windows 10 / 11 | `Shroudly-2.6.76-Windows-x64-Setup.exe` · 32-bit: `Shroudly-2.6.76-Windows-ia32-Setup.exe` | `Shroudly-2.6.76-Windows-arm64-Setup.exe` |\n| **Windows 7 / 8 / 8.1** | `Shroudly-2.6.76-Windows7-8-Setup.exe` (32- and 64-bit) | |\n| macOS 12+ | `Shroudly-2.6.76-macOS-x64.dmg` (Intel) | `Shroudly-2.6.76-macOS-arm64.dmg` (Apple Silicon) |\n| Debian / Ubuntu | `Shroudly-2.6.76-Linux-amd64.deb` | `Shroudly-2.6.76-Linux-arm64.AppImage` |\n| Arch / Manjaro | `Shroudly-2.6.76-Linux-x64.pacman` | AppImage |\n| Fedora / openSUSE / RHEL | `Shroudly-2.6.76-Linux-x86_64.rpm` | AppImage |\n| Any distribution | `Shroudly-2.6.76-Linux-x86_64.AppImage` | `Shroudly-2.6.76-Linux-arm64.AppImage` |\n| 32-bit ARM (armhf) | | `Shroudly-2.6.76-Linux-armv7l.AppImage` · `Shroudly-2.6.76-Linux-armv7l.deb` |\n| **Android 8+, Android TV, Google TV** | `Shroudly-2.6.76-Android.apk` (one APK for every device) | same |\n| Android, smaller | `Shroudly-2.6.76-Android-arm64.apk` (64-bit ARM phones only, most of them) · `Shroudly-2.6.76-Android-lite.apk` (every phone, without Tor) | same |\n| **iPhone / iPad (iOS 16+), Mac, Apple TV (tvOS 17+)** | | App Store: 2.6.61 in review; 2.6.76 with the TestFlight testers; `Shroudly-2.6.76-iOS.ipa` for TrollStore |\n| **Google Play** (Android, Android TV) | [Get it on Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) | same |\n| **A Linux server** | [one line](https://github.com/umutxyp/Shroudly#on-a-server) | same |\n\n",
-          "arm64_apks": [
-            {
-              "name": "Shroudly-2.6.76-Android-arm64.apk",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.76/Shroudly-2.6.76-Android-arm64.apk",
-              "size": 12054973
-            }
-          ],
-          "assets": [
-            {
-              "name": "latest-linux-arm.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.76/latest-linux-arm.yml",
-              "size": 559
-            },
-            {
-              "name": "latest-linux-arm64.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.76/latest-linux-arm64.yml",
-              "size": 395
-            },
-            {
-              "name": "latest-linux.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.76/latest-linux.yml",
-              "size": 882
-            },
-            {
-              "name": "latest-mac.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.76/latest-mac.yml",
-              "size": 518
-            },
-            {
-              "name": "latest.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.76/latest.yml",
-              "size": 651
-            },
-            {
-              "name": "legacy.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.76/legacy.yml",
-              "size": 350
-            },
-            {
-              "name": "Shroudly-2.6.76-Android-arm64.apk",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.76/Shroudly-2.6.76-Android-arm64.apk",
-              "size": 12054973
-            },
-            {
-              "name": "Shroudly-2.6.76-Android-lite.apk",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.76/Shroudly-2.6.76-Android-lite.apk",
-              "size": 3265090
-            },
-            {
-              "name": "Shroudly-2.6.76-Android.apk",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.76/Shroudly-2.6.76-Android.apk",
-              "size": 31966421
-            },
-            {
-              "name": "Shroudly-2.6.76-iOS.ipa",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.76/Shroudly-2.6.76-iOS.ipa",
-              "size": 8241548
-            },
-            {
-              "name": "Shroudly-2.6.76-Linux-amd64.deb",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.76/Shroudly-2.6.76-Linux-amd64.deb",
-              "size": 96434540
-            },
-            {
-              "name": "Shroudly-2.6.76-Linux-arm64.AppImage",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.76/Shroudly-2.6.76-Linux-arm64.AppImage",
-              "size": 115884734
-            },
-            {
-              "name": "Shroudly-2.6.76-Linux-armv7l.AppImage",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.76/Shroudly-2.6.76-Linux-armv7l.AppImage",
-              "size": 115050082
-            },
-            {
-              "name": "Shroudly-2.6.76-Linux-armv7l.deb",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.76/Shroudly-2.6.76-Linux-armv7l.deb",
-              "size": 94650040
-            },
-            {
-              "name": "Shroudly-2.6.76-Linux-x64.pacman",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.76/Shroudly-2.6.76-Linux-x64.pacman",
-              "size": 87833776
-            },
-            {
-              "name": "Shroudly-2.6.76-Linux-x86_64.AppImage",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.76/Shroudly-2.6.76-Linux-x86_64.AppImage",
-              "size": 115754747
-            },
-            {
-              "name": "Shroudly-2.6.76-Linux-x86_64.rpm",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.76/Shroudly-2.6.76-Linux-x86_64.rpm",
-              "size": 85473221
-            },
-            {
-              "name": "Shroudly-2.6.76-macOS-arm64.dmg",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.76/Shroudly-2.6.76-macOS-arm64.dmg",
-              "size": 116340850
-            },
-            {
-              "name": "Shroudly-2.6.76-macOS-arm64.zip",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.76/Shroudly-2.6.76-macOS-arm64.zip",
-              "size": 116141133
-            },
-            {
-              "name": "Shroudly-2.6.76-macOS-x64.dmg",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.76/Shroudly-2.6.76-macOS-x64.dmg",
-              "size": 122957224
-            },
-            {
-              "name": "Shroudly-2.6.76-macOS-x64.zip",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.76/Shroudly-2.6.76-macOS-x64.zip",
-              "size": 122820467
-            },
-            {
-              "name": "Shroudly-2.6.76-Windows-arm64-Setup.exe",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.76/Shroudly-2.6.76-Windows-arm64-Setup.exe",
-              "size": 94648266
-            },
-            {
-              "name": "Shroudly-2.6.76-Windows-ia32-Setup.exe",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.76/Shroudly-2.6.76-Windows-ia32-Setup.exe",
-              "size": 86911383
-            },
-            {
-              "name": "Shroudly-2.6.76-Windows-x64-Setup.exe",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.76/Shroudly-2.6.76-Windows-x64-Setup.exe",
-              "size": 99317515
-            },
-            {
-              "name": "Shroudly-2.6.76-Windows7-8-Setup.exe",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.76/Shroudly-2.6.76-Windows7-8-Setup.exe",
-              "size": 132650865
-            }
-          ]
-        },
-        {
-          "tag": "v2.6.75",
-          "title": "Shroudly v2.6.75",
-          "published_at": "2026-11-13T07:24:57Z",
-          "prerelease": false,
-          "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.6.75",
-          "notes": "## Shroudly 2.6.75\n\n**Tor only when it is the answer; every technique on the first visit; http:// sites that the network drops without a word; apps that keep addresses after a network change; logos to choose from.**\n\n### Desktop, Android and the Mac\n- \"It worked in the old version; since the update it is slow.\" We measured the engines of 2.6.50 to 2.6.74 on a network that drops blocked handshakes without a word (Türk Telekom, Turkcell). One connection had time for four techniques. Before Tor, the next visits carried on down the list until one opened the site; since 2.6.54 the first visit that ran out of time handed the site to Tor, and nothing looked further, so sites that a later technique opens lived on slow Tor. Now the rest of the list goes out at once after two unanswered attempts: every technique on the first visit, in about the same time.\n- Tor takes a site only when every technique failed, when no address of it answers, or when you chose it. A site on Tor is looked at again behind it and goes back to its own way as soon as that works, instead of staying on Tor for a quarter of an hour.\n- Tor is no longer asked for or started because the network went away for a moment (a name must stay out of reach for ten seconds first), for Shroudly's own encrypted DNS, or (desktop) while another bypass tool such as GoodbyeDPI is running.\n- A site's other names, while Tor carries one of them, get every technique too, quickly, instead of six seconds and then Tor (Roblox froze and cut out on Türk Telekom this way).\n- A request nobody answered counts for half of a real cut on the way to Tor.\n\n### Desktop, Android and the Apple apps\n- http:// sites that the network drops without a word (Türk Telekom) opened neither directly nor through Tor, and nothing was said. Shroudly now tells a dropped request from a slow server (the request was never acknowledged) and tries its techniques, then Tor where it may.\n- Logos to choose from in Settings: styles, special days and the countries where people use Shroudly against blocking. Inside the app everywhere; also the home-screen icon on Android, iPhone and iPad, the Dock on the Mac, and the window and taskbar on Windows and Linux.\n\n### Android, iPhone and iPad\n- TikTok froze after the phone switched between Wi-Fi and mobile data: it kept the addresses the old tunnel had handed out and went on asking for them. Such a connection is now taken by the name in what the app sends first.\n\n### Desktop\n- Games and apps mode: programs built on older versions of axios (the TruckersMP launcher: \"Request failed with status code 405\") send a whole https:// address instead of asking for a tunnel; Shroudly now makes the request for them, with the certificate checked.\n- The report no longer lists Shroudly's own Tor as \"Also running: Tor\". Tor's question names the app (X for its image servers, NVIDIA's app). NVIDIA's app is in \"Apps always through Tor\".\n- A connection frozen at about the same amount again and again (Iran, Shatel: X's images) goes to Tor after three times.\n\n### Android\n- Changing the mode in Settings soon after a stop no longer ends the app (\"Stopping took more than 15 s\").\n\n### Downloads\n| OS | Intel / AMD (x64) | ARM |\n|----|-------------------|-----|\n| Windows 10 / 11 | `Shroudly-2.6.75-Windows-x64-Setup.exe` · 32-bit: `Shroudly-2.6.75-Windows-ia32-Setup.exe` | `Shroudly-2.6.75-Windows-arm64-Setup.exe` |\n| **Windows 7 / 8 / 8.1** | `Shroudly-2.6.75-Windows7-8-Setup.exe` (32- and 64-bit) | |\n| macOS 12+ | `Shroudly-2.6.75-macOS-x64.dmg` (Intel) | `Shroudly-2.6.75-macOS-arm64.dmg` (Apple Silicon) |\n| Debian / Ubuntu | `Shroudly-2.6.75-Linux-amd64.deb` | `Shroudly-2.6.75-Linux-arm64.AppImage` |\n| Arch / Manjaro | `Shroudly-2.6.75-Linux-x64.pacman` | AppImage |\n| Fedora / openSUSE / RHEL | `Shroudly-2.6.75-Linux-x86_64.rpm` | AppImage |\n| Any distribution | `Shroudly-2.6.75-Linux-x86_64.AppImage` | `Shroudly-2.6.75-Linux-arm64.AppImage` |\n| 32-bit ARM (armhf) | | `Shroudly-2.6.75-Linux-armv7l.AppImage` · `Shroudly-2.6.75-Linux-armv7l.deb` |\n| **Android 8+, Android TV, Google TV** | `Shroudly-2.6.75-Android.apk` (one APK for every device) | same |\n| Android, smaller | `Shroudly-2.6.75-Android-arm64.apk` (64-bit ARM phones only, most of them) · `Shroudly-2.6.75-Android-lite.apk` (every phone, without Tor) | same |\n| **iPhone / iPad (iOS 16+), Mac, Apple TV (tvOS 17+)** | | App Store: 2.6.61 in review; 2.6.75 with the testers; `Shroudly-2.6.75-iOS.ipa` for TrollStore |\n| **Google Play** (Android, Android TV) | | 2.6.61 in review; 2.6.75 with the testers |\n| **A Linux server** | [one line](https://github.com/umutxyp/Shroudly#on-a-server) | same |\n",
-          "arm64_apks": [
-            {
-              "name": "Shroudly-2.6.75-Android-arm64.apk",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.75/Shroudly-2.6.75-Android-arm64.apk",
-              "size": 11735381
-            }
-          ],
-          "assets": [
-            {
-              "name": "latest-linux-arm.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.75/latest-linux-arm.yml",
-              "size": 559
-            },
-            {
-              "name": "latest-linux-arm64.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.75/latest-linux-arm64.yml",
-              "size": 395
-            },
-            {
-              "name": "latest-linux.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.75/latest-linux.yml",
-              "size": 882
-            },
-            {
-              "name": "latest-mac.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.75/latest-mac.yml",
-              "size": 518
-            },
-            {
-              "name": "latest.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.75/latest.yml",
-              "size": 651
-            },
-            {
-              "name": "legacy.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.75/legacy.yml",
-              "size": 350
-            },
-            {
-              "name": "Shroudly-2.6.75-Android-arm64.apk",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.75/Shroudly-2.6.75-Android-arm64.apk",
-              "size": 11735381
-            },
-            {
-              "name": "Shroudly-2.6.75-Android-lite.apk",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.75/Shroudly-2.6.75-Android-lite.apk",
-              "size": 2945686
-            },
-            {
-              "name": "Shroudly-2.6.75-Android.apk",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.75/Shroudly-2.6.75-Android.apk",
-              "size": 31646869
-            },
-            {
-              "name": "Shroudly-2.6.75-iOS.ipa",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.75/Shroudly-2.6.75-iOS.ipa",
-              "size": 8255564
-            },
-            {
-              "name": "Shroudly-2.6.75-Linux-amd64.deb",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.75/Shroudly-2.6.75-Linux-amd64.deb",
-              "size": 96678884
-            },
-            {
-              "name": "Shroudly-2.6.75-Linux-arm64.AppImage",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.75/Shroudly-2.6.75-Linux-arm64.AppImage",
-              "size": 115892865
-            },
-            {
-              "name": "Shroudly-2.6.75-Linux-armv7l.AppImage",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.75/Shroudly-2.6.75-Linux-armv7l.AppImage",
-              "size": 115054238
-            },
-            {
-              "name": "Shroudly-2.6.75-Linux-armv7l.deb",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.75/Shroudly-2.6.75-Linux-armv7l.deb",
-              "size": 94899564
-            },
-            {
-              "name": "Shroudly-2.6.75-Linux-x64.pacman",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.75/Shroudly-2.6.75-Linux-x64.pacman",
-              "size": 88219844
-            },
-            {
-              "name": "Shroudly-2.6.75-Linux-x86_64.AppImage",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.75/Shroudly-2.6.75-Linux-x86_64.AppImage",
-              "size": 115759007
-            },
-            {
-              "name": "Shroudly-2.6.75-Linux-x86_64.rpm",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.75/Shroudly-2.6.75-Linux-x86_64.rpm",
-              "size": 85477049
-            },
-            {
-              "name": "Shroudly-2.6.75-macOS-arm64.dmg",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.75/Shroudly-2.6.75-macOS-arm64.dmg",
-              "size": 116338857
-            },
-            {
-              "name": "Shroudly-2.6.75-macOS-arm64.zip",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.75/Shroudly-2.6.75-macOS-arm64.zip",
-              "size": 116149560
-            },
-            {
-              "name": "Shroudly-2.6.75-macOS-x64.dmg",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.75/Shroudly-2.6.75-macOS-x64.dmg",
-              "size": 122961641
-            },
-            {
-              "name": "Shroudly-2.6.75-macOS-x64.zip",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.75/Shroudly-2.6.75-macOS-x64.zip",
-              "size": 122828872
-            },
-            {
-              "name": "Shroudly-2.6.75-Windows-arm64-Setup.exe",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.75/Shroudly-2.6.75-Windows-arm64-Setup.exe",
-              "size": 94642267
-            },
-            {
-              "name": "Shroudly-2.6.75-Windows-ia32-Setup.exe",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.75/Shroudly-2.6.75-Windows-ia32-Setup.exe",
-              "size": 86915845
-            },
-            {
-              "name": "Shroudly-2.6.75-Windows-x64-Setup.exe",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.75/Shroudly-2.6.75-Windows-x64-Setup.exe",
-              "size": 99323252
-            },
-            {
-              "name": "Shroudly-2.6.75-Windows7-8-Setup.exe",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.75/Shroudly-2.6.75-Windows7-8-Setup.exe",
-              "size": 132658042
-            }
-          ]
         }
       ]
     },
@@ -10603,6 +10733,30 @@
       "tag": "2.4.5-P80",
       "url": "https://github.com/patterniha/PattNG/releases/tag/2.4.5-P80",
       "first_seen": "2026-12-06T18:07:03.002101+00:00",
+      "prerelease": false
+    },
+    {
+      "app": "Karing",
+      "repo": "KaringX/karing",
+      "tag": "v1.2.27.3006",
+      "url": "https://github.com/KaringX/karing/releases/tag/v1.2.27.3006",
+      "first_seen": "2026-12-07T23:10:18.166305+00:00",
+      "prerelease": true
+    },
+    {
+      "app": "Shroudly",
+      "repo": "umutxyp/Shroudly",
+      "tag": "v2.6.98",
+      "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.6.98",
+      "first_seen": "2026-12-07T23:10:20.767015+00:00",
+      "prerelease": false
+    },
+    {
+      "app": "Shroudly",
+      "repo": "umutxyp/Shroudly",
+      "tag": "v2.6.97",
+      "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.6.97",
+      "first_seen": "2026-12-07T23:10:20.767029+00:00",
       "prerelease": false
     }
   ]
