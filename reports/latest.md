@@ -1,6 +1,6 @@
 # گزارش پایش نسخه‌ها
 
-آخرین بررسی (UTC): 2026-12-07T23:10:21.518592+00:00
+آخرین بررسی (UTC): 2026-12-08T21:31:05.474908+00:00
 
 > فقط داده‌های رسمی GitHub گزارش می‌شود؛ این ابزار درباره نصب یا ارتقا توصیه نمی‌کند.
 
@@ -251,6 +251,37 @@ Fix geo files update bug
 .
 
 ## Karing — `KaringX/karing`
+### v1.2.27.3007 (Pre-release)
+- Tag: `v1.2.27.3007`
+- تاریخ انتشار: 2026-12-08T07:32:11Z
+- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.27.3007
+- APKهای ARM64:
+  - [karing_1.2.27.3007_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.27.3007/karing_1.2.27.3007_android_arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+1. Android: Added `package_name_regex` for custom diversion group.
+2. Android: Added `rules` support for TUN (#1510), allowing users to attach custom TUN rules. For example:
+```json
+[
+{
+"type": "logical",
+"mode": "and",
+"rules": [
+{ "inbound": [""] },
+{ "package_name_regex": [".*"], "invert": true },
+{
+"user_id": [0, 1000, 1001, 1002, 1010, 1016, 1020, 1021, 1036, 1051, 1052, 1073, 1076, 2000, 9999],
+"invert": true
+}
+],
+"action": "reject"
+}
+]
+```
+The `inbound` field within `rules` is automatically replaced with the actual TUN tag at connection time; if no `inbound` is specified, the rule will be ignored.
+
+iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
+
 ### v1.2.27.3006 (Pre-release)
 - Tag: `v1.2.27.3006`
 - تاریخ انتشار: 2026-12-07T04:23:51Z
@@ -314,24 +345,6 @@ iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/k
 
 iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
 
-### v1.2.27.3002 (Pre-release)
-- Tag: `v1.2.27.3002`
-- تاریخ انتشار: 2026-11-30T07:47:01Z
-- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.27.3002
-- APKهای ARM64:
-  - [karing_1.2.27.3002_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.27.3002/karing_1.2.27.3002_android_arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-1. Update core.
-2. Added a global toggle:TLS- "Remove Reality-X25519MLKEM768" (enabled by default). If your server requires a version >= v26.9.8, please disable this toggle manually. #2154
-3. Changed the default setting for "Prioritize using DNS specified in the configuration for domain resolution" to "enabled." #2158
-4. iOS: Fixed an issue where the app would fail to open the configuration import screen when triggered via `karing://install-config?url=https://xxx.com` while the app was not already running.
-5. Core: Failures in `powerListener` startup no longer block the application startup process. #2163
-6. Addressed an issue where database files could exceed size limits due to statistics logging. #2151
-
-
-iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
-
 ## MLM VPN — `mlmvpn/mlmvpn_android`
 ### v1.2.49 — گروه‌های لحظه‌ای مثل تلگرام، خبر پاسخ و سنجاق، و اینترنت و باتری کمتر در گره (Stable)
 - Tag: `v1.2.49`
@@ -368,6 +381,41 @@ iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/k
 
 
 ## Exclave — `ExclaveNetwork/Exclave`
+### 0.17.80 (Stable)
+- Tag: `0.17.80`
+- تاریخ انتشار: 2026-12-08T18:25:20Z
+- صفحه رسمی: https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.80
+- APKهای ARM64:
+  - [Exclave-0.17.80-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.80/Exclave-0.17.80-arm64-v8a.apk)
+  - [Exclave-0.17.80-legacy-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.80/Exclave-0.17.80-legacy-arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+- SSH can now enable both public key authentication and password authentication.
+- By updating `golang.org/x/crypto`, SSH now supports `ssh-mldsa44-ed25519` signature algorithm. [^1] [^2]
+- Breaking change: SSH now refuses to connect to a server without host key configured unless "skip host key verification" is enabled.
+- Major behavior change by updating Go to 1.27.5: `crypto/tls` now sends X25519MLKEM768 and P-384 as the key share by default, instead of the previous X25519MLKEM768 and X25519. [^1] [^3]
+  - For TLS-based protocols, a neither-X25519MLKEM768-nor-P384 (e.g. X25519-only) server is still able to connect, but with Hello Retry Request and at the cost of an extra RTT.
+  - uTLS and uTLS-based REALITY are unaffected so far. uTLS mimics the Client Hello (including key share) of browsers and currently lacks maintenance, so it is unlikely to have such a major behavior change in the near future.
+  - REALITY and JLS/ShadowQUIC do not support Hello Retry Request, and REALITY must use X25519MLKEM768 or X25519. Exclave uses `crypto/tls` forks for REALITY and ShadowQUIC, and merging the latest changes from `crypto/tls` is a breaking change for REALITY and ShadowQUIC, so Exclave currently still keeps the previous key share behavior, sends X25519MLKEM768 and X25519 as the key share for REALITY and ShadowQUIC, and waits for more information for further decision.
+  - To restore the previous key share behavior for `crypto/tls`, set `GODEBUG` value `tlsdemote256ecc=0` (see Exclave wiki "Experiments" page for how to do this).
+
+[^1]: https://words.filippo.io/nsa-advisory/
+[^2]: https://github.com/golang/go/issues/82315
+[^3]: https://github.com/golang/go/issues/83641
+
+### 0.17.74 (Stable)
+- Tag: `0.17.74`
+- تاریخ انتشار: 2026-12-08T18:13:05Z
+- صفحه رسمی: https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.74
+- APKهای ARM64:
+  - [Exclave-0.17.74-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.74/Exclave-0.17.74-arm64-v8a.apk)
+  - [Exclave-0.17.74-legacy-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.74/Exclave-0.17.74-legacy-arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+- SSH can now enable both public key authentication and password authentication.
+- By updating `golang.org/x/crypto`, SSH now supports `ssh-mldsa44-ed25519` signature algorithm.
+- Breaking change: SSH now refuses to connect to a server without host key configured unless "skip host key verification" is enabled.
+
 ### 0.17.73 (Stable)
 - Tag: `0.17.73`
 - تاریخ انتشار: 2026-12-01T10:10:58Z
@@ -413,37 +461,74 @@ iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/k
 - Fix regressions introduced in the previous version.
 - Change the name of the Quick Settings tile to app name.
 
-### 0.17.69 (Stable)
-- Tag: `0.17.69`
-- تاریخ انتشار: 2026-11-22T13:51:23Z
-- صفحه رسمی: https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.69
-- APKهای ARM64:
-  - [Exclave-0.17.69-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.69/Exclave-0.17.69-arm64-v8a.apk)
-  - [Exclave-0.17.69-legacy-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.69/Exclave-0.17.69-legacy-arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-- Improve file verification of the route asset updater (by [@lingyicute](https://github.com/lingyicute)). Before replacing the old files, for preset route asset providers, SHA-256 checksum is verified; for all files, the basic file structure is validated.
-- Publish shortcuts dynamically to better work with some automation tools (#516, by [@lingyicute](https://github.com/lingyicute)).
-- Many fixes for share link import and export (by [@lingyicute](https://github.com/lingyicute)).
-- Fix connection failure caused by clearing the cache of the app.
-- Fix some REALITY fingerprint values in UI not matching with the actual values.
-
-### 0.17.68 (Stable)
-- Tag: `0.17.68`
-- تاریخ انتشار: 2026-11-10T18:07:03Z
-- صفحه رسمی: https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.68
-- APKهای ARM64:
-  - [Exclave-0.17.68-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.68/Exclave-0.17.68-arm64-v8a.apk)
-  - [Exclave-0.17.68-legacy-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.68/Exclave-0.17.68-legacy-arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-- Update Go to 1.27.4 and ML-DSA is no longer advertised in `signature_algorithm_cert` in TLS Client Hello. Exclave's non-uTLS REALITY implementation also no longer advertises ML-DSA in `signature_algorithm_cert` to match the behavior of Go TLS.
-- Update uTLS to latest commit and fingerprint "Chrome" now matches Chrome 155. uTLS latest commit requires Go 1.27, so Go 1.26 support is dropped and compiling Exclave now requires at least Go 1.27.
-- For Snell protocol, domain address is no longer resolved to IP when sending UDP packets.
-- Update Mozilla CA certificate store and 6 CA certificates are removed.
-- The memory usage of rule matcher is reduced (maybe).
-
 ## ArasClient — `ArasTey/ArasClient`
+### ArasClient 1.9.1 (Stable)
+- Tag: `v1.9.1`
+- تاریخ انتشار: 2026-12-08T15:55:36Z
+- صفحه رسمی: https://github.com/ArasTey/ArasClient/releases/tag/v1.9.1
+- APKهای ARM64:
+  - [ArasClient_1.9.1_arm64-v8a.apk](https://github.com/ArasTey/ArasClient/releases/download/v1.9.1/ArasClient_1.9.1_arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+# ArasClient 1.9.1
+
+These APKs were compiled and signed by this workflow run, from the
+pinned sources — not copied off a developer machine. Take the file
+that matches your phone; the universal build installs anywhere and is
+the largest.
+
+## What changed
+
+Since `v1.9.0`:
+
+
+### New
+- Android TV support: the layout is scrolled back to a readable 960dp frame with overscan-safe margins, every control the D-pad can reach draws a focus ring, and each config carries a ⋮ button that opens share, edit and delete (the inline icons cannot be reached with a remote)
+
+### Fixed
+- 32-bit Android could not load the tunnel library: the daemon died with `dlopen failed: unknown reloc type 17`, the VPN key icon dropped, and the connect button spun forever. The library is rebuilt with emulated TLS, and a test plus a CI audit now reject a rebuild that brings the relocation back
+- A core or tunnel that fails to start now reports the reason and clears the spinner instead of leaving a session that never connects; a core process that dies mid-connect is detected within seconds
+- A failed or cancelled start no longer leaves the VPN interface or its key icon behind
+
+### Under the hood
+- Updated the xray core to patterniha v26.12.1: TLS record handling fix, HTTPUpgrade data-loss fix, uTLS fingerprint selection, and a batch of upstream security and stability fixes
+- Geo data now comes from the maintained FDeghy/Iran-v2ray-rules fork (Chocolate4U is inactive)
+- Fixed MASQUE server-side forwarding so client TCP/UDP flows reach the dispatcher
+
+
+## Install
+
+1. Download the APK for your architecture (`arm64-v8a` fits most modern phones).
+2. Allow installs from unknown sources for the app you downloaded with.
+3. Install. An existing ArasClient is upgraded in place: the signing key has not changed.
+
+The in-app updater downloads these same files, so a release without
+its assets leaves people on the old version until they are attached.
+
+## Build information
+
+| | |
+|---|---|
+| versionName | `1.9.1` |
+| versionCode | `1901` (per-ABI builds use +1..+4) |
+| commit | `404e40f0ec87038eb27c53477c251c225af1d480` |
+| xray core | `ArasTey/xray-core@aras-core-26.12.1` |
+| core bindings | `ArasTey/AndroidLibXrayLite@33f200abc13762b5c79a11597f2273fdef1d21e7` |
+| Go / JDK / NDK | `1.27` / `17` / `27.2.12479018` |
+| signing certificate | `3b2a6fa9c328d002ff737976a7b384423ad844346927d208052bb49ed920b5ba` |
+| build run | [48096676613](https://github.com/ArasTey/ArasClient/actions/runs/48096676613) |
+
+## Checksums
+
+```
+92929aa6cfcd33a198dede60601f553150c1b9c192a09d865d9516cdd05208d5  ArasClient_1.9.1_arm64-v8a.apk
+52b8c351dc0c3def1492ab7d42fee27c3a16e6c40839c7064d39ff7dd6e48b44  ArasClient_1.9.1_armeabi-v7a.apk
+d672acbe5fee46541d2adbb56881a81c0510639048875a3b07f8908bab01efb9  ArasClient_1.9.1_x86_64.apk
+8280aae6a6de967b31788b605813ad0c80c2372210dab190edb958e4514cfc69  ArasClient_1.9.1_x86.apk
+9ea1e468e1281ee954330e93d2dcd842a623a6e5de129024975b34d253e9df6a  ArasClient_1.9.1_universal.apk
+```
+
+
 ### ArasClient 1.9.0 (Stable)
 - Tag: `v1.9.0`
 - تاریخ انتشار: 2026-11-22T16:16:23Z
@@ -581,32 +666,6 @@ Everything since v1.8.76 — the 1.8.90 / 1.8.91 rounds plus this fix.
 - **Psiphon** — refreshed bundled server list
 
 > Persian build, Xray core from the aras-core-26.11.1 set. Signed with the same key as v1.8.6 — installs straight over it.
-
-### ArasClient v1.8.76 (Stable)
-- Tag: `v1.8.76`
-- تاریخ انتشار: 2026-11-03T20:44:48Z
-- صفحه رسمی: https://github.com/ArasTey/ArasClient/releases/tag/v1.8.76
-- APKهای ARM64:
-  - [ArasClient_1.8.76_arm64-v8a.apk](https://github.com/ArasTey/ArasClient/releases/download/v1.8.76/ArasClient_1.8.76_arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-## ArasClient v1.8.76
-
-Everything since v1.8.6 in one release — the 1.8.7 / 1.8.71 / 1.8.75 rounds plus this round's work.
-
-- **Glass UI rework** — frosted top bar and subscription rail over a handcrafted film-grain background, redesigned connect dial with a connecting indicator, blue selected subscription tab, uniform selected-card ring, cleaner menus, icons and dropdowns across the app, no shadows or gradients on surfaces
-- **Standalone Psiphon and Tor editors** — create Psiphon and Tor profiles by hand, with auto free listen ports and webtunnel bridge support for Tor
-- **Custom config support** — mihomo, sing-box and Xray JSON import, plus anti-phishing, anti-leak and CAPTCHA routing rules; Clash YAML imports skip unsupported proxies and tolerate mihomo quirks (socks5, raw, xhttp, blank fields)
-- **Free configs** — delete with restore, still display-only per the 1.8.6 choice
-- **Bottom bar** — egress country/IP line, stable info while connected, meaningful delay results for local configs
-- **Subscription rail** — config count and long names, expiry date and announcements toggle, chain label for Aether > masque > psiphon cards
-- **In-app updates** — the app checks GitHub for new releases, downloads and installs the APK itself, and applies delta patches on device when one is available for the installed version, falling back to the full APK otherwise
-- **Xray core 26.11.1** — bundled core rebased onto patterniha v26.11.1; imports that need a newer core show a warning instead of failing silently
-- **Serverless-for-Iran v5.6 / v5.7** — full-JSON CUSTOM configs with fragment (fragA/fragB) and TCP urgent-data (oob) transports verified end-to-end; delay probes for masked configs now try the second endpoint and measure through the live tunnel, so the cards and the bottom bar agree
-- **Editor polish** — Aether editor keeps its original layout with auto-fetched keys and an IPv4+IPv6 default, friendly auto-names for Psiphon/Tor/Aether profiles, MASQUE base transport defaults to HTTP/2, delay-test spinner scoped to the card being tested, Latin digits everywhere
-
-> Persian build, Xray core from the aras-core-26.11.1 set. Signed with the same key as v1.8.6 — installs straight over it.
-
 
 ## Shroudly — `umutxyp/Shroudly`
 ### Shroudly v2.6.98 (Stable)
@@ -1080,5 +1139,9 @@ menu UI improved
 - Karing — `v1.2.27.3006` — Pre-release — https://github.com/KaringX/karing/releases/tag/v1.2.27.3006
 - Shroudly — `v2.6.98` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.6.98
 - Shroudly — `v2.6.97` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.6.97
+- Karing — `v1.2.27.3007` — Pre-release — https://github.com/KaringX/karing/releases/tag/v1.2.27.3007
+- Exclave — `0.17.80` — Stable — https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.80
+- Exclave — `0.17.74` — Stable — https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.74
+- ArasClient — `v1.9.1` — Stable — https://github.com/ArasTey/ArasClient/releases/tag/v1.9.1
 
 برای ثبت آگاهی، پس از اعلام کاربر «متوجه شدم»، مورد مربوط باید از `state/pending_ack.json` حذف شود. تا پیش از آن، موارد pending در گزارش‌های بعدی تکرار می‌شوند.

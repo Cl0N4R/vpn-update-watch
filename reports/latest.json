@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-07T23:10:21.518592+00:00",
+  "checked_at_utc": "2026-12-08T21:31:05.474908+00:00",
   "device": {
     "android_version": 13,
     "architecture": "arm64-v8a",
@@ -2979,6 +2979,73 @@
       "error": null,
       "releases": [
         {
+          "tag": "v1.2.27.3007",
+          "title": "v1.2.27.3007",
+          "published_at": "2026-12-08T07:32:11Z",
+          "prerelease": true,
+          "url": "https://github.com/KaringX/karing/releases/tag/v1.2.27.3007",
+          "notes": "1. Android: Added `package_name_regex` for custom diversion group.\r\n2. Android: Added `rules` support for TUN (#1510), allowing users to attach custom TUN rules. For example:\r\n```json\r\n[\r\n{\r\n\"type\": \"logical\",\r\n\"mode\": \"and\",\r\n\"rules\": [\r\n{ \"inbound\": [\"\"] },\r\n{ \"package_name_regex\": [\".*\"], \"invert\": true },\r\n{\r\n\"user_id\": [0, 1000, 1001, 1002, 1010, 1016, 1020, 1021, 1036, 1051, 1052, 1073, 1076, 2000, 9999],\r\n\"invert\": true\r\n}\r\n],\r\n\"action\": \"reject\"\r\n}\r\n]\r\n```\r\nThe `inbound` field within `rules` is automatically replaced with the actual TUN tag at connection time; if no `inbound` is specified, the rule will be ignored.\r\n\r\niOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552",
+          "arm64_apks": [
+            {
+              "name": "karing_1.2.27.3007_android_arm64-v8a.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3007/karing_1.2.27.3007_android_arm64-v8a.apk",
+              "size": 61562032
+            }
+          ],
+          "assets": [
+            {
+              "name": "karing_1.2.27.3007_android_arm.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3007/karing_1.2.27.3007_android_arm.apk",
+              "size": 108025580
+            },
+            {
+              "name": "karing_1.2.27.3007_android_arm64-v8a.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3007/karing_1.2.27.3007_android_arm64-v8a.apk",
+              "size": 61562032
+            },
+            {
+              "name": "karing_1.2.27.3007_android_armeabi-v7a.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3007/karing_1.2.27.3007_android_armeabi-v7a.apk",
+              "size": 61988794
+            },
+            {
+              "name": "karing_1.2.27.3007_linux_amd64.AppImage",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3007/karing_1.2.27.3007_linux_amd64.AppImage",
+              "size": 73640440
+            },
+            {
+              "name": "karing_1.2.27.3007_linux_amd64.deb",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3007/karing_1.2.27.3007_linux_amd64.deb",
+              "size": 50909436
+            },
+            {
+              "name": "karing_1.2.27.3007_linux_amd64.rpm",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3007/karing_1.2.27.3007_linux_amd64.rpm",
+              "size": 62846990
+            },
+            {
+              "name": "karing_1.2.27.3007_macos_universal.dmg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3007/karing_1.2.27.3007_macos_universal.dmg",
+              "size": 121285765
+            },
+            {
+              "name": "karing_1.2.27.3007_macos_universal.pkg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3007/karing_1.2.27.3007_macos_universal.pkg",
+              "size": 122072248
+            },
+            {
+              "name": "karing_1.2.27.3007_windows_x64.exe",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3007/karing_1.2.27.3007_windows_x64.exe",
+              "size": 52368697
+            },
+            {
+              "name": "karing_1.2.27.3007_windows_x64.zip",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3007/karing_1.2.27.3007_windows_x64.zip",
+              "size": 75503461
+            }
+          ]
+        },
+        {
           "tag": "v1.2.27.3006",
           "title": "v1.2.27.3006",
           "published_at": "2026-12-07T04:23:51Z",
@@ -4183,73 +4250,6 @@
               "size": 75005661
             }
           ]
-        },
-        {
-          "tag": "v1.2.26.2922",
-          "title": "v1.2.26.2922",
-          "published_at": "2026-11-05T04:52:52Z",
-          "prerelease": true,
-          "url": "https://github.com/KaringX/karing/releases/tag/v1.2.26.2922",
-          "notes": "1. Fixed a panic in the core triggered by a DNS query.\r\n2. Fixed an issue where connections would fail when multiple nodes with the same tag were present in a custom auto-select configuration.\r\n3. PC: Fixed an issue where the \"Connect\" option remained visible in the system tray menu even when the application failed to launch.\r\n4. Updated for compatibility with the new version of `tray_manager`.\r\n5. Added support for Tailscale authkey configuration and auto-filling (applies only to nodes that do not yet have an auth key set).\r\n6. Android: Fixed an issue where a null check operator was applied to a null value (`_onUnknownRoute`).\r\n\r\n\r\niOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552",
-          "arm64_apks": [
-            {
-              "name": "karing_1.2.26.2922_android_arm64-v8a.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2922/karing_1.2.26.2922_android_arm64-v8a.apk",
-              "size": 60853816
-            }
-          ],
-          "assets": [
-            {
-              "name": "karing_1.2.26.2922_android_arm.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2922/karing_1.2.26.2922_android_arm.apk",
-              "size": 106522204
-            },
-            {
-              "name": "karing_1.2.26.2922_android_arm64-v8a.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2922/karing_1.2.26.2922_android_arm64-v8a.apk",
-              "size": 60853816
-            },
-            {
-              "name": "karing_1.2.26.2922_android_armeabi-v7a.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2922/karing_1.2.26.2922_android_armeabi-v7a.apk",
-              "size": 61160930
-            },
-            {
-              "name": "karing_1.2.26.2922_linux_amd64.AppImage",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2922/karing_1.2.26.2922_linux_amd64.AppImage",
-              "size": 73574904
-            },
-            {
-              "name": "karing_1.2.26.2922_linux_amd64.deb",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2922/karing_1.2.26.2922_linux_amd64.deb",
-              "size": 50922254
-            },
-            {
-              "name": "karing_1.2.26.2922_linux_amd64.rpm",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2922/karing_1.2.26.2922_linux_amd64.rpm",
-              "size": 62848146
-            },
-            {
-              "name": "karing_1.2.26.2922_macos_universal.dmg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2922/karing_1.2.26.2922_macos_universal.dmg",
-              "size": 116863871
-            },
-            {
-              "name": "karing_1.2.26.2922_macos_universal.pkg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2922/karing_1.2.26.2922_macos_universal.pkg",
-              "size": 117624860
-            },
-            {
-              "name": "karing_1.2.26.2922_windows_x64.exe",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2922/karing_1.2.26.2922_windows_x64.exe",
-              "size": 52039395
-            },
-            {
-              "name": "karing_1.2.26.2922_windows_x64.zip",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2922/karing_1.2.26.2922_windows_x64.zip",
-              "size": 75007955
-            }
-          ]
         }
       ]
     },
@@ -4299,6 +4299,130 @@
       "installed_version": "0.17.56",
       "error": null,
       "releases": [
+        {
+          "tag": "0.17.80",
+          "title": "0.17.80",
+          "published_at": "2026-12-08T18:25:20Z",
+          "prerelease": false,
+          "url": "https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.80",
+          "notes": "- SSH can now enable both public key authentication and password authentication.\r\n- By updating `golang.org/x/crypto`, SSH now supports `ssh-mldsa44-ed25519` signature algorithm. [^1] [^2]\r\n- Breaking change: SSH now refuses to connect to a server without host key configured unless \"skip host key verification\" is enabled.\r\n- Major behavior change by updating Go to 1.27.5: `crypto/tls` now sends X25519MLKEM768 and P-384 as the key share by default, instead of the previous X25519MLKEM768 and X25519. [^1] [^3]\r\n  - For TLS-based protocols, a neither-X25519MLKEM768-nor-P384 (e.g. X25519-only) server is still able to connect, but with Hello Retry Request and at the cost of an extra RTT.\r\n  - uTLS and uTLS-based REALITY are unaffected so far. uTLS mimics the Client Hello (including key share) of browsers and currently lacks maintenance, so it is unlikely to have such a major behavior change in the near future.\r\n  - REALITY and JLS/ShadowQUIC do not support Hello Retry Request, and REALITY must use X25519MLKEM768 or X25519. Exclave uses `crypto/tls` forks for REALITY and ShadowQUIC, and merging the latest changes from `crypto/tls` is a breaking change for REALITY and ShadowQUIC, so Exclave currently still keeps the previous key share behavior, sends X25519MLKEM768 and X25519 as the key share for REALITY and ShadowQUIC, and waits for more information for further decision.\r\n  - To restore the previous key share behavior for `crypto/tls`, set `GODEBUG` value `tlsdemote256ecc=0` (see Exclave wiki \"Experiments\" page for how to do this).\r\n\r\n[^1]: https://words.filippo.io/nsa-advisory/\r\n[^2]: https://github.com/golang/go/issues/82315\r\n[^3]: https://github.com/golang/go/issues/83641",
+          "arm64_apks": [
+            {
+              "name": "Exclave-0.17.80-arm64-v8a.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.80/Exclave-0.17.80-arm64-v8a.apk",
+              "size": 25421288
+            },
+            {
+              "name": "Exclave-0.17.80-legacy-arm64-v8a.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.80/Exclave-0.17.80-legacy-arm64-v8a.apk",
+              "size": 25368495
+            }
+          ],
+          "assets": [
+            {
+              "name": "Exclave-0.17.80-arm64-v8a.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.80/Exclave-0.17.80-arm64-v8a.apk",
+              "size": 25421288
+            },
+            {
+              "name": "Exclave-0.17.80-armeabi-v7a.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.80/Exclave-0.17.80-armeabi-v7a.apk",
+              "size": 26084962
+            },
+            {
+              "name": "Exclave-0.17.80-legacy-arm64-v8a.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.80/Exclave-0.17.80-legacy-arm64-v8a.apk",
+              "size": 25368495
+            },
+            {
+              "name": "Exclave-0.17.80-legacy-armeabi-v7a.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.80/Exclave-0.17.80-legacy-armeabi-v7a.apk",
+              "size": 26031254
+            },
+            {
+              "name": "Exclave-0.17.80-legacy-x86.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.80/Exclave-0.17.80-legacy-x86.apk",
+              "size": 27257339
+            },
+            {
+              "name": "Exclave-0.17.80-legacy-x86_64.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.80/Exclave-0.17.80-legacy-x86_64.apk",
+              "size": 26647255
+            },
+            {
+              "name": "Exclave-0.17.80-x86.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.80/Exclave-0.17.80-x86.apk",
+              "size": 27311494
+            },
+            {
+              "name": "Exclave-0.17.80-x86_64.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.80/Exclave-0.17.80-x86_64.apk",
+              "size": 26699247
+            }
+          ]
+        },
+        {
+          "tag": "0.17.74",
+          "title": "0.17.74",
+          "published_at": "2026-12-08T18:13:05Z",
+          "prerelease": false,
+          "url": "https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.74",
+          "notes": "- SSH can now enable both public key authentication and password authentication.\r\n- By updating `golang.org/x/crypto`, SSH now supports `ssh-mldsa44-ed25519` signature algorithm.\r\n- Breaking change: SSH now refuses to connect to a server without host key configured unless \"skip host key verification\" is enabled.",
+          "arm64_apks": [
+            {
+              "name": "Exclave-0.17.74-arm64-v8a.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.74/Exclave-0.17.74-arm64-v8a.apk",
+              "size": 25408136
+            },
+            {
+              "name": "Exclave-0.17.74-legacy-arm64-v8a.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.74/Exclave-0.17.74-legacy-arm64-v8a.apk",
+              "size": 25355335
+            }
+          ],
+          "assets": [
+            {
+              "name": "Exclave-0.17.74-arm64-v8a.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.74/Exclave-0.17.74-arm64-v8a.apk",
+              "size": 25408136
+            },
+            {
+              "name": "Exclave-0.17.74-armeabi-v7a.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.74/Exclave-0.17.74-armeabi-v7a.apk",
+              "size": 26071426
+            },
+            {
+              "name": "Exclave-0.17.74-legacy-arm64-v8a.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.74/Exclave-0.17.74-legacy-arm64-v8a.apk",
+              "size": 25355335
+            },
+            {
+              "name": "Exclave-0.17.74-legacy-armeabi-v7a.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.74/Exclave-0.17.74-legacy-armeabi-v7a.apk",
+              "size": 26017713
+            },
+            {
+              "name": "Exclave-0.17.74-legacy-x86.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.74/Exclave-0.17.74-legacy-x86.apk",
+              "size": 27239660
+            },
+            {
+              "name": "Exclave-0.17.74-legacy-x86_64.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.74/Exclave-0.17.74-legacy-x86_64.apk",
+              "size": 26635308
+            },
+            {
+              "name": "Exclave-0.17.74-x86.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.74/Exclave-0.17.74-x86.apk",
+              "size": 27293810
+            },
+            {
+              "name": "Exclave-0.17.74-x86_64.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.74/Exclave-0.17.74-x86_64.apk",
+              "size": 26687323
+            }
+          ]
+        },
         {
           "tag": "0.17.73",
           "title": "0.17.73",
@@ -5414,130 +5538,6 @@
               "size": 25945711
             }
           ]
-        },
-        {
-          "tag": "0.17.53",
-          "title": "0.17.53",
-          "published_at": "2026-08-22T15:15:14Z",
-          "prerelease": false,
-          "url": "https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.53",
-          "notes": "- Fix REALITY mldsa65Verify crash.\r\n\r\nCompiled with Go 1.26.7. This version is a continuation of 0.17.52 rather than 0.17.53-beta.0.",
-          "arm64_apks": [
-            {
-              "name": "Exclave-0.17.53-arm64-v8a.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.53/Exclave-0.17.53-arm64-v8a.apk",
-              "size": 24813467
-            },
-            {
-              "name": "Exclave-0.17.53-legacy-arm64-v8a.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.53/Exclave-0.17.53-legacy-arm64-v8a.apk",
-              "size": 25450361
-            }
-          ],
-          "assets": [
-            {
-              "name": "Exclave-0.17.53-arm64-v8a.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.53/Exclave-0.17.53-arm64-v8a.apk",
-              "size": 24813467
-            },
-            {
-              "name": "Exclave-0.17.53-armeabi-v7a.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.53/Exclave-0.17.53-armeabi-v7a.apk",
-              "size": 25420046
-            },
-            {
-              "name": "Exclave-0.17.53-legacy-arm64-v8a.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.53/Exclave-0.17.53-legacy-arm64-v8a.apk",
-              "size": 25450361
-            },
-            {
-              "name": "Exclave-0.17.53-legacy-armeabi-v7a.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.53/Exclave-0.17.53-legacy-armeabi-v7a.apk",
-              "size": 26056055
-            },
-            {
-              "name": "Exclave-0.17.53-legacy-x86.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.53/Exclave-0.17.53-legacy-x86.apk",
-              "size": 27258810
-            },
-            {
-              "name": "Exclave-0.17.53-legacy-x86_64.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.53/Exclave-0.17.53-legacy-x86_64.apk",
-              "size": 26611671
-            },
-            {
-              "name": "Exclave-0.17.53-x86.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.53/Exclave-0.17.53-x86.apk",
-              "size": 26621766
-            },
-            {
-              "name": "Exclave-0.17.53-x86_64.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.53/Exclave-0.17.53-x86_64.apk",
-              "size": 25973982
-            }
-          ]
-        },
-        {
-          "tag": "0.17.53-beta.0",
-          "title": "0.17.53-beta.0",
-          "published_at": "2026-08-20T13:55:45Z",
-          "prerelease": true,
-          "url": "https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.53-beta.0",
-          "notes": "- Update Go to 1.27.0.\r\n\r\nNotable Go 1.27 changes: `crypto/tls` now supports ML-DSA signatures in TLS 1.3.",
-          "arm64_apks": [
-            {
-              "name": "Exclave-0.17.53-beta.0-arm64-v8a.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.53-beta.0/Exclave-0.17.53-beta.0-arm64-v8a.apk",
-              "size": 24735523
-            },
-            {
-              "name": "Exclave-0.17.53-beta.0-legacy-arm64-v8a.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.53-beta.0/Exclave-0.17.53-beta.0-legacy-arm64-v8a.apk",
-              "size": 25372500
-            }
-          ],
-          "assets": [
-            {
-              "name": "Exclave-0.17.53-beta.0-arm64-v8a.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.53-beta.0/Exclave-0.17.53-beta.0-arm64-v8a.apk",
-              "size": 24735523
-            },
-            {
-              "name": "Exclave-0.17.53-beta.0-armeabi-v7a.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.53-beta.0/Exclave-0.17.53-beta.0-armeabi-v7a.apk",
-              "size": 25382280
-            },
-            {
-              "name": "Exclave-0.17.53-beta.0-legacy-arm64-v8a.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.53-beta.0/Exclave-0.17.53-beta.0-legacy-arm64-v8a.apk",
-              "size": 25372500
-            },
-            {
-              "name": "Exclave-0.17.53-beta.0-legacy-armeabi-v7a.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.53-beta.0/Exclave-0.17.53-beta.0-legacy-armeabi-v7a.apk",
-              "size": 26018365
-            },
-            {
-              "name": "Exclave-0.17.53-beta.0-legacy-x86.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.53-beta.0/Exclave-0.17.53-beta.0-legacy-x86.apk",
-              "size": 27223084
-            },
-            {
-              "name": "Exclave-0.17.53-beta.0-legacy-x86_64.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.53-beta.0/Exclave-0.17.53-beta.0-legacy-x86_64.apk",
-              "size": 26585171
-            },
-            {
-              "name": "Exclave-0.17.53-beta.0-x86.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.53-beta.0/Exclave-0.17.53-beta.0-x86.apk",
-              "size": 26585991
-            },
-            {
-              "name": "Exclave-0.17.53-beta.0-x86_64.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.53-beta.0/Exclave-0.17.53-beta.0-x86_64.apk",
-              "size": 25947394
-            }
-          ]
         }
       ]
     },
@@ -5547,6 +5547,63 @@
       "installed_version": "",
       "error": null,
       "releases": [
+        {
+          "tag": "v1.9.1",
+          "title": "ArasClient 1.9.1",
+          "published_at": "2026-12-08T15:55:36Z",
+          "prerelease": false,
+          "url": "https://github.com/ArasTey/ArasClient/releases/tag/v1.9.1",
+          "notes": "# ArasClient 1.9.1\n\nThese APKs were compiled and signed by this workflow run, from the\npinned sources — not copied off a developer machine. Take the file\nthat matches your phone; the universal build installs anywhere and is\nthe largest.\n\n## What changed\n\nSince `v1.9.0`:\n\n\n### New\n- Android TV support: the layout is scrolled back to a readable 960dp frame with overscan-safe margins, every control the D-pad can reach draws a focus ring, and each config carries a ⋮ button that opens share, edit and delete (the inline icons cannot be reached with a remote)\n\n### Fixed\n- 32-bit Android could not load the tunnel library: the daemon died with `dlopen failed: unknown reloc type 17`, the VPN key icon dropped, and the connect button spun forever. The library is rebuilt with emulated TLS, and a test plus a CI audit now reject a rebuild that brings the relocation back\n- A core or tunnel that fails to start now reports the reason and clears the spinner instead of leaving a session that never connects; a core process that dies mid-connect is detected within seconds\n- A failed or cancelled start no longer leaves the VPN interface or its key icon behind\n\n### Under the hood\n- Updated the xray core to patterniha v26.12.1: TLS record handling fix, HTTPUpgrade data-loss fix, uTLS fingerprint selection, and a batch of upstream security and stability fixes\n- Geo data now comes from the maintained FDeghy/Iran-v2ray-rules fork (Chocolate4U is inactive)\n- Fixed MASQUE server-side forwarding so client TCP/UDP flows reach the dispatcher\n\n\n## Install\n\n1. Download the APK for your architecture (`arm64-v8a` fits most modern phones).\n2. Allow installs from unknown sources for the app you downloaded with.\n3. Install. An existing ArasClient is upgraded in place: the signing key has not changed.\n\nThe in-app updater downloads these same files, so a release without\nits assets leaves people on the old version until they are attached.\n\n## Build information\n\n| | |\n|---|---|\n| versionName | `1.9.1` |\n| versionCode | `1901` (per-ABI builds use +1..+4) |\n| commit | `404e40f0ec87038eb27c53477c251c225af1d480` |\n| xray core | `ArasTey/xray-core@aras-core-26.12.1` |\n| core bindings | `ArasTey/AndroidLibXrayLite@33f200abc13762b5c79a11597f2273fdef1d21e7` |\n| Go / JDK / NDK | `1.27` / `17` / `27.2.12479018` |\n| signing certificate | `3b2a6fa9c328d002ff737976a7b384423ad844346927d208052bb49ed920b5ba` |\n| build run | [48096676613](https://github.com/ArasTey/ArasClient/actions/runs/48096676613) |\n\n## Checksums\n\n```\n92929aa6cfcd33a198dede60601f553150c1b9c192a09d865d9516cdd05208d5  ArasClient_1.9.1_arm64-v8a.apk\n52b8c351dc0c3def1492ab7d42fee27c3a16e6c40839c7064d39ff7dd6e48b44  ArasClient_1.9.1_armeabi-v7a.apk\nd672acbe5fee46541d2adbb56881a81c0510639048875a3b07f8908bab01efb9  ArasClient_1.9.1_x86_64.apk\n8280aae6a6de967b31788b605813ad0c80c2372210dab190edb958e4514cfc69  ArasClient_1.9.1_x86.apk\n9ea1e468e1281ee954330e93d2dcd842a623a6e5de129024975b34d253e9df6a  ArasClient_1.9.1_universal.apk\n```\n",
+          "arm64_apks": [
+            {
+              "name": "ArasClient_1.9.1_arm64-v8a.apk",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.1/ArasClient_1.9.1_arm64-v8a.apk",
+              "size": 65954818
+            }
+          ],
+          "assets": [
+            {
+              "name": "ArasClient_1.9.1_arm64-v8a.apk",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.1/ArasClient_1.9.1_arm64-v8a.apk",
+              "size": 65954818
+            },
+            {
+              "name": "ArasClient_1.9.1_armeabi-v7a.apk",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.1/ArasClient_1.9.1_armeabi-v7a.apk",
+              "size": 60792823
+            },
+            {
+              "name": "ArasClient_1.9.1_universal.apk",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.1/ArasClient_1.9.1_universal.apk",
+              "size": 156355114
+            },
+            {
+              "name": "ArasClient_1.9.1_x86.apk",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.1/ArasClient_1.9.1_x86.apk",
+              "size": 40454702
+            },
+            {
+              "name": "ArasClient_1.9.1_x86_64.apk",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.1/ArasClient_1.9.1_x86_64.apk",
+              "size": 64079485
+            },
+            {
+              "name": "build-info.json",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.1/build-info.json",
+              "size": 653
+            },
+            {
+              "name": "release-notes.md",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.1/release-notes.md",
+              "size": 2993
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.1/SHA256SUMS.txt",
+              "size": 478
+            }
+          ]
+        },
         {
           "tag": "v1.9.0",
           "title": "ArasClient 1.9.0",
@@ -6347,38 +6404,6 @@
               "name": "ArasClient_1.6.1_x86_64.apk",
               "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.6.1/ArasClient_1.6.1_x86_64.apk",
               "size": 33336970
-            }
-          ]
-        },
-        {
-          "tag": "v1.6.0",
-          "title": "ArasClient v1.6.0 — AnyTLS + AmneziaWG 3.1",
-          "published_at": "2026-09-08T13:13:44Z",
-          "prerelease": false,
-          "url": "https://github.com/ArasTey/ArasClient/releases/tag/v1.6.0",
-          "notes": "## 🆕 Two new protocols\n\n### AnyTLS\n- Full **AnyTLS** client — password auth, session multiplexing with padding, UDP over TCP\n- Import `anytls://` links (SNI / insecure / ALPN / fingerprint) or add manually\n- Share back out as `anytls://` links\n\n### AmneziaWG 3.1\n- Full **AmneziaWG** support (amneziawg-go **v3.1**) — WireGuard with junk-packet obfuscation, running as a **standalone tunnel** exactly like the AmneziaVPN client\n- Import `awg://` links or `.conf` files (Jc / Jmin / Jmax / S1 / S2 / H1–H4 auto-detected, configs wrapped in channel signatures import fine too)\n- Manual editor with all junk packet fields\n- Share back out as `awg://` links\n\n## ✨ UI\n- **Two-stage add menu**: `Add manually ❯` opens a clean protocol picker instead of one giant list\n- **Update announcement banner** on the main screen when a new release is out\n- Persian UI updated for all new screens\n\n## 🔧 Fixes\n- `insecure=1` profiles connect again (legacy allowInsecure restored in the core)\n- Core updated to latest upstream xray-core, rebuilt in-house with all protocol patches\n- versionCode 132 (arm64) · 131 (armv7) · 128 (universal)\n\n**Downloads:** arm64-v8a (most phones) · armeabi-v7a (older phones) · universal",
-          "arm64_apks": [
-            {
-              "name": "ArasClient_1.6.0_arm64-v8a.apk",
-              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.6.0/ArasClient_1.6.0_arm64-v8a.apk",
-              "size": 32530319
-            }
-          ],
-          "assets": [
-            {
-              "name": "ArasClient_1.6.0_arm64-v8a.apk",
-              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.6.0/ArasClient_1.6.0_arm64-v8a.apk",
-              "size": 32530319
-            },
-            {
-              "name": "ArasClient_1.6.0_armeabi-v7a.apk",
-              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.6.0/ArasClient_1.6.0_armeabi-v7a.apk",
-              "size": 32976841
-            },
-            {
-              "name": "ArasClient_1.6.0_universal.apk",
-              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.6.0/ArasClient_1.6.0_universal.apk",
-              "size": 73475360
             }
           ]
         }
@@ -10757,6 +10782,38 @@
       "tag": "v2.6.97",
       "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.6.97",
       "first_seen": "2026-12-07T23:10:20.767029+00:00",
+      "prerelease": false
+    },
+    {
+      "app": "Karing",
+      "repo": "KaringX/karing",
+      "tag": "v1.2.27.3007",
+      "url": "https://github.com/KaringX/karing/releases/tag/v1.2.27.3007",
+      "first_seen": "2026-12-08T21:31:03.014543+00:00",
+      "prerelease": true
+    },
+    {
+      "app": "Exclave",
+      "repo": "ExclaveNetwork/Exclave",
+      "tag": "0.17.80",
+      "url": "https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.80",
+      "first_seen": "2026-12-08T21:31:03.919112+00:00",
+      "prerelease": false
+    },
+    {
+      "app": "Exclave",
+      "repo": "ExclaveNetwork/Exclave",
+      "tag": "0.17.74",
+      "url": "https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.74",
+      "first_seen": "2026-12-08T21:31:03.919128+00:00",
+      "prerelease": false
+    },
+    {
+      "app": "ArasClient",
+      "repo": "ArasTey/ArasClient",
+      "tag": "v1.9.1",
+      "url": "https://github.com/ArasTey/ArasClient/releases/tag/v1.9.1",
+      "first_seen": "2026-12-08T21:31:04.425664+00:00",
       "prerelease": false
     }
   ]
