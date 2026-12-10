@@ -678,5 +678,37 @@
     "url": "https://github.com/ArasTey/ArasClient/releases/tag/v1.9.1",
     "first_seen": "2026-12-08T21:31:04.425664+00:00",
     "prerelease": false
+  },
+  "patterniha/PattNG@2.4.5-P81": {
+    "app": "PattNG",
+    "repo": "patterniha/PattNG",
+    "tag": "2.4.5-P81",
+    "url": "https://github.com/patterniha/PattNG/releases/tag/2.4.5-P81",
+    "first_seen": "2026-12-10T00:18:13.733350+00:00",
+    "prerelease": false
+  },
+  "KaringX/karing@v1.2.27.3008": {
+    "app": "Karing",
+    "repo": "KaringX/karing",
+    "tag": "v1.2.27.3008",
+    "url": "https://github.com/KaringX/karing/releases/tag/v1.2.27.3008",
+    "first_seen": "2026-12-10T00:18:14.161436+00:00",
+    "prerelease": true
+  },
+  "ExclaveNetwork/Exclave@0.17.81": {
+    "app": "Exclave",
+    "repo": "ExclaveNetwork/Exclave",
+    "tag": "0.17.81",
+    "url": "https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.81",
+    "first_seen": "2026-12-10T00:18:14.958324+00:00",
+    "prerelease": false
+  },
+  "ExclaveNetwork/Exclave@0.17.75": {
+    "app": "Exclave",
+    "repo": "ExclaveNetwork/Exclave",
+    "tag": "0.17.75",
+    "url": "https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.75",
+    "first_seen": "2026-12-10T00:18:14.958343+00:00",
+    "prerelease": false
   }
 }

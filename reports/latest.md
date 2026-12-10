@@ -1,6 +1,6 @@
 # گزارش پایش نسخه‌ها
 
-آخرین بررسی (UTC): 2026-12-08T21:31:05.474908+00:00
+آخرین بررسی (UTC): 2026-12-10T00:18:16.458872+00:00
 
 > فقط داده‌های رسمی GitHub گزارش می‌شود؛ این ابزار درباره نصب یا ارتقا توصیه نمی‌کند.
 
@@ -195,6 +195,17 @@ The Remote DNS only accepts IPv4 and IPv6 now to boost up performance specially 
 
 
 ## PattNG — `patterniha/PattNG`
+### PattNG v2.4.5-P81 (Stable)
+- Tag: `2.4.5-P81`
+- تاریخ انتشار: 2026-12-09T10:10:13Z
+- صفحه رسمی: https://github.com/patterniha/PattNG/releases/tag/2.4.5-P81
+- APKهای ARM64:
+  - [PattNG_2.4.5-P81_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.5-P81/PattNG_2.4.5-P81_arm64-v8a.apk)
+  - [PattNG_fdroid_2.4.5-P81_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.5-P81/PattNG_fdroid_2.4.5-P81_arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+.
+
 ### PattNG v2.4.5-P80 (Stable)
 - Tag: `2.4.5-P80`
 - تاریخ انتشار: 2026-12-05T21:11:39Z
@@ -239,18 +250,20 @@ Fix geo files update bug
 **یادداشت توسعه‌دهنده:**
 .
 
-### PattNG v2.4.1-P76 (Stable)
-- Tag: `2.4.1-P76`
-- تاریخ انتشار: 2026-11-25T15:01:28Z
-- صفحه رسمی: https://github.com/patterniha/PattNG/releases/tag/2.4.1-P76
+## Karing — `KaringX/karing`
+### v1.2.27.3008 (Pre-release)
+- Tag: `v1.2.27.3008`
+- تاریخ انتشار: 2026-12-09T09:03:21Z
+- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.27.3008
 - APKهای ARM64:
-  - [PattNG_2.4.1-P76_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.1-P76/PattNG_2.4.1-P76_arm64-v8a.apk)
-  - [PattNG_fdroid_2.4.1-P76_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.1-P76/PattNG_fdroid_2.4.1-P76_arm64-v8a.apk)
+  - [karing_1.2.27.3008_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.27.3008/karing_1.2.27.3008_android_arm64-v8a.apk)
 
 **یادداشت توسعه‌دهنده:**
-.
+1. Merge translation improvements #2194
+2. Windows: Fix an issue where the system proxy was not cleared upon shutdown or user logoff #1260
 
-## Karing — `KaringX/karing`
+iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
+
 ### v1.2.27.3007 (Pre-release)
 - Tag: `v1.2.27.3007`
 - تاریخ انتشار: 2026-12-08T07:32:11Z
@@ -327,24 +340,6 @@ iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/k
 
 iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
 
-### v1.2.27.3003 (Pre-release)
-- Tag: `v1.2.27.3003`
-- تاریخ انتشار: 2026-12-01T05:49:49Z
-- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.27.3003
-- APKهای ARM64:
-  - [karing_1.2.27.3003_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.27.3003/karing_1.2.27.3003_android_arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-1. Removed `RealityX25519MLKEM768` from the global TLS settings; it can now be configured individually for each profile. #2154
-2. Fixed an issue where the "Prioritize using the profile's own DNS for domain resolution" option was disabled by default when adding a profile. #2158
-3. Added support for profile announcements. #2159
-4. Fixed an issue with the incorrect conversion of certain fields in `xhttp`. #1924
-5. iOS/Android: Forced the `system` setting to `false` for `wireguard`, `masque`, `openvpnClient`, and `openconnect` (as `true` requires elevated privileges). #2160
-6. When saving a Tailscale auth key, the application can now generate Tailscale configuration details and automatically add routing/splitting rules upon connection.
-
-
-iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
-
 ## MLM VPN — `mlmvpn/mlmvpn_android`
 ### v1.2.49 — گروه‌های لحظه‌ای مثل تلگرام، خبر پاسخ و سنجاق، و اینترنت و باتری کمتر در گره (Stable)
 - Tag: `v1.2.49`
@@ -381,6 +376,47 @@ iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/k
 
 
 ## Exclave — `ExclaveNetwork/Exclave`
+### 0.17.81 (Stable)
+- Tag: `0.17.81`
+- تاریخ انتشار: 2026-12-09T16:36:36Z
+- صفحه رسمی: https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.81
+- APKهای ARM64:
+  - [Exclave-0.17.81-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.81/Exclave-0.17.81-arm64-v8a.apk)
+  - [Exclave-0.17.81-legacy-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.81/Exclave-0.17.81-legacy-arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+Compared to 0.17.73:
+
+- SSH can now enable both public key authentication and password authentication.
+- By updating `golang.org/x/crypto`, SSH now supports `ssh-mldsa44-ed25519` signature algorithm. [^1] [^2]
+- Breaking change: SSH now refuses to connect to a server without host key configured unless "skip host key verification" is enabled.
+- Major behavior change by updating Go to 1.27.5: `crypto/tls` now sends X25519MLKEM768 and P-384 as the key share by default, instead of the previous X25519MLKEM768 and X25519. [^1] [^3]
+  - For TLS-based protocols, a neither-X25519MLKEM768-nor-P384 (e.g. X25519-only) server is still able to connect, but with Hello Retry Request and at the cost of an extra RTT.
+  - uTLS and uTLS-based REALITY are unaffected so far. uTLS mimics the Client Hello (including key share) of browsers and currently lacks maintenance, so it is unlikely to have such a major behavior change in the near future.
+  - REALITY and JLS/ShadowQUIC do not support Hello Retry Request, and REALITY must use X25519MLKEM768 or X25519. Exclave uses `crypto/tls` forks for REALITY and ShadowQUIC, and merging the latest changes from `crypto/tls` is a breaking change for REALITY and ShadowQUIC, so Exclave currently still keeps the previous key share behavior, sends X25519MLKEM768 and X25519 as the key share for REALITY and ShadowQUIC, and waits for more information for further decision.
+  - To restore the previous key share behavior for `crypto/tls`, set `GODEBUG` value `tlsdemote256ecc=0` (see Exclave wiki "Experiments" page for how to do this).
+
+[^1]: https://words.filippo.io/nsa-advisory/
+[^2]: https://github.com/golang/go/issues/82315
+[^3]: https://github.com/golang/go/issues/83641
+
+### 0.17.75 (Stable)
+- Tag: `0.17.75`
+- تاریخ انتشار: 2026-12-09T16:29:18Z
+- صفحه رسمی: https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.75
+- APKهای ARM64:
+  - [Exclave-0.17.75-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.75/Exclave-0.17.75-arm64-v8a.apk)
+  - [Exclave-0.17.75-legacy-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.75/Exclave-0.17.75-legacy-arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+Compared to 0.17.73:
+
+- SSH can now enable both public key authentication and password authentication.
+- By updating `golang.org/x/crypto`, SSH now supports `ssh-mldsa44-ed25519` signature algorithm.
+- Breaking change: SSH now refuses to connect to a server without host key configured unless "skip host key verification" is enabled.
+
+The only difference from 0.17.81 is that this version is compiled with `tlsdemote256ecc=0`.
+
 ### 0.17.80 (Stable)
 - Tag: `0.17.80`
 - تاریخ انتشار: 2026-12-08T18:25:20Z
@@ -390,6 +426,8 @@ iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/k
   - [Exclave-0.17.80-legacy-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.80/Exclave-0.17.80-legacy-arm64-v8a.apk)
 
 **یادداشت توسعه‌دهنده:**
+Compared to 0.17.73:
+
 - SSH can now enable both public key authentication and password authentication.
 - By updating `golang.org/x/crypto`, SSH now supports `ssh-mldsa44-ed25519` signature algorithm. [^1] [^2]
 - Breaking change: SSH now refuses to connect to a server without host key configured unless "skip host key verification" is enabled.
@@ -412,6 +450,8 @@ iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/k
   - [Exclave-0.17.74-legacy-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.74/Exclave-0.17.74-legacy-arm64-v8a.apk)
 
 **یادداشت توسعه‌دهنده:**
+Compared to 0.17.73:
+
 - SSH can now enable both public key authentication and password authentication.
 - By updating `golang.org/x/crypto`, SSH now supports `ssh-mldsa44-ed25519` signature algorithm.
 - Breaking change: SSH now refuses to connect to a server without host key configured unless "skip host key verification" is enabled.
@@ -433,33 +473,6 @@ iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/k
 [^1]: See https://t.me/acgdaily/61701 but it will not be treated as a "vulnerability".
 [^2]: uTLS helps circumvent TLS Client Hello fingerprinting, but also exposes many additional patterns because of parroting. Do not use uTLS if the fingerprint of Go is not blocked, and do not rely on uTLS as a long-term solution even if you have to use uTLS.
 
-
-### 0.17.71 (Stable)
-- Tag: `0.17.71`
-- تاریخ انتشار: 2026-12-01T07:19:33Z
-- صفحه رسمی: https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.71
-- APKهای ARM64:
-  - [Exclave-0.17.71-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.71/Exclave-0.17.71-arm64-v8a.apk)
-  - [Exclave-0.17.71-legacy-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.71/Exclave-0.17.71-legacy-arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-- Don't send ALPS not within ALPN for uTLS Chrome fingerprint >= 122. [^1][^2]
-- Update mieru to 3.40.0.
-
-[^1]: See https://t.me/acgdaily/61701 but it will not be treated as a "vulnerability".
-[^2]: uTLS helps circumvent TLS Client Hello fingerprinting, but also exposes many additional patterns because of parroting. Do not use uTLS if the fingerprint of Go is not blocked, and do not rely on uTLS as a long-term solution even if you have to use uTLS.
-
-### 0.17.70 (Stable)
-- Tag: `0.17.70`
-- تاریخ انتشار: 2026-11-23T14:00:56Z
-- صفحه رسمی: https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.70
-- APKهای ARM64:
-  - [Exclave-0.17.70-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.70/Exclave-0.17.70-arm64-v8a.apk)
-  - [Exclave-0.17.70-legacy-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.70/Exclave-0.17.70-legacy-arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-- Fix regressions introduced in the previous version.
-- Change the name of the Quick Settings tile to app name.
 
 ## ArasClient — `ArasTey/ArasClient`
 ### ArasClient 1.9.1 (Stable)
@@ -1143,5 +1156,9 @@ menu UI improved
 - Exclave — `0.17.80` — Stable — https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.80
 - Exclave — `0.17.74` — Stable — https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.74
 - ArasClient — `v1.9.1` — Stable — https://github.com/ArasTey/ArasClient/releases/tag/v1.9.1
+- PattNG — `2.4.5-P81` — Stable — https://github.com/patterniha/PattNG/releases/tag/2.4.5-P81
+- Karing — `v1.2.27.3008` — Pre-release — https://github.com/KaringX/karing/releases/tag/v1.2.27.3008
+- Exclave — `0.17.81` — Stable — https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.81
+- Exclave — `0.17.75` — Stable — https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.75
 
 برای ثبت آگاهی، پس از اعلام کاربر «متوجه شدم»، مورد مربوط باید از `state/pending_ack.json` حذف شود. تا پیش از آن، موارد pending در گزارش‌های بعدی تکرار می‌شوند.
