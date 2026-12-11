@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-10T00:18:16.458872+00:00",
+  "checked_at_utc": "2026-12-11T02:50:06.714033+00:00",
   "device": {
     "android_version": 13,
     "architecture": "arm64-v8a",
@@ -2984,6 +2984,140 @@
       "error": null,
       "releases": [
         {
+          "tag": "v1.2.27.3010",
+          "title": "v1.2.27.3010",
+          "published_at": "2026-12-10T11:38:27Z",
+          "prerelease": true,
+          "url": "https://github.com/KaringX/karing/releases/tag/v1.2.27.3010",
+          "notes": "1. Fixed an address translation error in Masque.\r\n2. Improved latency detection: results are now saved after every 200 checks, preventing data loss that previously occurred when the number of nodes was too large.\r\n3. Corrected an error in the `userId` prompt .\r\n\r\niOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552",
+          "arm64_apks": [
+            {
+              "name": "karing_1.2.27.3010_android_arm64-v8a.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3010/karing_1.2.27.3010_android_arm64-v8a.apk",
+              "size": 61587652
+            }
+          ],
+          "assets": [
+            {
+              "name": "karing_1.2.27.3010_android_arm.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3010/karing_1.2.27.3010_android_arm.apk",
+              "size": 108080784
+            },
+            {
+              "name": "karing_1.2.27.3010_android_arm64-v8a.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3010/karing_1.2.27.3010_android_arm64-v8a.apk",
+              "size": 61587652
+            },
+            {
+              "name": "karing_1.2.27.3010_android_armeabi-v7a.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3010/karing_1.2.27.3010_android_armeabi-v7a.apk",
+              "size": 62018054
+            },
+            {
+              "name": "karing_1.2.27.3010_linux_amd64.AppImage",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3010/karing_1.2.27.3010_linux_amd64.AppImage",
+              "size": 73669112
+            },
+            {
+              "name": "karing_1.2.27.3010_linux_amd64.deb",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3010/karing_1.2.27.3010_linux_amd64.deb",
+              "size": 50932280
+            },
+            {
+              "name": "karing_1.2.27.3010_linux_amd64.rpm",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3010/karing_1.2.27.3010_linux_amd64.rpm",
+              "size": 62874230
+            },
+            {
+              "name": "karing_1.2.27.3010_macos_universal.dmg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3010/karing_1.2.27.3010_macos_universal.dmg",
+              "size": 121369136
+            },
+            {
+              "name": "karing_1.2.27.3010_macos_universal.pkg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3010/karing_1.2.27.3010_macos_universal.pkg",
+              "size": 122153085
+            },
+            {
+              "name": "karing_1.2.27.3010_windows_x64.exe",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3010/karing_1.2.27.3010_windows_x64.exe",
+              "size": 52391517
+            },
+            {
+              "name": "karing_1.2.27.3010_windows_x64.zip",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3010/karing_1.2.27.3010_windows_x64.zip",
+              "size": 75549729
+            }
+          ]
+        },
+        {
+          "tag": "v1.2.27.3009",
+          "title": "v1.2.27.3009",
+          "published_at": "2026-12-10T05:31:04Z",
+          "prerelease": true,
+          "url": "https://github.com/KaringX/karing/releases/tag/v1.2.27.3009",
+          "notes": "1. Added 'inbound' and 'user_id' fields for custom diversion groups, with support for invert . #1510\r\n2. Removed 'tun-rules' (please use the functionality provided in update 1 instead).\r\n3. 'Custom diversion groups' no longer display rules based on the platform.\r\n\r\niOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552",
+          "arm64_apks": [
+            {
+              "name": "karing_1.2.27.3009_android_arm64-v8a.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3009/karing_1.2.27.3009_android_arm64-v8a.apk",
+              "size": 61588000
+            }
+          ],
+          "assets": [
+            {
+              "name": "karing_1.2.27.3009_android_arm.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3009/karing_1.2.27.3009_android_arm.apk",
+              "size": 108082064
+            },
+            {
+              "name": "karing_1.2.27.3009_android_arm64-v8a.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3009/karing_1.2.27.3009_android_arm64-v8a.apk",
+              "size": 61588000
+            },
+            {
+              "name": "karing_1.2.27.3009_android_armeabi-v7a.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3009/karing_1.2.27.3009_android_armeabi-v7a.apk",
+              "size": 62018982
+            },
+            {
+              "name": "karing_1.2.27.3009_linux_amd64.AppImage",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3009/karing_1.2.27.3009_linux_amd64.AppImage",
+              "size": 73669112
+            },
+            {
+              "name": "karing_1.2.27.3009_linux_amd64.deb",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3009/karing_1.2.27.3009_linux_amd64.deb",
+              "size": 50938174
+            },
+            {
+              "name": "karing_1.2.27.3009_linux_amd64.rpm",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3009/karing_1.2.27.3009_linux_amd64.rpm",
+              "size": 62874270
+            },
+            {
+              "name": "karing_1.2.27.3009_macos_universal.dmg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3009/karing_1.2.27.3009_macos_universal.dmg",
+              "size": 121366417
+            },
+            {
+              "name": "karing_1.2.27.3009_macos_universal.pkg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3009/karing_1.2.27.3009_macos_universal.pkg",
+              "size": 122152733
+            },
+            {
+              "name": "karing_1.2.27.3009_windows_x64.exe",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3009/karing_1.2.27.3009_windows_x64.exe",
+              "size": 52391192
+            },
+            {
+              "name": "karing_1.2.27.3009_windows_x64.zip",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3009/karing_1.2.27.3009_windows_x64.zip",
+              "size": 75549197
+            }
+          ]
+        },
+        {
           "tag": "v1.2.27.3008",
           "title": "v1.2.27.3008",
           "published_at": "2026-12-09T09:03:21Z",
@@ -4129,130 +4263,6 @@
               "name": "karing_1.2.26.2926_windows_x64.zip",
               "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2926/karing_1.2.26.2926_windows_x64.zip",
               "size": 75004076
-            }
-          ]
-        },
-        {
-          "tag": "v1.2.26.2925",
-          "title": "v1.2.26.2925",
-          "published_at": "2026-11-10T07:38:47Z",
-          "prerelease": false,
-          "url": "https://github.com/KaringX/karing/releases/tag/v1.2.26.2925",
-          "notes": "1. Added support for configuring DNS via an HTTPS subscription URL.\r\n  Three ways to configure private DNS:\r\n  1) install-config://https%3A%2F%2Fxxxxx.com%2Fclash%2Fconfig?outbound-dns=udp%3A%2F%2F8.8.8.8%2Cudp%3A%2F%2F5.5.5.5\r\n  2) https://xxx.com?outbound-dns=udp%3A%2F%2F8.8.8.8%2Cudp%3A%2F%2F5.5.5.5\r\n  3) `dns->proxy-server-nameserver` in a Clash YAML configuration\r\n\r\niOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552",
-          "arm64_apks": [
-            {
-              "name": "karing_1.2.26.2925_android_arm64-v8a.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2925/karing_1.2.26.2925_android_arm64-v8a.apk",
-              "size": 60865140
-            }
-          ],
-          "assets": [
-            {
-              "name": "karing_1.2.26.2925_android_arm.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2925/karing_1.2.26.2925_android_arm.apk",
-              "size": 106536520
-            },
-            {
-              "name": "karing_1.2.26.2925_android_arm64-v8a.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2925/karing_1.2.26.2925_android_arm64-v8a.apk",
-              "size": 60865140
-            },
-            {
-              "name": "karing_1.2.26.2925_android_armeabi-v7a.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2925/karing_1.2.26.2925_android_armeabi-v7a.apk",
-              "size": 61163922
-            },
-            {
-              "name": "karing_1.2.26.2925_linux_amd64.deb",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2925/karing_1.2.26.2925_linux_amd64.deb",
-              "size": 50930862
-            },
-            {
-              "name": "karing_1.2.26.2925_macos_universal.dmg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2925/karing_1.2.26.2925_macos_universal.dmg",
-              "size": 116842732
-            },
-            {
-              "name": "karing_1.2.26.2925_macos_universal.pkg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2925/karing_1.2.26.2925_macos_universal.pkg",
-              "size": 117608650
-            },
-            {
-              "name": "karing_1.2.26.2925_windows_x64.exe",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2925/karing_1.2.26.2925_windows_x64.exe",
-              "size": 52034502
-            },
-            {
-              "name": "karing_1.2.26.2925_windows_x64.zip",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2925/karing_1.2.26.2925_windows_x64.zip",
-              "size": 75006531
-            }
-          ]
-        },
-        {
-          "tag": "v1.2.26.2924",
-          "title": "v1.2.26.2924",
-          "published_at": "2026-11-10T06:30:50Z",
-          "prerelease": false,
-          "url": "https://github.com/KaringX/karing/releases/tag/v1.2.26.2924",
-          "notes": "1. Fixed an issue where DNS settings were not saved after updating subscriptions (requires a subscription update) #2084\r\n2. Improved an error message\r\n\r\niOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552",
-          "arm64_apks": [
-            {
-              "name": "karing_1.2.26.2924_android_arm64-v8a.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2924/karing_1.2.26.2924_android_arm64-v8a.apk",
-              "size": 60860508
-            }
-          ],
-          "assets": [
-            {
-              "name": "karing_1.2.26.2924_android_arm.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2924/karing_1.2.26.2924_android_arm.apk",
-              "size": 106532624
-            },
-            {
-              "name": "karing_1.2.26.2924_android_arm64-v8a.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2924/karing_1.2.26.2924_android_arm64-v8a.apk",
-              "size": 60860508
-            },
-            {
-              "name": "karing_1.2.26.2924_android_armeabi-v7a.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2924/karing_1.2.26.2924_android_armeabi-v7a.apk",
-              "size": 61164658
-            },
-            {
-              "name": "karing_1.2.26.2924_linux_amd64.AppImage",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2924/karing_1.2.26.2924_linux_amd64.AppImage",
-              "size": 73595384
-            },
-            {
-              "name": "karing_1.2.26.2924_linux_amd64.deb",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2924/karing_1.2.26.2924_linux_amd64.deb",
-              "size": 50929338
-            },
-            {
-              "name": "karing_1.2.26.2924_linux_amd64.rpm",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2924/karing_1.2.26.2924_linux_amd64.rpm",
-              "size": 62853026
-            },
-            {
-              "name": "karing_1.2.26.2924_macos_universal.dmg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2924/karing_1.2.26.2924_macos_universal.dmg",
-              "size": 116841795
-            },
-            {
-              "name": "karing_1.2.26.2924_macos_universal.pkg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2924/karing_1.2.26.2924_macos_universal.pkg",
-              "size": 117604829
-            },
-            {
-              "name": "karing_1.2.26.2924_windows_x64.exe",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2924/karing_1.2.26.2924_windows_x64.exe",
-              "size": 52036515
-            },
-            {
-              "name": "karing_1.2.26.2924_windows_x64.zip",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2924/karing_1.2.26.2924_windows_x64.zip",
-              "size": 75006445
             }
           ]
         }
@@ -6420,6 +6430,410 @@
       "installed_version": "2.6.75",
       "error": null,
       "releases": [
+        {
+          "tag": "v2.7.0",
+          "title": "Shroudly v2.7.0",
+          "published_at": "2026-12-10T20:09:56Z",
+          "prerelease": false,
+          "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.0",
+          "notes": "## Shroudly 2.7.0\n\n**Shroudly on the computer downloads its updates again; several of your own servers can be kept; and Shroudly's makers can now reach every copy with a short note. If yours is 2.6.97, 2.6.98 or 2.6.99, install this version once by hand: those versions cannot download it by themselves.**\n\n### Updates (Windows, macOS, Linux)\n- Since 2.6.97 the desktop app runs in a new, lighter window shell, which makes Shroudly's own web requests itself. The answer it gave back had everything but one thing: it could not be written straight into a file. Every update download writes its file that way, so each one stopped at once and showed \"Couldn't download version …\". Checking for updates still worked, which is why the new version was found every time.\n- The answer is now a real stream, as it was before 2.6.97. Downloads work again on all three systems: Shroudly's own macOS download, and the updater used on Windows and Linux. Roblox's installer, downloaded the same way, works again too.\n- If a download ever fails, Shroudly now says so above its window with **Try again** and **Open download page** (this computer's own file, from Shroudly's mirror). Before, there was only one line under About.\n\n**If you are on 2.6.97, 2.6.98 or 2.6.99:** download the file for your computer from the table below (or from shroudly.codeshare.me) and install it over the one you have. Your settings stay. From 2.7.0 on, updates come by themselves again.\n\n### Several of your own servers (every platform, issue #114)\n- \"Your own server\" keeps the servers you have used (up to ten). One is in use at a time; the others are listed under it with **Use** and **Remove**.\n- **Stop using** no longer forgets the server: it stays in the list for later. Only **Remove** deletes it.\n- Saved servers are shown without their passwords.\n\n### Notes from Shroudly's makers, and updates that cannot wait (every platform)\n- Shroudly can now show a short note from its makers when the window opens (on Android and Apple devices, as a dialog), in your language, closed for good with one tap. It comes in the same signed remote settings file as the technique settings: a file not signed with Shroudly's key is refused, the note is plain text (no markup), and its link can only lead to Shroudly's own pages or its store listings.\n- On the computer, those settings can also say that copies older than a given version must update: such a copy then downloads and installs the update even with automatic updates off, still only the release's own files checked against their SHA-512. Nothing else can be sent this way, never any code.\n\n### Also in this version (from 2.6.98 and 2.6.99, for those who could not update)\n- Roblox's Play button in a browser opens Roblox again: since 2.6.97 it only brought up Shroudly's window.\n- YouTube's pictures load more often on networks that block some of Google's servers: Shroudly keeps several of Google's servers that answer and tries them one after another.\n\n### Tests\n- Notes: text in the language, then its base language, then English; links to any other host, a look-alike, another GitHub project, http, a password or a port dropped; markup shown as text, direction overrides and control characters dropped; not past its end; aimed by platform and version; the same rules in the Android and Apple code (unit tests on each).\n- A copy told it must update downloads by itself with automatic updates off; one that need not waits for the user; a rule that cannot be read changes nothing.\n- Saved servers: newest first, never twice, only links that parse, at most ten; the window cannot write the list directly.\n- A new test downloads a 3 MB file through the window shell's requests, behind a redirect as GitHub's links are: written with pipe as the macOS updater does it, through a chain of transforms as electron-updater does it, and with electron-updater's own download code and its SHA-512 check. On 2.6.99's code the first of these fails.\n\n### Downloads\n| OS | Intel / AMD (x64) | ARM |\n|----|-------------------|-----|\n| Windows 10 / 11 | `Shroudly-2.7.0-Windows-x64-Setup.exe` · 32-bit: `Shroudly-2.7.0-Windows-ia32-Setup.exe` | `Shroudly-2.7.0-Windows-arm64-Setup.exe` |\n| **Windows 7 / 8 / 8.1** | `Shroudly-2.7.0-Windows7-8-Setup.exe` (32- and 64-bit) | |\n| macOS 12+ | `Shroudly-2.7.0-macOS-x64.dmg` (Intel) | `Shroudly-2.7.0-macOS-arm64.dmg` (Apple Silicon) |\n| Debian / Ubuntu (22.04, Debian 12 and later) | `Shroudly-2.7.0-Linux-amd64.deb` | `Shroudly-2.7.0-Linux-arm64.deb` |\n| Arch / Manjaro | `Shroudly-2.7.0-Linux-x64.pacman` | AppImage |\n| Fedora / openSUSE | `Shroudly-2.7.0-Linux-x86_64.rpm` | AppImage |\n| Any distribution with WebKitGTK 4.1 | `Shroudly-2.7.0-Linux-x86_64.AppImage` | `Shroudly-2.7.0-Linux-arm64.AppImage` |\n| **Older Linux** (Ubuntu 18.04/20.04, Debian 10/11, RHEL 8/9) | `Shroudly-2.7.0-Linux-Compat-x86_64.AppImage` · `-Linux-Compat-amd64.deb` · `-Linux-Compat-x86_64.rpm` · `-Linux-Compat-x64.pacman` | `Shroudly-2.7.0-Linux-Compat-arm64.AppImage` |\n| **Old Linux** (CentOS / RHEL 7, Debian 9, Ubuntu 16.04) | `Shroudly-2.7.0-OldLinux-x86_64.AppImage` · `Shroudly-2.7.0-OldLinux-amd64.deb` · `Shroudly-2.7.0-OldLinux-x86_64.rpm` | |\n| 32-bit ARM (armhf) | | `Shroudly-2.7.0-Linux-Compat-armv7l.AppImage` · `Shroudly-2.7.0-Linux-Compat-armv7l.deb` |\n| **Android 8+, Android TV, Google TV** | `Shroudly-2.7.0-Android.apk` (one APK for every device) | same |\n| Android, smaller | `Shroudly-2.7.0-Android-arm64.apk` (64-bit ARM phones only, most of them) · `Shroudly-2.7.0-Android-lite.apk` (every phone, without Tor) | same |\n| **iPhone / iPad (iOS 16+), Mac (macOS 13+)** | | [Get it on the App Store](https://apps.apple.com/app/id6830329471) (iPhone, iPad and Mac) · 2.7.0 with the TestFlight testers first · `Shroudly-2.7.0-iOS.ipa` for TrollStore · Apple TV (tvOS 17+): TestFlight testers |\n| **Google Play** (Android, Android TV) | [Get it on Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) | same |\n| **A Linux server** | [one line](https://github.com/umutxyp/Shroudly#on-a-server) | same |\n",
+          "arm64_apks": [
+            {
+              "name": "Shroudly-2.7.0-Android-arm64.apk",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/Shroudly-2.7.0-Android-arm64.apk",
+              "size": 12171069
+            }
+          ],
+          "assets": [
+            {
+              "name": "latest-linux-arm.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/latest-linux-arm.yml",
+              "size": 576
+            },
+            {
+              "name": "latest-linux-arm64.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/latest-linux-arm64.yml",
+              "size": 406
+            },
+            {
+              "name": "latest-linux.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/latest-linux.yml",
+              "size": 911
+            },
+            {
+              "name": "latest-mac.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/latest-mac.yml",
+              "size": 566
+            },
+            {
+              "name": "latest.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/latest.yml",
+              "size": 680
+            },
+            {
+              "name": "legacy-linux.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/legacy-linux.yml",
+              "size": 725
+            },
+            {
+              "name": "legacy.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/legacy.yml",
+              "size": 347
+            },
+            {
+              "name": "Shroudly-2.7.0-Android-arm64.apk",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/Shroudly-2.7.0-Android-arm64.apk",
+              "size": 12171069
+            },
+            {
+              "name": "Shroudly-2.7.0-Android-lite.apk",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/Shroudly-2.7.0-Android-lite.apk",
+              "size": 3415626
+            },
+            {
+              "name": "Shroudly-2.7.0-Android.apk",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/Shroudly-2.7.0-Android.apk",
+              "size": 32117217
+            },
+            {
+              "name": "Shroudly-2.7.0-iOS.ipa",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/Shroudly-2.7.0-iOS.ipa",
+              "size": 8514978
+            },
+            {
+              "name": "Shroudly-2.7.0-Linux-amd64.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/Shroudly-2.7.0-Linux-amd64.deb",
+              "size": 50832768
+            },
+            {
+              "name": "Shroudly-2.7.0-Linux-arm64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/Shroudly-2.7.0-Linux-arm64.AppImage",
+              "size": 62009414
+            },
+            {
+              "name": "Shroudly-2.7.0-Linux-arm64.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/Shroudly-2.7.0-Linux-arm64.deb",
+              "size": 49186888
+            },
+            {
+              "name": "Shroudly-2.7.0-Linux-Compat-amd64.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/Shroudly-2.7.0-Linux-Compat-amd64.deb",
+              "size": 97871396
+            },
+            {
+              "name": "Shroudly-2.7.0-Linux-Compat-arm64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/Shroudly-2.7.0-Linux-Compat-arm64.AppImage",
+              "size": 116179975
+            },
+            {
+              "name": "Shroudly-2.7.0-Linux-Compat-armv7l.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/Shroudly-2.7.0-Linux-Compat-armv7l.AppImage",
+              "size": 115258944
+            },
+            {
+              "name": "Shroudly-2.7.0-Linux-Compat-armv7l.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/Shroudly-2.7.0-Linux-Compat-armv7l.deb",
+              "size": 95686544
+            },
+            {
+              "name": "Shroudly-2.7.0-Linux-Compat-x64.pacman",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/Shroudly-2.7.0-Linux-Compat-x64.pacman",
+              "size": 89419492
+            },
+            {
+              "name": "Shroudly-2.7.0-Linux-Compat-x86_64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/Shroudly-2.7.0-Linux-Compat-x86_64.AppImage",
+              "size": 116057985
+            },
+            {
+              "name": "Shroudly-2.7.0-Linux-Compat-x86_64.rpm",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/Shroudly-2.7.0-Linux-Compat-x86_64.rpm",
+              "size": 85653386
+            },
+            {
+              "name": "Shroudly-2.7.0-Linux-x64.pacman",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/Shroudly-2.7.0-Linux-x64.pacman",
+              "size": 45871288
+            },
+            {
+              "name": "Shroudly-2.7.0-Linux-x86_64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/Shroudly-2.7.0-Linux-x86_64.AppImage",
+              "size": 62819283
+            },
+            {
+              "name": "Shroudly-2.7.0-Linux-x86_64.rpm",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/Shroudly-2.7.0-Linux-x86_64.rpm",
+              "size": 44868973
+            },
+            {
+              "name": "Shroudly-2.7.0-macOS-arm64.dmg",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/Shroudly-2.7.0-macOS-arm64.dmg",
+              "size": 56680541
+            },
+            {
+              "name": "Shroudly-2.7.0-macOS-arm64.zip",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/Shroudly-2.7.0-macOS-arm64.zip",
+              "size": 57229213
+            },
+            {
+              "name": "Shroudly-2.7.0-macOS-x64.dmg",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/Shroudly-2.7.0-macOS-x64.dmg",
+              "size": 59402399
+            },
+            {
+              "name": "Shroudly-2.7.0-macOS-x64.zip",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/Shroudly-2.7.0-macOS-x64.zip",
+              "size": 59966847
+            },
+            {
+              "name": "Shroudly-2.7.0-OldLinux-amd64.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/Shroudly-2.7.0-OldLinux-amd64.deb",
+              "size": 75656656
+            },
+            {
+              "name": "Shroudly-2.7.0-OldLinux-x86_64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/Shroudly-2.7.0-OldLinux-x86_64.AppImage",
+              "size": 88519478
+            },
+            {
+              "name": "Shroudly-2.7.0-OldLinux-x86_64.rpm",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/Shroudly-2.7.0-OldLinux-x86_64.rpm",
+              "size": 66807577
+            },
+            {
+              "name": "Shroudly-2.7.0-Windows-arm64-Setup.exe",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/Shroudly-2.7.0-Windows-arm64-Setup.exe",
+              "size": 33379694
+            },
+            {
+              "name": "Shroudly-2.7.0-Windows-ia32-Setup.exe",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/Shroudly-2.7.0-Windows-ia32-Setup.exe",
+              "size": 34358309
+            },
+            {
+              "name": "Shroudly-2.7.0-Windows-x64-Setup.exe",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/Shroudly-2.7.0-Windows-x64-Setup.exe",
+              "size": 36758569
+            },
+            {
+              "name": "Shroudly-2.7.0-Windows7-8-Setup.exe",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/Shroudly-2.7.0-Windows7-8-Setup.exe",
+              "size": 132891046
+            },
+            {
+              "name": "tauri-linux-arm64.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/tauri-linux-arm64.yml",
+              "size": 584
+            },
+            {
+              "name": "tauri-linux.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/tauri-linux.yml",
+              "size": 908
+            }
+          ]
+        },
+        {
+          "tag": "v2.6.99",
+          "title": "Shroudly v2.6.99",
+          "published_at": "2026-12-10T17:05:08Z",
+          "prerelease": false,
+          "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.6.99",
+          "notes": "## Shroudly 2.6.99\n\n**Roblox's Play button in a browser opens Roblox again, and YouTube's pictures load more often where some of Google's servers are blocked.**\n\n### Roblox from a browser (Windows)\n- With Games and apps mode on, Roblox's links (the Play button on roblox.com, joining a friend, Studio's Edit button) go through Shroudly, which starts Roblox (or Bloxstrap, Fishstrap, Corestrap...) with its setting and steps aside. Since 2.6.97 the new, lighter Shroudly window passed such a link on to the Shroudly already running, which only brought its window up: Roblox never started. Many reports and issues #115-#119 said so.\n- The link is now handled on its own again, as it was before 2.6.97: Roblox starts, nothing of Shroudly comes up. A test on every system checks that such a start never reaches the running Shroudly.\n\n### Google's servers that answer (every platform)\n- 2.6.98 kept the one Google server that last answered and tried it for a Google name whose own addresses got nowhere. On a Russian mobile network (t2) that one was at times the very address the name had just failed at, and the name was then left alone for half an hour: YouTube's pictures stayed grey after every start.\n- Now several are kept, the latest first. Each is tried once per site; one that gets nowhere is not tried again for that site, the next is. A site left alone tries again as soon as another of Google's servers answers. Right after Shroudly starts, when none is known yet, the server the network's own DNS gives for www.google.com is tried.\n- YouTube's videos come from other servers (googlevideo.com), which this does not change.\n\n### Fewer reports about what Shroudly cannot change (desktop)\n- \"Something not working?\" shows after Shroudly itself went wrong. Errors that come from the computer were counted too: Advanced mode's driver turned off by another network filter (GoodbyeDPI, zapret, a VPN) or a cleaning tool (Windows' errors 1058 and 433), a download the network stopped, logs that could not be saved. They are told with what to do and no longer offer a report.\n- Errors 1058 and 433 from the driver are now said as what they are: another program has it turned off; close or remove it, restart Windows, then turn Advanced mode on again.\n\n### Tests\n- Engine: several front ends kept, the latest first, never one twice; one that got nowhere for a site never handed to it again, another site keeps its own; a site left alone tries again when a new one answers; names that are not Google's left as before; the whole engine suite.\n- The Tauri shell runs \"--open-link\" with no window (a static check, and on Windows, macOS and Linux a real start while Shroudly runs).\n- Report offer: the computer's and the network's errors offer none, Shroudly's own still do.\n\n### Downloads\n| OS | Intel / AMD (x64) | ARM |\n|----|-------------------|-----|\n| Windows 10 / 11 | `Shroudly-2.6.99-Windows-x64-Setup.exe` · 32-bit: `Shroudly-2.6.99-Windows-ia32-Setup.exe` | `Shroudly-2.6.99-Windows-arm64-Setup.exe` |\n| **Windows 7 / 8 / 8.1** | `Shroudly-2.6.99-Windows7-8-Setup.exe` (32- and 64-bit) | |\n| macOS 12+ | `Shroudly-2.6.99-macOS-x64.dmg` (Intel) | `Shroudly-2.6.99-macOS-arm64.dmg` (Apple Silicon) |\n| Debian / Ubuntu (22.04, Debian 12 and later) | `Shroudly-2.6.99-Linux-amd64.deb` | `Shroudly-2.6.99-Linux-arm64.deb` |\n| Arch / Manjaro | `Shroudly-2.6.99-Linux-x64.pacman` | AppImage |\n| Fedora / openSUSE | `Shroudly-2.6.99-Linux-x86_64.rpm` | AppImage |\n| Any distribution with WebKitGTK 4.1 | `Shroudly-2.6.99-Linux-x86_64.AppImage` | `Shroudly-2.6.99-Linux-arm64.AppImage` |\n| **Older Linux** (Ubuntu 18.04/20.04, Debian 10/11, RHEL 8/9) | `Shroudly-2.6.99-Linux-Compat-x86_64.AppImage` · `-Linux-Compat-amd64.deb` · `-Linux-Compat-x86_64.rpm` · `-Linux-Compat-x64.pacman` | `Shroudly-2.6.99-Linux-Compat-arm64.AppImage` |\n| **Old Linux** (CentOS / RHEL 7, Debian 9, Ubuntu 16.04) | `Shroudly-2.6.99-OldLinux-x86_64.AppImage` · `Shroudly-2.6.99-OldLinux-amd64.deb` · `Shroudly-2.6.99-OldLinux-x86_64.rpm` | |\n| 32-bit ARM (armhf) | | `Shroudly-2.6.99-Linux-Compat-armv7l.AppImage` · `Shroudly-2.6.99-Linux-Compat-armv7l.deb` |\n| **Android 8+, Android TV, Google TV** | `Shroudly-2.6.99-Android.apk` (one APK for every device) | same |\n| Android, smaller | `Shroudly-2.6.99-Android-arm64.apk` (64-bit ARM phones only, most of them) · `Shroudly-2.6.99-Android-lite.apk` (every phone, without Tor) | same |\n| **iPhone / iPad (iOS 16+), Mac (macOS 13+)** | | [Get it on the App Store](https://apps.apple.com/app/id6830329471) (iPhone, iPad and Mac) · 2.6.99 with the TestFlight testers first · `Shroudly-2.6.99-iOS.ipa` for TrollStore · Apple TV (tvOS 17+): TestFlight testers |\n| **Google Play** (Android, Android TV) | [Get it on Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) | same |\n| **A Linux server** | [one line](https://github.com/umutxyp/Shroudly#on-a-server) | same |\n",
+          "arm64_apks": [
+            {
+              "name": "Shroudly-2.6.99-Android-arm64.apk",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/Shroudly-2.6.99-Android-arm64.apk",
+              "size": 12156749
+            }
+          ],
+          "assets": [
+            {
+              "name": "latest-linux-arm.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/latest-linux-arm.yml",
+              "size": 580
+            },
+            {
+              "name": "latest-linux-arm64.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/latest-linux-arm64.yml",
+              "size": 409
+            },
+            {
+              "name": "latest-linux.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/latest-linux.yml",
+              "size": 917
+            },
+            {
+              "name": "latest-mac.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/latest-mac.yml",
+              "size": 516
+            },
+            {
+              "name": "latest.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/latest.yml",
+              "size": 651
+            },
+            {
+              "name": "legacy-linux.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/legacy-linux.yml",
+              "size": 730
+            },
+            {
+              "name": "legacy.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/legacy.yml",
+              "size": 350
+            },
+            {
+              "name": "Shroudly-2.6.99-Android-arm64.apk",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/Shroudly-2.6.99-Android-arm64.apk",
+              "size": 12156749
+            },
+            {
+              "name": "Shroudly-2.6.99-Android-lite.apk",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/Shroudly-2.6.99-Android-lite.apk",
+              "size": 3401646
+            },
+            {
+              "name": "Shroudly-2.6.99-Android.apk",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/Shroudly-2.6.99-Android.apk",
+              "size": 32102921
+            },
+            {
+              "name": "Shroudly-2.6.99-iOS.ipa",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/Shroudly-2.6.99-iOS.ipa",
+              "size": 8451154
+            },
+            {
+              "name": "Shroudly-2.6.99-Linux-amd64.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/Shroudly-2.6.99-Linux-amd64.deb",
+              "size": 50817816
+            },
+            {
+              "name": "Shroudly-2.6.99-Linux-arm64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/Shroudly-2.6.99-Linux-arm64.AppImage",
+              "size": 61988701
+            },
+            {
+              "name": "Shroudly-2.6.99-Linux-arm64.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/Shroudly-2.6.99-Linux-arm64.deb",
+              "size": 49182752
+            },
+            {
+              "name": "Shroudly-2.6.99-Linux-Compat-amd64.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/Shroudly-2.6.99-Linux-Compat-amd64.deb",
+              "size": 97896040
+            },
+            {
+              "name": "Shroudly-2.6.99-Linux-Compat-arm64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/Shroudly-2.6.99-Linux-Compat-arm64.AppImage",
+              "size": 116163613
+            },
+            {
+              "name": "Shroudly-2.6.99-Linux-Compat-armv7l.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/Shroudly-2.6.99-Linux-Compat-armv7l.AppImage",
+              "size": 115246656
+            },
+            {
+              "name": "Shroudly-2.6.99-Linux-Compat-armv7l.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/Shroudly-2.6.99-Linux-Compat-armv7l.deb",
+              "size": 95705740
+            },
+            {
+              "name": "Shroudly-2.6.99-Linux-Compat-x64.pacman",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/Shroudly-2.6.99-Linux-Compat-x64.pacman",
+              "size": 89425584
+            },
+            {
+              "name": "Shroudly-2.6.99-Linux-Compat-x86_64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/Shroudly-2.6.99-Linux-Compat-x86_64.AppImage",
+              "size": 116041574
+            },
+            {
+              "name": "Shroudly-2.6.99-Linux-Compat-x86_64.rpm",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/Shroudly-2.6.99-Linux-Compat-x86_64.rpm",
+              "size": 85644927
+            },
+            {
+              "name": "Shroudly-2.6.99-Linux-x64.pacman",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/Shroudly-2.6.99-Linux-x64.pacman",
+              "size": 45858388
+            },
+            {
+              "name": "Shroudly-2.6.99-Linux-x86_64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/Shroudly-2.6.99-Linux-x86_64.AppImage",
+              "size": 62802668
+            },
+            {
+              "name": "Shroudly-2.6.99-Linux-x86_64.rpm",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/Shroudly-2.6.99-Linux-x86_64.rpm",
+              "size": 44851073
+            },
+            {
+              "name": "Shroudly-2.6.99-macOS-arm64.dmg",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/Shroudly-2.6.99-macOS-arm64.dmg",
+              "size": 56668437
+            },
+            {
+              "name": "Shroudly-2.6.99-macOS-arm64.zip",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/Shroudly-2.6.99-macOS-arm64.zip",
+              "size": 57211220
+            },
+            {
+              "name": "Shroudly-2.6.99-macOS-x64.dmg",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/Shroudly-2.6.99-macOS-x64.dmg",
+              "size": 59379773
+            },
+            {
+              "name": "Shroudly-2.6.99-macOS-x64.zip",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/Shroudly-2.6.99-macOS-x64.zip",
+              "size": 59949078
+            },
+            {
+              "name": "Shroudly-2.6.99-OldLinux-amd64.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/Shroudly-2.6.99-OldLinux-amd64.deb",
+              "size": 75675436
+            },
+            {
+              "name": "Shroudly-2.6.99-OldLinux-x86_64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/Shroudly-2.6.99-OldLinux-x86_64.AppImage",
+              "size": 88507142
+            },
+            {
+              "name": "Shroudly-2.6.99-OldLinux-x86_64.rpm",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/Shroudly-2.6.99-OldLinux-x86_64.rpm",
+              "size": 66803733
+            },
+            {
+              "name": "Shroudly-2.6.99-Windows-arm64-Setup.exe",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/Shroudly-2.6.99-Windows-arm64-Setup.exe",
+              "size": 33367393
+            },
+            {
+              "name": "Shroudly-2.6.99-Windows-ia32-Setup.exe",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/Shroudly-2.6.99-Windows-ia32-Setup.exe",
+              "size": 34344340
+            },
+            {
+              "name": "Shroudly-2.6.99-Windows-x64-Setup.exe",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/Shroudly-2.6.99-Windows-x64-Setup.exe",
+              "size": 36744935
+            },
+            {
+              "name": "Shroudly-2.6.99-Windows7-8-Setup.exe",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/Shroudly-2.6.99-Windows7-8-Setup.exe",
+              "size": 132873586
+            },
+            {
+              "name": "tauri-linux-arm64.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/tauri-linux-arm64.yml",
+              "size": 554
+            },
+            {
+              "name": "tauri-linux.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/tauri-linux.yml",
+              "size": 880
+            }
+          ]
+        },
         {
           "tag": "v2.6.98",
           "title": "Shroudly v2.6.98",
@@ -9009,290 +9423,6 @@
               "size": 23767908
             }
           ]
-        },
-        {
-          "tag": "v2.6.78",
-          "title": "Shroudly v2.6.78",
-          "published_at": "2026-11-14T20:17:18Z",
-          "prerelease": false,
-          "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.6.78",
-          "notes": "## Shroudly 2.6.78\n\n**Ad blocking says what it stopped and lets a site through; your own sites join the automatic list; the icon you choose shows everywhere, and the colour can follow it.**\n\n### Desktop\n- Connections lists what ad blocking stopped lately, with **Let through** beside each name; reports list them too. A page the list blocks whole (a link shortener's, say) opened only with protection off, and nothing said why.\n- **Only listed sites**: the sites in the box are added to the automatic list instead of replacing it. One edit used to freeze the list at the built-in sites, so a site blocked since (LinkedIn on one network: reset at the first try, open after a few reloads) never went through Shroudly. Lists kept that way keep only the names that are on neither list.\n- The icon you choose shows in the notification area and the menu bar (dimmed while off) and on the power button. Back to the classic icon, the Dock shows it at once instead of after a restart; the chosen icon is put back whenever macOS redraws the Dock tile.\n- **Colour follows the icon** (Settings, Appearance): the app's colour matches the chosen icon; picking a colour turns it off.\n- With Tor turned off and a site that only Tor opens, Shroudly says so in the window; the question about turning it on comes back after a day instead of a week.\n\n### Android\n- **Only listed sites** with nothing listed works on every site again; it opened nothing (a report from Iran).\n- Connections lists what ad blocking stopped (the GitHub APK), with **Let through**.\n- The header shows the chosen icon, and **Colour follows the icon** is in Settings.\n- With Tor turned off, a site no technique opens asks about Tor again after a day, for cut and unreachable sites too, not only blocked ones.\n\n### iPhone, iPad and the Mac\n- The header and About show the chosen icon, and **Colour follows the icon** is in Settings.\n- Mac: with Tor turned off, the question comes back after a day; a site cut or unreachable counts as well as a blocked one.\n\n### Downloads\n| OS | Intel / AMD (x64) | ARM |\n|----|-------------------|-----|\n| Windows 10 / 11 | `Shroudly-2.6.78-Windows-x64-Setup.exe` · 32-bit: `Shroudly-2.6.78-Windows-ia32-Setup.exe` | `Shroudly-2.6.78-Windows-arm64-Setup.exe` |\n| **Windows 7 / 8 / 8.1** | `Shroudly-2.6.78-Windows7-8-Setup.exe` (32- and 64-bit) | |\n| macOS 12+ | `Shroudly-2.6.78-macOS-x64.dmg` (Intel) | `Shroudly-2.6.78-macOS-arm64.dmg` (Apple Silicon) |\n| Debian / Ubuntu | `Shroudly-2.6.78-Linux-amd64.deb` | `Shroudly-2.6.78-Linux-arm64.AppImage` |\n| Arch / Manjaro | `Shroudly-2.6.78-Linux-x64.pacman` | AppImage |\n| Fedora / openSUSE / RHEL | `Shroudly-2.6.78-Linux-x86_64.rpm` | AppImage |\n| Any distribution | `Shroudly-2.6.78-Linux-x86_64.AppImage` | `Shroudly-2.6.78-Linux-arm64.AppImage` |\n| 32-bit ARM (armhf) | | `Shroudly-2.6.78-Linux-armv7l.AppImage` · `Shroudly-2.6.78-Linux-armv7l.deb` |\n| **Android 8+, Android TV, Google TV** | `Shroudly-2.6.78-Android.apk` (one APK for every device) | same |\n| Android, smaller | `Shroudly-2.6.78-Android-arm64.apk` (64-bit ARM phones only, most of them) · `Shroudly-2.6.78-Android-lite.apk` (every phone, without Tor) | same |\n| **iPhone / iPad (iOS 16+), Mac, Apple TV (tvOS 17+)** | | App Store: 2.6.61 in review; 2.6.78 with the TestFlight testers; `Shroudly-2.6.78-iOS.ipa` for TrollStore |\n| **Google Play** (Android, Android TV) | [Get it on Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) | same |\n| **A Linux server** | [one line](https://github.com/umutxyp/Shroudly#on-a-server) | same |\n",
-          "arm64_apks": [
-            {
-              "name": "Shroudly-2.6.78-Android-arm64.apk",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.78/Shroudly-2.6.78-Android-arm64.apk",
-              "size": 12081809
-            }
-          ],
-          "assets": [
-            {
-              "name": "latest-linux-arm.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.78/latest-linux-arm.yml",
-              "size": 559
-            },
-            {
-              "name": "latest-linux-arm64.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.78/latest-linux-arm64.yml",
-              "size": 395
-            },
-            {
-              "name": "latest-linux.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.78/latest-linux.yml",
-              "size": 882
-            },
-            {
-              "name": "latest-mac.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.78/latest-mac.yml",
-              "size": 518
-            },
-            {
-              "name": "latest.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.78/latest.yml",
-              "size": 651
-            },
-            {
-              "name": "legacy.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.78/legacy.yml",
-              "size": 350
-            },
-            {
-              "name": "Shroudly-2.6.78-Android-arm64.apk",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.78/Shroudly-2.6.78-Android-arm64.apk",
-              "size": 12081809
-            },
-            {
-              "name": "Shroudly-2.6.78-Android-lite.apk",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.78/Shroudly-2.6.78-Android-lite.apk",
-              "size": 3292818
-            },
-            {
-              "name": "Shroudly-2.6.78-Android.apk",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.78/Shroudly-2.6.78-Android.apk",
-              "size": 31994173
-            },
-            {
-              "name": "Shroudly-2.6.78-iOS.ipa",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.78/Shroudly-2.6.78-iOS.ipa",
-              "size": 8285912
-            },
-            {
-              "name": "Shroudly-2.6.78-Linux-amd64.deb",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.78/Shroudly-2.6.78-Linux-amd64.deb",
-              "size": 96480444
-            },
-            {
-              "name": "Shroudly-2.6.78-Linux-arm64.AppImage",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.78/Shroudly-2.6.78-Linux-arm64.AppImage",
-              "size": 115909523
-            },
-            {
-              "name": "Shroudly-2.6.78-Linux-armv7l.AppImage",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.78/Shroudly-2.6.78-Linux-armv7l.AppImage",
-              "size": 115074499
-            },
-            {
-              "name": "Shroudly-2.6.78-Linux-armv7l.deb",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.78/Shroudly-2.6.78-Linux-armv7l.deb",
-              "size": 94693848
-            },
-            {
-              "name": "Shroudly-2.6.78-Linux-x64.pacman",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.78/Shroudly-2.6.78-Linux-x64.pacman",
-              "size": 87879176
-            },
-            {
-              "name": "Shroudly-2.6.78-Linux-x86_64.AppImage",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.78/Shroudly-2.6.78-Linux-x86_64.AppImage",
-              "size": 115779356
-            },
-            {
-              "name": "Shroudly-2.6.78-Linux-x86_64.rpm",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.78/Shroudly-2.6.78-Linux-x86_64.rpm",
-              "size": 85491637
-            },
-            {
-              "name": "Shroudly-2.6.78-macOS-arm64.dmg",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.78/Shroudly-2.6.78-macOS-arm64.dmg",
-              "size": 116373867
-            },
-            {
-              "name": "Shroudly-2.6.78-macOS-arm64.zip",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.78/Shroudly-2.6.78-macOS-arm64.zip",
-              "size": 116174867
-            },
-            {
-              "name": "Shroudly-2.6.78-macOS-x64.dmg",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.78/Shroudly-2.6.78-macOS-x64.dmg",
-              "size": 122982230
-            },
-            {
-              "name": "Shroudly-2.6.78-macOS-x64.zip",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.78/Shroudly-2.6.78-macOS-x64.zip",
-              "size": 122854161
-            },
-            {
-              "name": "Shroudly-2.6.78-Windows-arm64-Setup.exe",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.78/Shroudly-2.6.78-Windows-arm64-Setup.exe",
-              "size": 94657545
-            },
-            {
-              "name": "Shroudly-2.6.78-Windows-ia32-Setup.exe",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.78/Shroudly-2.6.78-Windows-ia32-Setup.exe",
-              "size": 86929934
-            },
-            {
-              "name": "Shroudly-2.6.78-Windows-x64-Setup.exe",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.78/Shroudly-2.6.78-Windows-x64-Setup.exe",
-              "size": 99332400
-            },
-            {
-              "name": "Shroudly-2.6.78-Windows7-8-Setup.exe",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.78/Shroudly-2.6.78-Windows7-8-Setup.exe",
-              "size": 132701254
-            }
-          ]
-        },
-        {
-          "tag": "v2.6.77",
-          "title": "Shroudly v2.6.77",
-          "published_at": "2026-11-13T14:47:35Z",
-          "prerelease": false,
-          "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.6.77",
-          "notes": "## Shroudly 2.6.77\n\n**Shroudly is on Google Play. Store copies update as soon as a new version is out; other copies are offered the store, never pushed.**\n\n### Android\n- The copy from Google Play asks for each new version with Play's full-screen update as soon as it is out, each time the window opens. Protection stays on while it waits: on a censored network the update itself may need Shroudly.\n- The APK from GitHub offers the Google Play copy (not where Play does not work); it keeps updating itself from GitHub as before.\n\n### iPhone, iPad and the Mac\n- The App Store copy asks to update as soon as the App Store has a newer version, with a button to the App Store; protection stays on meanwhile. An .ipa installed another way is offered the App Store, never pushed. Both start when the App Store listing is live.\n\n### Desktop\n- Nothing changed in the app; the README, the wiki and codeshare.me link Shroudly's Google Play listing.\n\n### Downloads\n| OS | Intel / AMD (x64) | ARM |\n|----|-------------------|-----|\n| Windows 10 / 11 | `Shroudly-2.6.77-Windows-x64-Setup.exe` · 32-bit: `Shroudly-2.6.77-Windows-ia32-Setup.exe` | `Shroudly-2.6.77-Windows-arm64-Setup.exe` |\n| **Windows 7 / 8 / 8.1** | `Shroudly-2.6.77-Windows7-8-Setup.exe` (32- and 64-bit) | |\n| macOS 12+ | `Shroudly-2.6.77-macOS-x64.dmg` (Intel) | `Shroudly-2.6.77-macOS-arm64.dmg` (Apple Silicon) |\n| Debian / Ubuntu | `Shroudly-2.6.77-Linux-amd64.deb` | `Shroudly-2.6.77-Linux-arm64.AppImage` |\n| Arch / Manjaro | `Shroudly-2.6.77-Linux-x64.pacman` | AppImage |\n| Fedora / openSUSE / RHEL | `Shroudly-2.6.77-Linux-x86_64.rpm` | AppImage |\n| Any distribution | `Shroudly-2.6.77-Linux-x86_64.AppImage` | `Shroudly-2.6.77-Linux-arm64.AppImage` |\n| 32-bit ARM (armhf) | | `Shroudly-2.6.77-Linux-armv7l.AppImage` · `Shroudly-2.6.77-Linux-armv7l.deb` |\n| **Android 8+, Android TV, Google TV** | `Shroudly-2.6.77-Android.apk` (one APK for every device) | same |\n| Android, smaller | `Shroudly-2.6.77-Android-arm64.apk` (64-bit ARM phones only, most of them) · `Shroudly-2.6.77-Android-lite.apk` (every phone, without Tor) | same |\n| **iPhone / iPad (iOS 16+), Mac, Apple TV (tvOS 17+)** | | App Store: 2.6.61 in review; 2.6.77 with the TestFlight testers; `Shroudly-2.6.77-iOS.ipa` for TrollStore |\n| **Google Play** (Android, Android TV) | [Get it on Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) | same |\n| **A Linux server** | [one line](https://github.com/umutxyp/Shroudly#on-a-server) | same |\n",
-          "arm64_apks": [
-            {
-              "name": "Shroudly-2.6.77-Android-arm64.apk",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.77/Shroudly-2.6.77-Android-arm64.apk",
-              "size": 12056509
-            }
-          ],
-          "assets": [
-            {
-              "name": "latest-linux-arm.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.77/latest-linux-arm.yml",
-              "size": 559
-            },
-            {
-              "name": "latest-linux-arm64.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.77/latest-linux-arm64.yml",
-              "size": 395
-            },
-            {
-              "name": "latest-linux.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.77/latest-linux.yml",
-              "size": 882
-            },
-            {
-              "name": "latest-mac.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.77/latest-mac.yml",
-              "size": 518
-            },
-            {
-              "name": "latest.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.77/latest.yml",
-              "size": 651
-            },
-            {
-              "name": "legacy.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.77/legacy.yml",
-              "size": 350
-            },
-            {
-              "name": "Shroudly-2.6.77-Android-arm64.apk",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.77/Shroudly-2.6.77-Android-arm64.apk",
-              "size": 12056509
-            },
-            {
-              "name": "Shroudly-2.6.77-Android-lite.apk",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.77/Shroudly-2.6.77-Android-lite.apk",
-              "size": 3266630
-            },
-            {
-              "name": "Shroudly-2.6.77-Android.apk",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.77/Shroudly-2.6.77-Android.apk",
-              "size": 31967957
-            },
-            {
-              "name": "Shroudly-2.6.77-iOS.ipa",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.77/Shroudly-2.6.77-iOS.ipa",
-              "size": 8276361
-            },
-            {
-              "name": "Shroudly-2.6.77-Linux-amd64.deb",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.77/Shroudly-2.6.77-Linux-amd64.deb",
-              "size": 96457712
-            },
-            {
-              "name": "Shroudly-2.6.77-Linux-arm64.AppImage",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.77/Shroudly-2.6.77-Linux-arm64.AppImage",
-              "size": 115892999
-            },
-            {
-              "name": "Shroudly-2.6.77-Linux-armv7l.AppImage",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.77/Shroudly-2.6.77-Linux-armv7l.AppImage",
-              "size": 115058396
-            },
-            {
-              "name": "Shroudly-2.6.77-Linux-armv7l.deb",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.77/Shroudly-2.6.77-Linux-armv7l.deb",
-              "size": 94671020
-            },
-            {
-              "name": "Shroudly-2.6.77-Linux-x64.pacman",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.77/Shroudly-2.6.77-Linux-x64.pacman",
-              "size": 87869316
-            },
-            {
-              "name": "Shroudly-2.6.77-Linux-x86_64.AppImage",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.77/Shroudly-2.6.77-Linux-x86_64.AppImage",
-              "size": 115762913
-            },
-            {
-              "name": "Shroudly-2.6.77-Linux-x86_64.rpm",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.77/Shroudly-2.6.77-Linux-x86_64.rpm",
-              "size": 85479597
-            },
-            {
-              "name": "Shroudly-2.6.77-macOS-arm64.dmg",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.77/Shroudly-2.6.77-macOS-arm64.dmg",
-              "size": 116349599
-            },
-            {
-              "name": "Shroudly-2.6.77-macOS-arm64.zip",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.77/Shroudly-2.6.77-macOS-arm64.zip",
-              "size": 116147552
-            },
-            {
-              "name": "Shroudly-2.6.77-macOS-x64.dmg",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.77/Shroudly-2.6.77-macOS-x64.dmg",
-              "size": 122974553
-            },
-            {
-              "name": "Shroudly-2.6.77-macOS-x64.zip",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.77/Shroudly-2.6.77-macOS-x64.zip",
-              "size": 122826869
-            },
-            {
-              "name": "Shroudly-2.6.77-Windows-arm64-Setup.exe",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.77/Shroudly-2.6.77-Windows-arm64-Setup.exe",
-              "size": 94653258
-            },
-            {
-              "name": "Shroudly-2.6.77-Windows-ia32-Setup.exe",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.77/Shroudly-2.6.77-Windows-ia32-Setup.exe",
-              "size": 86912046
-            },
-            {
-              "name": "Shroudly-2.6.77-Windows-x64-Setup.exe",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.77/Shroudly-2.6.77-Windows-x64-Setup.exe",
-              "size": 99339154
-            },
-            {
-              "name": "Shroudly-2.6.77-Windows7-8-Setup.exe",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.77/Shroudly-2.6.77-Windows7-8-Setup.exe",
-              "size": 132649738
-            }
-          ]
         }
       ]
     },
@@ -10851,6 +10981,38 @@
       "tag": "0.17.75",
       "url": "https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.75",
       "first_seen": "2026-12-10T00:18:14.958343+00:00",
+      "prerelease": false
+    },
+    {
+      "app": "Karing",
+      "repo": "KaringX/karing",
+      "tag": "v1.2.27.3010",
+      "url": "https://github.com/KaringX/karing/releases/tag/v1.2.27.3010",
+      "first_seen": "2026-12-11T02:50:03.950730+00:00",
+      "prerelease": true
+    },
+    {
+      "app": "Karing",
+      "repo": "KaringX/karing",
+      "tag": "v1.2.27.3009",
+      "url": "https://github.com/KaringX/karing/releases/tag/v1.2.27.3009",
+      "first_seen": "2026-12-11T02:50:03.950751+00:00",
+      "prerelease": true
+    },
+    {
+      "app": "Shroudly",
+      "repo": "umutxyp/Shroudly",
+      "tag": "v2.7.0",
+      "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.0",
+      "first_seen": "2026-12-11T02:50:06.181380+00:00",
+      "prerelease": false
+    },
+    {
+      "app": "Shroudly",
+      "repo": "umutxyp/Shroudly",
+      "tag": "v2.6.99",
+      "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.6.99",
+      "first_seen": "2026-12-11T02:50:06.181397+00:00",
       "prerelease": false
     }
   ]

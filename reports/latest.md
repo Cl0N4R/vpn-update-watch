@@ -1,6 +1,6 @@
 # گزارش پایش نسخه‌ها
 
-آخرین بررسی (UTC): 2026-12-10T00:18:16.458872+00:00
+آخرین بررسی (UTC): 2026-12-11T02:50:06.714033+00:00
 
 > فقط داده‌های رسمی GitHub گزارش می‌شود؛ این ابزار درباره نصب یا ارتقا توصیه نمی‌کند.
 
@@ -251,6 +251,34 @@ Fix geo files update bug
 .
 
 ## Karing — `KaringX/karing`
+### v1.2.27.3010 (Pre-release)
+- Tag: `v1.2.27.3010`
+- تاریخ انتشار: 2026-12-10T11:38:27Z
+- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.27.3010
+- APKهای ARM64:
+  - [karing_1.2.27.3010_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.27.3010/karing_1.2.27.3010_android_arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+1. Fixed an address translation error in Masque.
+2. Improved latency detection: results are now saved after every 200 checks, preventing data loss that previously occurred when the number of nodes was too large.
+3. Corrected an error in the `userId` prompt .
+
+iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
+
+### v1.2.27.3009 (Pre-release)
+- Tag: `v1.2.27.3009`
+- تاریخ انتشار: 2026-12-10T05:31:04Z
+- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.27.3009
+- APKهای ARM64:
+  - [karing_1.2.27.3009_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.27.3009/karing_1.2.27.3009_android_arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+1. Added 'inbound' and 'user_id' fields for custom diversion groups, with support for invert . #1510
+2. Removed 'tun-rules' (please use the functionality provided in update 1 instead).
+3. 'Custom diversion groups' no longer display rules based on the platform.
+
+iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
+
 ### v1.2.27.3008 (Pre-release)
 - Tag: `v1.2.27.3008`
 - تاریخ انتشار: 2026-12-09T09:03:21Z
@@ -307,36 +335,6 @@ iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/k
 2. Renamed `removeRealityX25519MLKEM768` to `supportX25519MLKEM768`; the `support_x25519mlkem768` attribute can now be configured for individual nodes via Clash (`support_x25519mlkem768`) or V2Ray (`supportX25519MLKEM768`) configurations.
 3. Fixed an issue where ISP-related notifications would persist after an ISP was unbound.
 
-
-iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
-
-### v1.2.27.3005 (Pre-release)
-- Tag: `v1.2.27.3005`
-- تاریخ انتشار: 2026-12-05T03:29:53Z
-- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.27.3005
-- APKهای ARM64:
-  - [karing_1.2.27.3005_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.27.3005/karing_1.2.27.3005_android_arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-1. iOS: Added support for iPhone Duo
-2. Removed duplicate settings options #2179
-3. Linux: Removed 'Share' entry point #2178
-4. Updated fingerprint verification data #2177
-5. Improved compatibility for V2Ray VLESS xhttp data type conversion #2176
-6. Fixed missing network conversion #2175
-
-iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
-
-### v1.2.27.3004 (Pre-release)
-- Tag: `v1.2.27.3004`
-- تاریخ انتشار: 2026-12-02T04:50:43Z
-- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.27.3004
-- APKهای ARM64:
-  - [karing_1.2.27.3004_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.27.3004/karing_1.2.27.3004_android_arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-1. Fixed a panic caused by core logging #2170
-2. Improved certain text layouts
 
 iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
 
@@ -681,6 +679,114 @@ Everything since v1.8.76 — the 1.8.90 / 1.8.91 rounds plus this fix.
 > Persian build, Xray core from the aras-core-26.11.1 set. Signed with the same key as v1.8.6 — installs straight over it.
 
 ## Shroudly — `umutxyp/Shroudly`
+### Shroudly v2.7.0 (Stable)
+- Tag: `v2.7.0`
+- تاریخ انتشار: 2026-12-10T20:09:56Z
+- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.7.0
+- APKهای ARM64:
+  - [Shroudly-2.7.0-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/Shroudly-2.7.0-Android-arm64.apk)
+
+**یادداشت توسعه‌دهنده:**
+## Shroudly 2.7.0
+
+**Shroudly on the computer downloads its updates again; several of your own servers can be kept; and Shroudly's makers can now reach every copy with a short note. If yours is 2.6.97, 2.6.98 or 2.6.99, install this version once by hand: those versions cannot download it by themselves.**
+
+### Updates (Windows, macOS, Linux)
+- Since 2.6.97 the desktop app runs in a new, lighter window shell, which makes Shroudly's own web requests itself. The answer it gave back had everything but one thing: it could not be written straight into a file. Every update download writes its file that way, so each one stopped at once and showed "Couldn't download version …". Checking for updates still worked, which is why the new version was found every time.
+- The answer is now a real stream, as it was before 2.6.97. Downloads work again on all three systems: Shroudly's own macOS download, and the updater used on Windows and Linux. Roblox's installer, downloaded the same way, works again too.
+- If a download ever fails, Shroudly now says so above its window with **Try again** and **Open download page** (this computer's own file, from Shroudly's mirror). Before, there was only one line under About.
+
+**If you are on 2.6.97, 2.6.98 or 2.6.99:** download the file for your computer from the table below (or from shroudly.codeshare.me) and install it over the one you have. Your settings stay. From 2.7.0 on, updates come by themselves again.
+
+### Several of your own servers (every platform, issue #114)
+- "Your own server" keeps the servers you have used (up to ten). One is in use at a time; the others are listed under it with **Use** and **Remove**.
+- **Stop using** no longer forgets the server: it stays in the list for later. Only **Remove** deletes it.
+- Saved servers are shown without their passwords.
+
+### Notes from Shroudly's makers, and updates that cannot wait (every platform)
+- Shroudly can now show a short note from its makers when the window opens (on Android and Apple devices, as a dialog), in your language, closed for good with one tap. It comes in the same signed remote settings file as the technique settings: a file not signed with Shroudly's key is refused, the note is plain text (no markup), and its link can only lead to Shroudly's own pages or its store listings.
+- On the computer, those settings can also say that copies older than a given version must update: such a copy then downloads and installs the update even with automatic updates off, still only the release's own files checked against their SHA-512. Nothing else can be sent this way, never any code.
+
+### Also in this version (from 2.6.98 and 2.6.99, for those who could not update)
+- Roblox's Play button in a browser opens Roblox again: since 2.6.97 it only brought up Shroudly's window.
+- YouTube's pictures load more often on networks that block some of Google's servers: Shroudly keeps several of Google's servers that answer and tries them one after another.
+
+### Tests
+- Notes: text in the language, then its base language, then English; links to any other host, a look-alike, another GitHub project, http, a password or a port dropped; markup shown as text, direction overrides and control characters dropped; not past its end; aimed by platform and version; the same rules in the Android and Apple code (unit tests on each).
+- A copy told it must update downloads by itself with automatic updates off; one that need not waits for the user; a rule that cannot be read changes nothing.
+- Saved servers: newest first, never twice, only links that parse, at most ten; the window cannot write the list directly.
+- A new test downloads a 3 MB file through the window shell's requests, behind a redirect as GitHub's links are: written with pipe as the macOS updater does it, through a chain of transforms as electron-updater does it, and with electron-updater's own download code and its SHA-512 check. On 2.6.99's code the first of these fails.
+
+### Downloads
+| OS | Intel / AMD (x64) | ARM |
+|----|-------------------|-----|
+| Windows 10 / 11 | `Shroudly-2.7.0-Windows-x64-Setup.exe` · 32-bit: `Shroudly-2.7.0-Windows-ia32-Setup.exe` | `Shroudly-2.7.0-Windows-arm64-Setup.exe` |
+| **Windows 7 / 8 / 8.1** | `Shroudly-2.7.0-Windows7-8-Setup.exe` (32- and 64-bit) | |
+| macOS 12+ | `Shroudly-2.7.0-macOS-x64.dmg` (Intel) | `Shroudly-2.7.0-macOS-arm64.dmg` (Apple Silicon) |
+| Debian / Ubuntu (22.04, Debian 12 and later) | `Shroudly-2.7.0-Linux-amd64.deb` | `Shroudly-2.7.0-Linux-arm64.deb` |
+| Arch / Manjaro | `Shroudly-2.7.0-Linux-x64.pacman` | AppImage |
+| Fedora / openSUSE | `Shroudly-2.7.0-Linux-x86_64.rpm` | AppImage |
+| Any distribution with WebKitGTK 4.1 | `Shroudly-2.7.0-Linux-x86_64.AppImage` | `Shroudly-2.7.0-Linux-arm64.AppImage` |
+| **Older Linux** (Ubuntu 18.04/20.04, Debian 10/11, RHEL 8/9) | `Shroudly-2.7.0-Linux-Compat-x86_64.AppImage` · `-Linux-Compat-amd64.deb` · `-Linux-Compat-x86_64.rpm` · `-Linux-Compat-x64.pacman` | `Shroudly-2.7.0-Linux-Compat-arm64.AppImage` |
+| **Old Linux** (CentOS / RHEL 7, Debian 9, Ubuntu 16.04) | `Shroudly-2.7.0-OldLinux-x86_64.AppImage` · `Shroudly-2.7.0-OldLinux-amd64.deb` · `Shroudly-2.7.0-OldLinux-x86_64.rpm` | |
+| 32-bit ARM (armhf) | | `Shroudly-2.7.0-Linux-Compat-armv7l.AppImage` · `Shroudly-2.7.0-Linux-Compat-armv7l.deb` |
+| **Android 8+, Android TV, Google TV** | `Shroudly-2.7.0-Android.apk` (one APK for every device) | same |
+| Android, smaller | `Shroudly-2.7.0-Android-arm64.apk` (64-bit ARM phones only, most of them) · `Shroudly-2.7.0-Android-lite.apk` (every phone, without Tor) | same |
+| **iPhone / iPad (iOS 16+), Mac (macOS 13+)** | | [Get it on the App Store](https://apps.apple.com/app/id6830329471) (iPhone, iPad and Mac) · 2.7.0 with the TestFlight testers first · `Shroudly-2.7.0-iOS.ipa` for TrollStore · Apple TV (tvOS 17+): TestFlight testers |
+| **Google Play** (Android, Android TV) | [Get it on Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) | same |
+| **A Linux server** | [one line](https://github.com/umutxyp/Shroudly#on-a-server) | same |
+
+
+### Shroudly v2.6.99 (Stable)
+- Tag: `v2.6.99`
+- تاریخ انتشار: 2026-12-10T17:05:08Z
+- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.6.99
+- APKهای ARM64:
+  - [Shroudly-2.6.99-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/Shroudly-2.6.99-Android-arm64.apk)
+
+**یادداشت توسعه‌دهنده:**
+## Shroudly 2.6.99
+
+**Roblox's Play button in a browser opens Roblox again, and YouTube's pictures load more often where some of Google's servers are blocked.**
+
+### Roblox from a browser (Windows)
+- With Games and apps mode on, Roblox's links (the Play button on roblox.com, joining a friend, Studio's Edit button) go through Shroudly, which starts Roblox (or Bloxstrap, Fishstrap, Corestrap...) with its setting and steps aside. Since 2.6.97 the new, lighter Shroudly window passed such a link on to the Shroudly already running, which only brought its window up: Roblox never started. Many reports and issues #115-#119 said so.
+- The link is now handled on its own again, as it was before 2.6.97: Roblox starts, nothing of Shroudly comes up. A test on every system checks that such a start never reaches the running Shroudly.
+
+### Google's servers that answer (every platform)
+- 2.6.98 kept the one Google server that last answered and tried it for a Google name whose own addresses got nowhere. On a Russian mobile network (t2) that one was at times the very address the name had just failed at, and the name was then left alone for half an hour: YouTube's pictures stayed grey after every start.
+- Now several are kept, the latest first. Each is tried once per site; one that gets nowhere is not tried again for that site, the next is. A site left alone tries again as soon as another of Google's servers answers. Right after Shroudly starts, when none is known yet, the server the network's own DNS gives for www.google.com is tried.
+- YouTube's videos come from other servers (googlevideo.com), which this does not change.
+
+### Fewer reports about what Shroudly cannot change (desktop)
+- "Something not working?" shows after Shroudly itself went wrong. Errors that come from the computer were counted too: Advanced mode's driver turned off by another network filter (GoodbyeDPI, zapret, a VPN) or a cleaning tool (Windows' errors 1058 and 433), a download the network stopped, logs that could not be saved. They are told with what to do and no longer offer a report.
+- Errors 1058 and 433 from the driver are now said as what they are: another program has it turned off; close or remove it, restart Windows, then turn Advanced mode on again.
+
+### Tests
+- Engine: several front ends kept, the latest first, never one twice; one that got nowhere for a site never handed to it again, another site keeps its own; a site left alone tries again when a new one answers; names that are not Google's left as before; the whole engine suite.
+- The Tauri shell runs "--open-link" with no window (a static check, and on Windows, macOS and Linux a real start while Shroudly runs).
+- Report offer: the computer's and the network's errors offer none, Shroudly's own still do.
+
+### Downloads
+| OS | Intel / AMD (x64) | ARM |
+|----|-------------------|-----|
+| Windows 10 / 11 | `Shroudly-2.6.99-Windows-x64-Setup.exe` · 32-bit: `Shroudly-2.6.99-Windows-ia32-Setup.exe` | `Shroudly-2.6.99-Windows-arm64-Setup.exe` |
+| **Windows 7 / 8 / 8.1** | `Shroudly-2.6.99-Windows7-8-Setup.exe` (32- and 64-bit) | |
+| macOS 12+ | `Shroudly-2.6.99-macOS-x64.dmg` (Intel) | `Shroudly-2.6.99-macOS-arm64.dmg` (Apple Silicon) |
+| Debian / Ubuntu (22.04, Debian 12 and later) | `Shroudly-2.6.99-Linux-amd64.deb` | `Shroudly-2.6.99-Linux-arm64.deb` |
+| Arch / Manjaro | `Shroudly-2.6.99-Linux-x64.pacman` | AppImage |
+| Fedora / openSUSE | `Shroudly-2.6.99-Linux-x86_64.rpm` | AppImage |
+| Any distribution with WebKitGTK 4.1 | `Shroudly-2.6.99-Linux-x86_64.AppImage` | `Shroudly-2.6.99-Linux-arm64.AppImage` |
+| **Older Linux** (Ubuntu 18.04/20.04, Debian 10/11, RHEL 8/9) | `Shroudly-2.6.99-Linux-Compat-x86_64.AppImage` · `-Linux-Compat-amd64.deb` · `-Linux-Compat-x86_64.rpm` · `-Linux-Compat-x64.pacman` | `Shroudly-2.6.99-Linux-Compat-arm64.AppImage` |
+| **Old Linux** (CentOS / RHEL 7, Debian 9, Ubuntu 16.04) | `Shroudly-2.6.99-OldLinux-x86_64.AppImage` · `Shroudly-2.6.99-OldLinux-amd64.deb` · `Shroudly-2.6.99-OldLinux-x86_64.rpm` | |
+| 32-bit ARM (armhf) | | `Shroudly-2.6.99-Linux-Compat-armv7l.AppImage` · `Shroudly-2.6.99-Linux-Compat-armv7l.deb` |
+| **Android 8+, Android TV, Google TV** | `Shroudly-2.6.99-Android.apk` (one APK for every device) | same |
+| Android, smaller | `Shroudly-2.6.99-Android-arm64.apk` (64-bit ARM phones only, most of them) · `Shroudly-2.6.99-Android-lite.apk` (every phone, without Tor) | same |
+| **iPhone / iPad (iOS 16+), Mac (macOS 13+)** | | [Get it on the App Store](https://apps.apple.com/app/id6830329471) (iPhone, iPad and Mac) · 2.6.99 with the TestFlight testers first · `Shroudly-2.6.99-iOS.ipa` for TrollStore · Apple TV (tvOS 17+): TestFlight testers |
+| **Google Play** (Android, Android TV) | [Get it on Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) | same |
+| **A Linux server** | [one line](https://github.com/umutxyp/Shroudly#on-a-server) | same |
+
+
 ### Shroudly v2.6.98 (Stable)
 - Tag: `v2.6.98`
 - تاریخ انتشار: 2026-12-07T22:08:41Z
@@ -821,94 +927,6 @@ Everything since v1.8.76 — the 1.8.90 / 1.8.91 rounds plus this fix.
 | **Android 8+, Android TV, Google TV** | `Shroudly-2.6.95-Android.apk` (one APK for every device) | same |
 | Android, smaller | `Shroudly-2.6.95-Android-arm64.apk` (64-bit ARM phones only, most of them) · `Shroudly-2.6.95-Android-lite.apk` (every phone, without Tor) | same |
 | **iPhone / iPad (iOS 16+), Mac (macOS 13+)** | | [Get it on the App Store](https://apps.apple.com/app/id6830329471) (iPhone, iPad and Mac) · 2.6.95 with the TestFlight testers first · `Shroudly-2.6.95-iOS.ipa` for TrollStore · Apple TV (tvOS 17+): TestFlight testers |
-| **Google Play** (Android, Android TV) | [Get it on Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) | same |
-| **A Linux server** | [one line](https://github.com/umutxyp/Shroudly#on-a-server) | same |
-
-
-### Shroudly v2.6.94 (Stable)
-- Tag: `v2.6.94`
-- تاریخ انتشار: 2026-12-04T18:21:45Z
-- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.6.94
-- APKهای ARM64:
-  - [Shroudly-2.6.94-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.6.94/Shroudly-2.6.94-Android-arm64.apk)
-
-**یادداشت توسعه‌دهنده:**
-## Shroudly 2.6.94
-
-**Android: Shroudly no longer crashes when Android stops protection, and the apps list in Settings no longer freezes.**
-
-2.6.94 is 2.6.93 with two Android fixes. On Windows, macOS, Linux, iPhone, iPad and the Mac nothing changes from 2.6.93; see [2.6.93's notes](https://github.com/umutxyp/Shroudly/releases/tag/v2.6.93) for its fixes (IPv6 when IPv4 is blocked, Riot games that kept dropping, Tor downloads, protection after sleep).
-
-### Android, Android TV
-- Shroudly no longer crashes when the VPN service ends while a connection check is running. Android vitals showed this as almost all of the app's crashes (399 of 420 reports, most on Xiaomi, Redmi and POCO phones, whose power savers end services often). When the service ends, it stops the check that is waiting on its sockets, and the interruption was not caught, so the whole app crashed. Now a check stopped like this is dropped. Any other error in a check is written to the log, and the check counts as abandoned, so the next one is still made.
-- The apps list (Settings → apps that skip Shroudly, or only the apps chosen) no longer makes Android say "Shroudly isn't responding" on phones with many apps. Every app's name and icon was read on the main thread. They are now read in the background, and the list opens when they are ready.
-
-### Tests
-- An interrupted check is shown to throw and to be caught by the service, and a dropped check is shown to let the next one run. The apps list is shown to load off the main thread.
-
-### Downloads
-| OS | Intel / AMD (x64) | ARM |
-|----|-------------------|-----|
-| Windows 10 / 11 | `Shroudly-2.6.94-Windows-x64-Setup.exe` · 32-bit: `Shroudly-2.6.94-Windows-ia32-Setup.exe` | `Shroudly-2.6.94-Windows-arm64-Setup.exe` |
-| **Windows 7 / 8 / 8.1** | `Shroudly-2.6.94-Windows7-8-Setup.exe` (32- and 64-bit) | |
-| macOS 12+ | `Shroudly-2.6.94-macOS-x64.dmg` (Intel) | `Shroudly-2.6.94-macOS-arm64.dmg` (Apple Silicon) |
-| Debian / Ubuntu | `Shroudly-2.6.94-Linux-amd64.deb` | `Shroudly-2.6.94-Linux-arm64.AppImage` |
-| Arch / Manjaro | `Shroudly-2.6.94-Linux-x64.pacman` | AppImage |
-| Fedora / openSUSE / RHEL | `Shroudly-2.6.94-Linux-x86_64.rpm` | AppImage |
-| Any distribution | `Shroudly-2.6.94-Linux-x86_64.AppImage` | `Shroudly-2.6.94-Linux-arm64.AppImage` |
-| 32-bit ARM (armhf) | | `Shroudly-2.6.94-Linux-armv7l.AppImage` · `Shroudly-2.6.94-Linux-armv7l.deb` |
-| **Android 8+, Android TV, Google TV** | `Shroudly-2.6.94-Android.apk` (one APK for every device) | same |
-| Android, smaller | `Shroudly-2.6.94-Android-arm64.apk` (64-bit ARM phones only, most of them) · `Shroudly-2.6.94-Android-lite.apk` (every phone, without Tor) | same |
-| **iPhone / iPad (iOS 16+), Mac (macOS 13+)** | | [Get it on the App Store](https://apps.apple.com/app/id6830329471) (iPhone, iPad and Mac) · 2.6.94 with the TestFlight testers first · `Shroudly-2.6.94-iOS.ipa` for TrollStore · Apple TV (tvOS 17+): TestFlight testers |
-| **Google Play** (Android, Android TV) | [Get it on Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) | same |
-| **A Linux server** | [one line](https://github.com/umutxyp/Shroudly#on-a-server) | same |
-
-
-### Shroudly v2.6.93 (Stable)
-- Tag: `v2.6.93`
-- تاریخ انتشار: 2026-12-04T17:32:25Z
-- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.6.93
-- APKهای ARM64:
-  - [Shroudly-2.6.93-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.6.93/Shroudly-2.6.93-Android-arm64.apk)
-
-**یادداشت توسعه‌دهنده:**
-## Shroudly 2.6.93
-
-(2.6.92 was tagged but never released: its CI found that a site with addresses on one family only was looked up on the other family at every try. 2.6.93 is 2.6.92 with that fixed.)
-
-**Fixes from your reports: IPv6 when IPv4 is blocked, Riot games that kept dropping, Tor downloads, protection after sleep, and a clear message when Android refuses the VPN.**
-
-### Every system (Windows, macOS, Linux, Android, Android TV, iPhone, iPad, Mac, Apple TV)
-- A site every technique failed on over IPv4 is tried over IPv6 first for ten minutes. In an Iranian report, `pbs.twimg.com` and `video.twimg.com` (X's images and videos) were blocked over IPv4 after all 24 techniques, and opened over IPv6 in 3 to 13 tries. The IPv4 address kept connecting first (the connection itself works there), so every new connection went through the whole IPv4 ladder again, and X was slow or did not load. Now the other family goes first for that name. If it has no address there, this ends at once (no lookup per connection), and if it does not connect, the first family is used as before. A technique that gets through on IPv4 again ends it, and so does a new start. Not with "IPv4 only".
-
-### Windows, macOS, Linux
-- League of Legends and Valorant no longer drop every few minutes (Vanguard error 293 in a report). The autopilot saw a "network change" every few minutes because virtual adapters (Hyper-V, WSL, VirtualBox, VMware, Docker, Npcap, Bluetooth) changed their addresses. Each change cleared what it knew and moved Riot's connections between the proxy and the direct route. Now virtual adapters are not counted, a change must be seen twice in a row, and Riot's direct route is kept for two minutes after a change until it is checked again. The log says which adapter came or went.
-- Tor downloads again the first time a site needs it. dist.torproject.org keeps only the newest Tor Browser, so the pinned 16.0.1 answered 404 there (Iran). Shroudly's own copy on GitHub is tried first, then the Tor Project's archive, then dist. Every copy is checked against the same pinned SHA-256.
-- CI also tests the 32-bit Windows engine (start, use and stop, again and again) on Windows.
-
-### iPhone, iPad, Mac (App Store)
-- Protection no longer turns itself off after the device wakes from sleep. The tunnel checks every 15 seconds that the engine answers. Its clock kept running during sleep, so after waking it saw "the engine stopped answering" and ended protection (three times in a Russian report). Now the wait is measured in time the device was awake.
-
-### Android, Android TV
-- When Android refuses to start the VPN ("Cannot bind ShroudlyVpnService": seen after another VPN app, or on Xiaomi with Autostart off, until a restart), Shroudly says what to do instead of showing the error: restart the phone, and on Xiaomi, Redmi and POCO turn on Autostart. In 31 languages.
-
-### Tests
-- Engine unit test for the blocked family (kept, cleared by a technique that works, expired, bounded, forgotten on a new start, never with IPv4 only). Autopilot tests for virtual adapters and the two-minute hold. The Tor download test checks the new source order.
-
-### Downloads
-| OS | Intel / AMD (x64) | ARM |
-|----|-------------------|-----|
-| Windows 10 / 11 | `Shroudly-2.6.93-Windows-x64-Setup.exe` · 32-bit: `Shroudly-2.6.93-Windows-ia32-Setup.exe` | `Shroudly-2.6.93-Windows-arm64-Setup.exe` |
-| **Windows 7 / 8 / 8.1** | `Shroudly-2.6.93-Windows7-8-Setup.exe` (32- and 64-bit) | |
-| macOS 12+ | `Shroudly-2.6.93-macOS-x64.dmg` (Intel) | `Shroudly-2.6.93-macOS-arm64.dmg` (Apple Silicon) |
-| Debian / Ubuntu | `Shroudly-2.6.93-Linux-amd64.deb` | `Shroudly-2.6.93-Linux-arm64.AppImage` |
-| Arch / Manjaro | `Shroudly-2.6.93-Linux-x64.pacman` | AppImage |
-| Fedora / openSUSE / RHEL | `Shroudly-2.6.93-Linux-x86_64.rpm` | AppImage |
-| Any distribution | `Shroudly-2.6.93-Linux-x86_64.AppImage` | `Shroudly-2.6.93-Linux-arm64.AppImage` |
-| 32-bit ARM (armhf) | | `Shroudly-2.6.93-Linux-armv7l.AppImage` · `Shroudly-2.6.93-Linux-armv7l.deb` |
-| **Android 8+, Android TV, Google TV** | `Shroudly-2.6.93-Android.apk` (one APK for every device) | same |
-| Android, smaller | `Shroudly-2.6.93-Android-arm64.apk` (64-bit ARM phones only, most of them) · `Shroudly-2.6.93-Android-lite.apk` (every phone, without Tor) | same |
-| **iPhone / iPad (iOS 16+), Mac (macOS 13+)** | | [Get it on the App Store](https://apps.apple.com/app/id6830329471) (iPhone, iPad and Mac) · 2.6.93 with the TestFlight testers first · `Shroudly-2.6.93-iOS.ipa` for TrollStore · Apple TV (tvOS 17+): TestFlight testers |
 | **Google Play** (Android, Android TV) | [Get it on Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) | same |
 | **A Linux server** | [one line](https://github.com/umutxyp/Shroudly#on-a-server) | same |
 
@@ -1160,5 +1178,9 @@ menu UI improved
 - Karing — `v1.2.27.3008` — Pre-release — https://github.com/KaringX/karing/releases/tag/v1.2.27.3008
 - Exclave — `0.17.81` — Stable — https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.81
 - Exclave — `0.17.75` — Stable — https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.75
+- Karing — `v1.2.27.3010` — Pre-release — https://github.com/KaringX/karing/releases/tag/v1.2.27.3010
+- Karing — `v1.2.27.3009` — Pre-release — https://github.com/KaringX/karing/releases/tag/v1.2.27.3009
+- Shroudly — `v2.7.0` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.0
+- Shroudly — `v2.6.99` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.6.99
 
 برای ثبت آگاهی، پس از اعلام کاربر «متوجه شدم»، مورد مربوط باید از `state/pending_ack.json` حذف شود. تا پیش از آن، موارد pending در گزارش‌های بعدی تکرار می‌شوند.
