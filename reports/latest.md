@@ -1,6 +1,6 @@
 # گزارش پایش نسخه‌ها
 
-آخرین بررسی (UTC): 2026-12-11T02:50:06.714033+00:00
+آخرین بررسی (UTC): 2026-12-12T02:44:57.010608+00:00
 
 > فقط داده‌های رسمی GitHub گزارش می‌شود؛ این ابزار درباره نصب یا ارتقا توصیه نمی‌کند.
 
@@ -251,6 +251,24 @@ Fix geo files update bug
 .
 
 ## Karing — `KaringX/karing`
+### v1.2.27.3012 (Pre-release)
+- Tag: `v1.2.27.3012`
+- تاریخ انتشار: 2026-12-11T05:48:16Z
+- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.27.3012
+- APKهای ARM64:
+  - [karing_1.2.27.3012_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.27.3012/karing_1.2.27.3012_android_arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+1. Update core
+2. Update rulesets
+3. Pre-set [custom diversion group]: Added `geosite:google-play@cn` to the CN ruleset
+4. Android: Pre-set [custom diversion group] – added interception for TUN leaks #1510
+5. Android: Pre-set [custom diversion group] – added interception for Xiaomi-related leaks in the CN ruleset
+6. Fixed an issue where some traffic-routing data could be erroneously deleted during connection
+7. Fixed several layout errors
+
+iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
+
 ### v1.2.27.3010 (Pre-release)
 - Tag: `v1.2.27.3010`
 - تاریخ انتشار: 2026-12-10T11:38:27Z
@@ -320,21 +338,6 @@ iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/k
 ]
 ```
 The `inbound` field within `rules` is automatically replaced with the actual TUN tag at connection time; if no `inbound` is specified, the rule will be ignored.
-
-iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
-
-### v1.2.27.3006 (Pre-release)
-- Tag: `v1.2.27.3006`
-- تاریخ انتشار: 2026-12-07T04:23:51Z
-- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.27.3006
-- APKهای ARM64:
-  - [karing_1.2.27.3006_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.27.3006/karing_1.2.27.3006_android_arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-1. Fixed a layout error that prevented content from being displayed (introduced in 3005) #2188
-2. Renamed `removeRealityX25519MLKEM768` to `supportX25519MLKEM768`; the `support_x25519mlkem768` attribute can now be configured for individual nodes via Clash (`support_x25519mlkem768`) or V2Ray (`supportX25519MLKEM768`) configurations.
-3. Fixed an issue where ISP-related notifications would persist after an ISP was unbound.
-
 
 iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
 
@@ -1182,5 +1185,6 @@ menu UI improved
 - Karing — `v1.2.27.3009` — Pre-release — https://github.com/KaringX/karing/releases/tag/v1.2.27.3009
 - Shroudly — `v2.7.0` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.0
 - Shroudly — `v2.6.99` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.6.99
+- Karing — `v1.2.27.3012` — Pre-release — https://github.com/KaringX/karing/releases/tag/v1.2.27.3012
 
 برای ثبت آگاهی، پس از اعلام کاربر «متوجه شدم»، مورد مربوط باید از `state/pending_ack.json` حذف شود. تا پیش از آن، موارد pending در گزارش‌های بعدی تکرار می‌شوند.
