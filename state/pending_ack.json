@@ -750,5 +750,61 @@
     "url": "https://github.com/KaringX/karing/releases/tag/v1.2.27.3012",
     "first_seen": "2026-12-12T02:44:54.563891+00:00",
     "prerelease": true
+  },
+  "KaringX/karing@v1.2.27.3013": {
+    "app": "Karing",
+    "repo": "KaringX/karing",
+    "tag": "v1.2.27.3013",
+    "url": "https://github.com/KaringX/karing/releases/tag/v1.2.27.3013",
+    "first_seen": "2026-12-13T01:26:21.013664+00:00",
+    "prerelease": false
+  },
+  "ArasTey/ArasClient@v1.9.4-beta": {
+    "app": "ArasClient",
+    "repo": "ArasTey/ArasClient",
+    "tag": "v1.9.4-beta",
+    "url": "https://github.com/ArasTey/ArasClient/releases/tag/v1.9.4-beta",
+    "first_seen": "2026-12-13T01:26:21.949760+00:00",
+    "prerelease": true
+  },
+  "ArasTey/ArasClient@v1.9.3-beta": {
+    "app": "ArasClient",
+    "repo": "ArasTey/ArasClient",
+    "tag": "v1.9.3-beta",
+    "url": "https://github.com/ArasTey/ArasClient/releases/tag/v1.9.3-beta",
+    "first_seen": "2026-12-13T01:26:21.949775+00:00",
+    "prerelease": true
+  },
+  "ArasTey/ArasClient@v1.9.2": {
+    "app": "ArasClient",
+    "repo": "ArasTey/ArasClient",
+    "tag": "v1.9.2",
+    "url": "https://github.com/ArasTey/ArasClient/releases/tag/v1.9.2",
+    "first_seen": "2026-12-13T01:26:21.949777+00:00",
+    "prerelease": false
+  },
+  "umutxyp/Shroudly@v2.7.3": {
+    "app": "Shroudly",
+    "repo": "umutxyp/Shroudly",
+    "tag": "v2.7.3",
+    "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.3",
+    "first_seen": "2026-12-13T01:26:22.352344+00:00",
+    "prerelease": false
+  },
+  "umutxyp/Shroudly@v2.7.2": {
+    "app": "Shroudly",
+    "repo": "umutxyp/Shroudly",
+    "tag": "v2.7.2",
+    "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.2",
+    "first_seen": "2026-12-13T01:26:22.352359+00:00",
+    "prerelease": false
+  },
+  "umutxyp/Shroudly@v2.7.1": {
+    "app": "Shroudly",
+    "repo": "umutxyp/Shroudly",
+    "tag": "v2.7.1",
+    "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.1",
+    "first_seen": "2026-12-13T01:26:22.352361+00:00",
+    "prerelease": false
   }
 }

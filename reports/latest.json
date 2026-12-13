@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-12T02:44:57.010608+00:00",
+  "checked_at_utc": "2026-12-13T01:26:22.680316+00:00",
   "device": {
     "android_version": 13,
     "architecture": "arm64-v8a",
@@ -2984,6 +2984,73 @@
       "error": null,
       "releases": [
         {
+          "tag": "v1.2.27.3013",
+          "title": "v1.2.27.3013",
+          "published_at": "2026-12-12T03:26:50Z",
+          "prerelease": false,
+          "url": "https://github.com/KaringX/karing/releases/tag/v1.2.27.3013",
+          "notes": "1. Improve 're-set [custom diversion group]' – invert the display layout\r\n\r\niOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552",
+          "arm64_apks": [
+            {
+              "name": "karing_1.2.27.3013_android_arm64-v8a.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3013/karing_1.2.27.3013_android_arm64-v8a.apk",
+              "size": 61655386
+            }
+          ],
+          "assets": [
+            {
+              "name": "karing_1.2.27.3013_android_arm.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3013/karing_1.2.27.3013_android_arm.apk",
+              "size": 108221006
+            },
+            {
+              "name": "karing_1.2.27.3013_android_arm64-v8a.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3013/karing_1.2.27.3013_android_arm64-v8a.apk",
+              "size": 61655386
+            },
+            {
+              "name": "karing_1.2.27.3013_android_armeabi-v7a.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3013/karing_1.2.27.3013_android_armeabi-v7a.apk",
+              "size": 62085564
+            },
+            {
+              "name": "karing_1.2.27.3013_linux_amd64.AppImage",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3013/karing_1.2.27.3013_linux_amd64.AppImage",
+              "size": 73685496
+            },
+            {
+              "name": "karing_1.2.27.3013_linux_amd64.deb",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3013/karing_1.2.27.3013_linux_amd64.deb",
+              "size": 50926314
+            },
+            {
+              "name": "karing_1.2.27.3013_linux_amd64.rpm",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3013/karing_1.2.27.3013_linux_amd64.rpm",
+              "size": 62919771
+            },
+            {
+              "name": "karing_1.2.27.3013_macos_universal.dmg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3013/karing_1.2.27.3013_macos_universal.dmg",
+              "size": 121490968
+            },
+            {
+              "name": "karing_1.2.27.3013_macos_universal.pkg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3013/karing_1.2.27.3013_macos_universal.pkg",
+              "size": 124636148
+            },
+            {
+              "name": "karing_1.2.27.3013_windows_x64.exe",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3013/karing_1.2.27.3013_windows_x64.exe",
+              "size": 52406669
+            },
+            {
+              "name": "karing_1.2.27.3013_windows_x64.zip",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3013/karing_1.2.27.3013_windows_x64.zip",
+              "size": 75626190
+            }
+          ]
+        },
+        {
           "tag": "v1.2.27.3012",
           "title": "v1.2.27.3012",
           "published_at": "2026-12-11T05:48:16Z",
@@ -4198,73 +4265,6 @@
           "notes": "1. Fixed an issue where some VLESS nodes would throw an \"invalid value length: expected 32 got 0\" error when \"TLS + padding\" was enabled.\r\n2. Added compatibility for V2Ray VLESS xmux data types.\r\n3. Fixed an issue where V2Ray VLESS configurations were successfully added even when conversion failed.\r\n4. linux: merge #2093\r\n5. Linux: Reverted `tray_manager`. The package has been re-uploaded. If you have already installed version 2928, please download the package again and reinstall it.\r\n\r\n\r\niOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552",
           "arm64_apks": [],
           "assets": []
-        },
-        {
-          "tag": "v1.2.26.2927",
-          "title": "v1.2.26.2927",
-          "published_at": "2026-11-11T07:05:12Z",
-          "prerelease": false,
-          "url": "https://github.com/KaringX/karing/releases/tag/v1.2.26.2927",
-          "notes": "1. Fixed core dependency errors.\r\n2. Fixed xhttp UTLS conversion errors.\r\n3. Fixed an issue where some data was lost when saving in xhttp.\r\n\r\niOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552",
-          "arm64_apks": [
-            {
-              "name": "karing_1.2.26.2927_android_arm64-v8a.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2927/karing_1.2.26.2927_android_arm64-v8a.apk",
-              "size": 60863016
-            }
-          ],
-          "assets": [
-            {
-              "name": "karing_1.2.26.2927_android_arm.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2927/karing_1.2.26.2927_android_arm.apk",
-              "size": 106535940
-            },
-            {
-              "name": "karing_1.2.26.2927_android_arm64-v8a.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2927/karing_1.2.26.2927_android_arm64-v8a.apk",
-              "size": 60863016
-            },
-            {
-              "name": "karing_1.2.26.2927_android_armeabi-v7a.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2927/karing_1.2.26.2927_android_armeabi-v7a.apk",
-              "size": 61165470
-            },
-            {
-              "name": "karing_1.2.26.2927_linux_amd64.AppImage",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2927/karing_1.2.26.2927_linux_amd64.AppImage",
-              "size": 73628152
-            },
-            {
-              "name": "karing_1.2.26.2927_linux_amd64.deb",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2927/karing_1.2.26.2927_linux_amd64.deb",
-              "size": 50925618
-            },
-            {
-              "name": "karing_1.2.26.2927_linux_amd64.rpm",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2927/karing_1.2.26.2927_linux_amd64.rpm",
-              "size": 62850854
-            },
-            {
-              "name": "karing_1.2.26.2927_macos_universal.dmg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2927/karing_1.2.26.2927_macos_universal.dmg",
-              "size": 116845009
-            },
-            {
-              "name": "karing_1.2.26.2927_macos_universal.pkg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2927/karing_1.2.26.2927_macos_universal.pkg",
-              "size": 117612524
-            },
-            {
-              "name": "karing_1.2.26.2927_windows_x64.exe",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2927/karing_1.2.26.2927_windows_x64.exe",
-              "size": 52031516
-            },
-            {
-              "name": "karing_1.2.26.2927_windows_x64.zip",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2927/karing_1.2.26.2927_windows_x64.zip",
-              "size": 75006214
-            }
-          ]
         }
       ]
     },
@@ -5563,12 +5563,183 @@
       "error": null,
       "releases": [
         {
+          "tag": "v1.9.4-beta",
+          "title": "ArasClient 1.9.4-beta",
+          "published_at": "2026-12-12T19:16:52Z",
+          "prerelease": true,
+          "url": "https://github.com/ArasTey/ArasClient/releases/tag/v1.9.4-beta",
+          "notes": "# ArasClient 1.9.4-beta\n\nThese APKs were compiled and signed by this workflow run, from the\npinned sources — not copied off a developer machine. Take the file\nthat matches your phone; the universal build installs anywhere and is\nthe largest.\n\n## What changed\n\nSince `v1.9.3-beta`:\n\n\n### New\n- Aether 2.5 core: HTTP/3 flow opener (Auto, STUN, QUIC v2 or Off), a handshake that goes through a helper abroad (a region or a socks5/http proxy), gool's NAT64 exit paths, and a switch that skips the system-root checks of the sign-in, bridge, API and DoH calls while the MASQUE gateway stays pinned\n- Plain gool now carries WireGuard inside MASQUE, so it gains the MASQUE TLS, ECH, fingerprint and SNI settings; the older classic gool stays WireGuard inside WireGuard and keeps none of them\n- The MASQUE SNI manager gains a Name list mode: send a comma-separated list and let the core choose among it during its scan, while AUTO still keeps the first name that passes a real-traffic test\n\n### Improved\n- The Aether editor now shows the core settings it used to carry only through links: route block/direct lists, upstream proxy, keepalive and startup/validation/reconnect timers, resource profile, SO_MARK, gateway TLS pinning, and Zero Trust with one sign-in method at a time\n\n### Fixed\n- Aether 2.5 settings survive import, editing and export without being dropped or duplicated\n- NAT64 prefixes are canonicalised (uppercase, with /96 added) and unknown countries are refused before connecting\n\n\n## Install\n\n1. Download the APK for your architecture (`arm64-v8a` fits most modern phones).\n2. Allow installs from unknown sources for the app you downloaded with.\n3. Install. An existing ArasClient is upgraded in place: the signing key has not changed.\n\nThe in-app updater downloads these same files, so a release without\nits assets leaves people on the old version until they are attached.\n\n## Build information\n\n| | |\n|---|---|\n| versionName | `1.9.4-beta` |\n| versionCode | `1904` (per-ABI builds use +1..+4) |\n| commit | `d782469f9dab78392794cf13f2efdc4fae2d4df7` |\n| xray core | `ArasTey/xray-core@aras-core-26.12.1` |\n| core bindings | `ArasTey/AndroidLibXrayLite@33f200abc13762b5c79a11597f2273fdef1d21e7` |\n| Go / JDK / NDK | `1.27` / `17` / `27.2.12479018` |\n| signing certificate | `3b2a6fa9c328d002ff737976a7b384423ad844346927d208052bb49ed920b5ba` |\n| build run | [49014036654](https://github.com/ArasTey/ArasClient/actions/runs/49014036654) |\n\n## Checksums\n\n```\nbd3b55d7b01e671641efa75d37b29019acd1ff018e7622a08b502881a941d58d  ArasClient_1.9.4-beta_arm64-v8a.apk\n74bfb53f24ef25c66b4c401e247cb4a5e0012ba3aaf38215b53e72f0f67a0829  ArasClient_1.9.4-beta_armeabi-v7a.apk\nd816798390c0809d3476aca87e4e5aa7a0f393591b126add5421d500763d34fc  ArasClient_1.9.4-beta_x86_64.apk\nbf2aa6d4f9caa7a2637d2ddd2ac2bb6b5ab7ef61a4ae3a680b858312ce238259  ArasClient_1.9.4-beta_x86.apk\n9a00a8db59842893c82f73f932d1e627c8ab31865df37a4fc5d6dfb792aa9128  ArasClient_1.9.4-beta_universal.apk\n```\n",
+          "arm64_apks": [
+            {
+              "name": "ArasClient_1.9.4-beta_arm64-v8a.apk",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.4-beta/ArasClient_1.9.4-beta_arm64-v8a.apk",
+              "size": 66193154
+            }
+          ],
+          "assets": [
+            {
+              "name": "ArasClient_1.9.4-beta_arm64-v8a.apk",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.4-beta/ArasClient_1.9.4-beta_arm64-v8a.apk",
+              "size": 66193154
+            },
+            {
+              "name": "ArasClient_1.9.4-beta_armeabi-v7a.apk",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.4-beta/ArasClient_1.9.4-beta_armeabi-v7a.apk",
+              "size": 61025643
+            },
+            {
+              "name": "ArasClient_1.9.4-beta_universal.apk",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.4-beta/ArasClient_1.9.4-beta_universal.apk",
+              "size": 156979550
+            },
+            {
+              "name": "ArasClient_1.9.4-beta_x86.apk",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.4-beta/ArasClient_1.9.4-beta_x86.apk",
+              "size": 40508038
+            },
+            {
+              "name": "ArasClient_1.9.4-beta_x86_64.apk",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.4-beta/ArasClient_1.9.4-beta_x86_64.apk",
+              "size": 64339433
+            },
+            {
+              "name": "build-info.json",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.4-beta/build-info.json",
+              "size": 668
+            },
+            {
+              "name": "release-notes.md",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.4-beta/release-notes.md",
+              "size": 2975
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.4-beta/SHA256SUMS.txt",
+              "size": 503
+            }
+          ]
+        },
+        {
+          "tag": "v1.9.3-beta",
+          "title": "ArasClient 1.9.3-beta",
+          "published_at": "2026-12-12T16:53:47Z",
+          "prerelease": true,
+          "url": "https://github.com/ArasTey/ArasClient/releases/tag/v1.9.3-beta",
+          "notes": "# ArasClient 1.9.3-beta\n\nThese APKs were compiled and signed by this workflow run, from the\npinned sources — not copied off a developer machine. Take the file\nthat matches your phone; the universal build installs anywhere and is\nthe largest.\n\n## What changed\n\nSince `v1.9.2`:\n\n\n### New\n- Three DNS settings, matching PattNG: DNS Parallel Query queries the configured resolvers at once and uses the fastest answer, DNS Serve Stale keeps serving the last answer while an expired one is refreshed, and Validate Region checks that local DNS answers land in the region and falls back to remote DNS when they do not.\n\n### Changed\n- DNS Parallel Query no longer switches itself on when more than two resolvers are configured; it follows its own toggle and is off by default.\n\n\n## Install\n\n1. Download the APK for your architecture (`arm64-v8a` fits most modern phones).\n2. Allow installs from unknown sources for the app you downloaded with.\n3. Install. An existing ArasClient is upgraded in place: the signing key has not changed.\n\nThe in-app updater downloads these same files, so a release without\nits assets leaves people on the old version until they are attached.\n\n## Build information\n\n| | |\n|---|---|\n| versionName | `1.9.3-beta` |\n| versionCode | `1903` (per-ABI builds use +1..+4) |\n| commit | `501e61eb48f1d298295f225e8b1a9cbfcbd19735` |\n| xray core | `ArasTey/xray-core@aras-core-26.12.1` |\n| core bindings | `ArasTey/AndroidLibXrayLite@33f200abc13762b5c79a11597f2273fdef1d21e7` |\n| Go / JDK / NDK | `1.27` / `17` / `27.2.12479018` |\n| signing certificate | `3b2a6fa9c328d002ff737976a7b384423ad844346927d208052bb49ed920b5ba` |\n| build run | [48999384168](https://github.com/ArasTey/ArasClient/actions/runs/48999384168) |\n\n## Checksums\n\n```\n87071404c9e2af195645a9bb63e05dcebf0e9c1c5c663d2eb15fee621825c3ec  ArasClient_1.9.3-beta_arm64-v8a.apk\nec130a5173d2ec7fdaaad4e1fb0b1f85729703947633a6e7a2b92c4d8e860ddf  ArasClient_1.9.3-beta_armeabi-v7a.apk\n6904d210756a4c788316a06b830fae6127431c142da58c5883c821de7ed3c05f  ArasClient_1.9.3-beta_x86_64.apk\n72f7d4bc6645d4cf06980b42a256dd3a5bc46f6aaf29b849d1d8cc31b5edf8ca  ArasClient_1.9.3-beta_x86.apk\n8648643883ccb911dab81e998a2c8922f748f41263223aa0e74927ced9c0da2c  ArasClient_1.9.3-beta_universal.apk\n```\n",
+          "arm64_apks": [
+            {
+              "name": "ArasClient_1.9.3-beta_arm64-v8a.apk",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.3-beta/ArasClient_1.9.3-beta_arm64-v8a.apk",
+              "size": 65989486
+            }
+          ],
+          "assets": [
+            {
+              "name": "ArasClient_1.9.3-beta_arm64-v8a.apk",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.3-beta/ArasClient_1.9.3-beta_arm64-v8a.apk",
+              "size": 65989486
+            },
+            {
+              "name": "ArasClient_1.9.3-beta_armeabi-v7a.apk",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.3-beta/ArasClient_1.9.3-beta_armeabi-v7a.apk",
+              "size": 60827491
+            },
+            {
+              "name": "ArasClient_1.9.3-beta_universal.apk",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.3-beta/ArasClient_1.9.3-beta_universal.apk",
+              "size": 156389782
+            },
+            {
+              "name": "ArasClient_1.9.3-beta_x86.apk",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.3-beta/ArasClient_1.9.3-beta_x86.apk",
+              "size": 40489370
+            },
+            {
+              "name": "ArasClient_1.9.3-beta_x86_64.apk",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.3-beta/ArasClient_1.9.3-beta_x86_64.apk",
+              "size": 64114157
+            },
+            {
+              "name": "build-info.json",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.3-beta/build-info.json",
+              "size": 668
+            },
+            {
+              "name": "release-notes.md",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.3-beta/release-notes.md",
+              "size": 2254
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.3-beta/SHA256SUMS.txt",
+              "size": 503
+            }
+          ]
+        },
+        {
+          "tag": "v1.9.2",
+          "title": "ArasClient 1.9.2",
+          "published_at": "2026-12-12T16:31:20Z",
+          "prerelease": false,
+          "url": "https://github.com/ArasTey/ArasClient/releases/tag/v1.9.2",
+          "notes": "# ArasClient 1.9.2\n\nThese APKs were compiled and signed by this workflow run, from the\npinned sources — not copied off a developer machine. Take the file\nthat matches your phone; the universal build installs anywhere and is\nthe largest.\n\n## What changed\n\nSince `v1.9.1`:\n\n\n### New\n- Aether 2.4 settings now survive import, editing and export instead of being dropped: Zero Trust enrolment, organization gateway, core route block/direct lists, upstream proxy, keepalive and startup/validation/reconnect timers, data-check and profile-retry switches, QUIC v2, gateway TLS pinning, resource profile and SO_MARK\n\n### Fixed\n- The Asset screen still pointed its geosite/geoip downloads at the inactive Iran rules source, so a fresh fetch could pull stale tables. It now defaults to FDeghy/Iran-v2ray-rules, and installs carrying a saved source that no longer exists are moved to it automatically.\n\n\n## Install\n\n1. Download the APK for your architecture (`arm64-v8a` fits most modern phones).\n2. Allow installs from unknown sources for the app you downloaded with.\n3. Install. An existing ArasClient is upgraded in place: the signing key has not changed.\n\nThe in-app updater downloads these same files, so a release without\nits assets leaves people on the old version until they are attached.\n\n## Build information\n\n| | |\n|---|---|\n| versionName | `1.9.2` |\n| versionCode | `1902` (per-ABI builds use +1..+4) |\n| commit | `1917e93989a51d96f06a41d5da6e4121d4a1bf79` |\n| xray core | `ArasTey/xray-core@aras-core-26.12.1` |\n| core bindings | `ArasTey/AndroidLibXrayLite@33f200abc13762b5c79a11597f2273fdef1d21e7` |\n| Go / JDK / NDK | `1.27` / `17` / `27.2.12479018` |\n| signing certificate | `3b2a6fa9c328d002ff737976a7b384423ad844346927d208052bb49ed920b5ba` |\n| build run | [48997033335](https://github.com/ArasTey/ArasClient/actions/runs/48997033335) |\n\n## Checksums\n\n```\n1acc1e78c913857b7cfaebf519497f325da8fd9a33773a14214f16a8fb62ba98  ArasClient_1.9.2_arm64-v8a.apk\nc0d4133769e0ac66e1914fe9f3a252e8272ec6e8b9984468a19c2a0156790af7  ArasClient_1.9.2_armeabi-v7a.apk\ncac72da5033f5b81b0fc8e84638ba4ef2a9eabba37fbbb2d36f4a3b5f3289073  ArasClient_1.9.2_x86_64.apk\nd2f676d61908a5ea9c1665dc5d3fe3e7b7455ba9bff538babfc3ae4727fac17b  ArasClient_1.9.2_x86.apk\nd14412ef4f9b85dce869a43744ff1b3d8f15bb5bc61b483fe6d5957d7b4b390e  ArasClient_1.9.2_universal.apk\n```\n\n",
+          "arm64_apks": [
+            {
+              "name": "ArasClient_1.9.2_arm64-v8a.apk",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.2/ArasClient_1.9.2_arm64-v8a.apk",
+              "size": 65984966
+            }
+          ],
+          "assets": [
+            {
+              "name": "ArasClient_1.9.2_arm64-v8a.apk",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.2/ArasClient_1.9.2_arm64-v8a.apk",
+              "size": 65984966
+            },
+            {
+              "name": "ArasClient_1.9.2_armeabi-v7a.apk",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.2/ArasClient_1.9.2_armeabi-v7a.apk",
+              "size": 60822971
+            },
+            {
+              "name": "ArasClient_1.9.2_universal.apk",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.2/ArasClient_1.9.2_universal.apk",
+              "size": 156385262
+            },
+            {
+              "name": "ArasClient_1.9.2_x86.apk",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.2/ArasClient_1.9.2_x86.apk",
+              "size": 40484850
+            },
+            {
+              "name": "ArasClient_1.9.2_x86_64.apk",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.2/ArasClient_1.9.2_x86_64.apk",
+              "size": 64109637
+            },
+            {
+              "name": "build-info.json",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.2/build-info.json",
+              "size": 653
+            },
+            {
+              "name": "release-notes.md",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.2/release-notes.md",
+              "size": 2011
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.2/SHA256SUMS.txt",
+              "size": 478
+            }
+          ]
+        },
+        {
           "tag": "v1.9.1",
           "title": "ArasClient 1.9.1",
           "published_at": "2026-12-08T15:55:36Z",
           "prerelease": false,
           "url": "https://github.com/ArasTey/ArasClient/releases/tag/v1.9.1",
-          "notes": "# ArasClient 1.9.1\n\nThese APKs were compiled and signed by this workflow run, from the\npinned sources — not copied off a developer machine. Take the file\nthat matches your phone; the universal build installs anywhere and is\nthe largest.\n\n## What changed\n\nSince `v1.9.0`:\n\n\n### New\n- Android TV support: the layout is scrolled back to a readable 960dp frame with overscan-safe margins, every control the D-pad can reach draws a focus ring, and each config carries a ⋮ button that opens share, edit and delete (the inline icons cannot be reached with a remote)\n\n### Fixed\n- 32-bit Android could not load the tunnel library: the daemon died with `dlopen failed: unknown reloc type 17`, the VPN key icon dropped, and the connect button spun forever. The library is rebuilt with emulated TLS, and a test plus a CI audit now reject a rebuild that brings the relocation back\n- A core or tunnel that fails to start now reports the reason and clears the spinner instead of leaving a session that never connects; a core process that dies mid-connect is detected within seconds\n- A failed or cancelled start no longer leaves the VPN interface or its key icon behind\n\n### Under the hood\n- Updated the xray core to patterniha v26.12.1: TLS record handling fix, HTTPUpgrade data-loss fix, uTLS fingerprint selection, and a batch of upstream security and stability fixes\n- Geo data now comes from the maintained FDeghy/Iran-v2ray-rules fork (Chocolate4U is inactive)\n- Fixed MASQUE server-side forwarding so client TCP/UDP flows reach the dispatcher\n\n\n## Install\n\n1. Download the APK for your architecture (`arm64-v8a` fits most modern phones).\n2. Allow installs from unknown sources for the app you downloaded with.\n3. Install. An existing ArasClient is upgraded in place: the signing key has not changed.\n\nThe in-app updater downloads these same files, so a release without\nits assets leaves people on the old version until they are attached.\n\n## Build information\n\n| | |\n|---|---|\n| versionName | `1.9.1` |\n| versionCode | `1901` (per-ABI builds use +1..+4) |\n| commit | `404e40f0ec87038eb27c53477c251c225af1d480` |\n| xray core | `ArasTey/xray-core@aras-core-26.12.1` |\n| core bindings | `ArasTey/AndroidLibXrayLite@33f200abc13762b5c79a11597f2273fdef1d21e7` |\n| Go / JDK / NDK | `1.27` / `17` / `27.2.12479018` |\n| signing certificate | `3b2a6fa9c328d002ff737976a7b384423ad844346927d208052bb49ed920b5ba` |\n| build run | [48096676613](https://github.com/ArasTey/ArasClient/actions/runs/48096676613) |\n\n## Checksums\n\n```\n92929aa6cfcd33a198dede60601f553150c1b9c192a09d865d9516cdd05208d5  ArasClient_1.9.1_arm64-v8a.apk\n52b8c351dc0c3def1492ab7d42fee27c3a16e6c40839c7064d39ff7dd6e48b44  ArasClient_1.9.1_armeabi-v7a.apk\nd672acbe5fee46541d2adbb56881a81c0510639048875a3b07f8908bab01efb9  ArasClient_1.9.1_x86_64.apk\n8280aae6a6de967b31788b605813ad0c80c2372210dab190edb958e4514cfc69  ArasClient_1.9.1_x86.apk\n9ea1e468e1281ee954330e93d2dcd842a623a6e5de129024975b34d253e9df6a  ArasClient_1.9.1_universal.apk\n```\n",
+          "notes": "# ArasClient 1.9.1\n\nThese APKs were compiled and signed by this workflow run, from the\npinned sources — not copied off a developer machine. Take the file\nthat matches your phone; the universal build installs anywhere and is\nthe largest.\n\n## What changed\n\nSince `v1.9.0`:\n\n\n### New\n- Smart MASQUE SNI Manager for Aether: AUTO tries the SNI pool over a real tunnel and keeps the first name that passes, MANUAL and CUSTOM pin one name, and DEFAULT sends the core's own. The pool is editable device-wide, the choice is saved per profile, and a scan-and-test panel shows which names actually work\n- Android TV support: the layout is scrolled back to a readable 960dp frame with overscan-safe margins, every control the D-pad can reach draws a focus ring, and each config carries a ⋮ button that opens share, edit and delete (the inline icons cannot be reached with a remote)\n\n### Fixed\n- 32-bit Android could not load the tunnel library: the daemon died with `dlopen failed: unknown reloc type 17`, the VPN key icon dropped, and the connect button spun forever. The library is rebuilt with emulated TLS, and a test plus a CI audit now reject a rebuild that brings the relocation back\n- A core or tunnel that fails to start now reports the reason and clears the spinner instead of leaving a session that never connects; a core process that dies mid-connect is detected within seconds\n- A failed or cancelled start no longer leaves the VPN interface or its key icon behind\n\n### Under the hood\n- Updated the xray core to patterniha v26.12.1: TLS record handling fix, HTTPUpgrade data-loss fix, uTLS fingerprint selection, and a batch of upstream security and stability fixes\n- Geo data now comes from the maintained FDeghy/Iran-v2ray-rules fork (Chocolate4U is inactive)\n- Fixed MASQUE server-side forwarding so client TCP/UDP flows reach the dispatcher\n\n\n## Install\n\n1. Download the APK for your architecture (`arm64-v8a` fits most modern phones).\n2. Allow installs from unknown sources for the app you downloaded with.\n3. Install. An existing ArasClient is upgraded in place: the signing key has not changed.\n\nThe in-app updater downloads these same files, so a release without\nits assets leaves people on the old version until they are attached.\n\n## Build information\n\n| | |\n|---|---|\n| versionName | `1.9.1` |\n| versionCode | `1901` (per-ABI builds use +1..+4) |\n| commit | `404e40f0ec87038eb27c53477c251c225af1d480` |\n| xray core | `ArasTey/xray-core@aras-core-26.12.1` |\n| core bindings | `ArasTey/AndroidLibXrayLite@33f200abc13762b5c79a11597f2273fdef1d21e7` |\n| Go / JDK / NDK | `1.27` / `17` / `27.2.12479018` |\n| signing certificate | `3b2a6fa9c328d002ff737976a7b384423ad844346927d208052bb49ed920b5ba` |\n| build run | [48096676613](https://github.com/ArasTey/ArasClient/actions/runs/48096676613) |\n\n## Checksums\n\n```\n92929aa6cfcd33a198dede60601f553150c1b9c192a09d865d9516cdd05208d5  ArasClient_1.9.1_arm64-v8a.apk\n52b8c351dc0c3def1492ab7d42fee27c3a16e6c40839c7064d39ff7dd6e48b44  ArasClient_1.9.1_armeabi-v7a.apk\nd672acbe5fee46541d2adbb56881a81c0510639048875a3b07f8908bab01efb9  ArasClient_1.9.1_x86_64.apk\n8280aae6a6de967b31788b605813ad0c80c2372210dab190edb958e4514cfc69  ArasClient_1.9.1_x86.apk\n9ea1e468e1281ee954330e93d2dcd842a623a6e5de129024975b34d253e9df6a  ArasClient_1.9.1_universal.apk\n```\n\n",
           "arm64_apks": [
             {
               "name": "ArasClient_1.9.1_arm64-v8a.apk",
@@ -6295,132 +6466,6 @@
               "size": 33351401
             }
           ]
-        },
-        {
-          "tag": "v1.6.5",
-          "title": "ArasClient v1.6.5 — all link schemes in Free sub",
-          "published_at": "2026-09-10T18:37:12Z",
-          "prerelease": false,
-          "url": "https://github.com/ArasTey/ArasClient/releases/tag/v1.6.5",
-          "notes": "## 🔧 Free sub: all link schemes now supported\n\nThe Free group importer now accepts **every** link type the app supports — `ss://`, `trojan://`, `vless://`, `vmess://`, `anytls://`, `awg://`, hysteria2 and more — not just a fixed list. Any config your provider posts works.\n\nAlso: base-64 decode noise on import silenced.\n\nIncludes everything from 1.6.0–1.6.4: AnyTLS, AmneziaWG 3.1, standalone tunnel, wrapped-config import, update button refetch, Free hidden in settings.\nversionCode 133\n\n**Downloads:** arm64-v8a (most phones) · armeabi-v7a (older phones) · universal",
-          "arm64_apks": [
-            {
-              "name": "ArasClient_1.6.5_arm64-v8a.apk",
-              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.6.5/ArasClient_1.6.5_arm64-v8a.apk",
-              "size": 32353242
-            }
-          ],
-          "assets": [
-            {
-              "name": "ArasClient_1.6.5_arm64-v8a.apk",
-              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.6.5/ArasClient_1.6.5_arm64-v8a.apk",
-              "size": 32353242
-            },
-            {
-              "name": "ArasClient_1.6.5_armeabi-v7a.apk",
-              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.6.5/ArasClient_1.6.5_armeabi-v7a.apk",
-              "size": 32749416
-            },
-            {
-              "name": "ArasClient_1.6.5_universal.apk",
-              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.6.5/ArasClient_1.6.5_universal.apk",
-              "size": 72852931
-            },
-            {
-              "name": "ArasClient_1.6.5_x86.apk",
-              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.6.5/ArasClient_1.6.5_x86.apk",
-              "size": 33837648
-            },
-            {
-              "name": "ArasClient_1.6.5_x86_64.apk",
-              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.6.5/ArasClient_1.6.5_x86_64.apk",
-              "size": 33339105
-            }
-          ]
-        },
-        {
-          "tag": "v1.6.3",
-          "title": "ArasClient v1.6.3 — Free sub: config.txt + sub.txt",
-          "published_at": "2026-09-10T16:34:47Z",
-          "prerelease": false,
-          "url": "https://github.com/ArasTey/ArasClient/releases/tag/v1.6.3",
-          "notes": "## 🎁 Locked Free sub — simplified\n\nTwo files in the app's `freesub/` folder (admin-controlled):\n\n- **`config.txt`** — one link per line (`vless://` `anytls://` `awg://`) imported directly into the Free group\n- **`sub.txt`** — one subscription URL; fetched at every app start, its configs fill the Free group\n\nAll Free configs are **protected**: users cannot view details, edit, share, or delete — only ping and connect. The Free group cannot be removed and appears in Subscriptions settings locked.\n\nAlso: import base-64 noise silenced; includes AnyTLS + AmneziaWG 3.1 from 1.5.x/1.6.x line.\nversionCode 131",
-          "arm64_apks": [
-            {
-              "name": "ArasClient_1.6.3_arm64-v8a.apk",
-              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.6.3/ArasClient_1.6.3_arm64-v8a.apk",
-              "size": 32352918
-            }
-          ],
-          "assets": [
-            {
-              "name": "ArasClient_1.6.3_arm64-v8a.apk",
-              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.6.3/ArasClient_1.6.3_arm64-v8a.apk",
-              "size": 32352918
-            },
-            {
-              "name": "ArasClient_1.6.3_armeabi-v7a.apk",
-              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.6.3/ArasClient_1.6.3_armeabi-v7a.apk",
-              "size": 32749088
-            },
-            {
-              "name": "ArasClient_1.6.3_universal.apk",
-              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.6.3/ArasClient_1.6.3_universal.apk",
-              "size": 72852607
-            },
-            {
-              "name": "ArasClient_1.6.3_x86.apk",
-              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.6.3/ArasClient_1.6.3_x86.apk",
-              "size": 33837324
-            },
-            {
-              "name": "ArasClient_1.6.3_x86_64.apk",
-              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.6.3/ArasClient_1.6.3_x86_64.apk",
-              "size": 33338781
-            }
-          ]
-        },
-        {
-          "tag": "v1.6.1",
-          "title": "ArasClient v1.6.1 — locked Free sub + stability",
-          "published_at": "2026-09-10T14:46:54Z",
-          "prerelease": false,
-          "url": "https://github.com/ArasTey/ArasClient/releases/tag/v1.6.1",
-          "notes": "## 🎁 Locked Free subscription\r\n\r\n- New **Free** group bundled in the app: configs ship inside the APK (`assets/freesub/`) and are synced into a locked group on every launch\r\n- Users **cannot** delete, edit, view details, or share these configs — only **ping** and **connect**\r\n- Sub settings / group info locked for the Free group\r\n\r\n## 🔧 Fixes\r\n- Double-import race fixed (sync mutex + in-flight guard)\r\n- Group tabs refresh after the Free sync\r\n- Delete guards at the data layer (batch + single delete)\r\n- Includes everything from 1.6.0 (AnyTLS + AmneziaWG 3.1, OSS build pipeline)\r\n- versionCode 129\r\n\r\n**Downloads:** arm64-v8a (most phones) · armeabi-v7a (older phones) · universal",
-          "arm64_apks": [
-            {
-              "name": "ArasClient_1.6.1_arm64-v8a.apk",
-              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.6.1/ArasClient_1.6.1_arm64-v8a.apk",
-              "size": 32351107
-            }
-          ],
-          "assets": [
-            {
-              "name": "ArasClient_1.6.1_arm64-v8a.apk",
-              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.6.1/ArasClient_1.6.1_arm64-v8a.apk",
-              "size": 32351107
-            },
-            {
-              "name": "ArasClient_1.6.1_armeabi-v7a.apk",
-              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.6.1/ArasClient_1.6.1_armeabi-v7a.apk",
-              "size": 32747277
-            },
-            {
-              "name": "ArasClient_1.6.1_universal.apk",
-              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.6.1/ArasClient_1.6.1_universal.apk",
-              "size": 72850796
-            },
-            {
-              "name": "ArasClient_1.6.1_x86.apk",
-              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.6.1/ArasClient_1.6.1_x86.apk",
-              "size": 33835513
-            },
-            {
-              "name": "ArasClient_1.6.1_x86_64.apk",
-              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.6.1/ArasClient_1.6.1_x86_64.apk",
-              "size": 33336970
-            }
-          ]
         }
       ]
     },
@@ -6430,6 +6475,657 @@
       "installed_version": "2.6.75",
       "error": null,
       "releases": [
+        {
+          "tag": "v2.7.3",
+          "title": "Shroudly v2.7.3",
+          "published_at": "2026-12-12T23:06:57Z",
+          "prerelease": false,
+          "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.3",
+          "notes": "## Shroudly 2.7.3\n\n**Shroudly now runs on a router: set it up once, and every phone, console, TV and computer on the network gets past the blocks with nothing installed on it.**\n\n### On a router\n- One line on the router (over SSH) sets it up:\n  `wget -O- https://github.com/umutxyp/Shroudly/releases/latest/download/shroudly-router-install.sh | sh`\n  Where github.com is blocked: `wget -O- https://shroudly.codeshare.me/dl/shroudly-router-install.sh | sh`\n- It runs on OpenWrt (GL.iNet routers too), Keenetic with Entware, ASUS with Asuswrt-Merlin, and any Linux box that routes the network (Raspberry Pi, a mini PC, a home server). Builds for every router processor in use: MIPS (both byte orders), ARMv6/ARMv7, ARM64, x86 and x86-64, each about 170 KB to download.\n- The installer finds the router's system and processor, checks the download against its checksum, installs the kernel parts it needs (NFQUEUE for iptables or nftables), turns off the hardware fast path where it would let traffic skip Shroudly (it tells you, and `--remove` puts it back), starts Shroudly at boot, and puts its rules back after a firewall reload.\n- It then tests a few blocked sites before and after. If they still fail, it turns on the TLS record split by itself and tests again, then tells you plainly what works and what does not.\n- `sh shroudly-router-install.sh --status` shows whether it runs and what it does; `--remove` takes everything off and puts the router back as it was.\n- Locked modems from a provider, without SSH or a way to run programs, cannot run it (nor anything like it). The way around them is a Raspberry Pi or an OpenWrt router behind the modem; the README lists what works: [On a router](https://github.com/umutxyp/Shroudly#on-a-router).\n- The router keeps only the first packets of each web connection and the connections whose record it split, so the rest of the traffic does not slow down.\n\n### Advanced mode keeps the line's full speed (Windows, Linux)\n- With the TLS record split on (the Windows default since 2.7.2), Advanced mode used to look at every HTTPS packet of every program, downloads included, to keep the numbers of the split connections in step. Now it opens a second hook only for the connections it actually split, by their local port, and leaves everything else alone. In the Windows lab, a 30 MB download through Shroudly's engine no longer passes through Advanced mode's main hook.\n- On Linux too, with the record split on, Advanced mode no longer takes every incoming HTTPS packet: only the first 12 packets of a web connection, and the connections it split.\n\n### Oblivious DNS (ODoH, issue #126)\n- Settings → DNS server has a new kind: Oblivious DoH (RFC 9230). Your lookup is sealed for the DNS server (HPKE) and sent through a relay: the relay sees who you are but not what you look up, the DNS server sees the question but not who asked.\n- Type the server (for example `odoh.cloudflare-dns.com`); Shroudly picks a working relay. You can name your own relay too: `odoh.cloudflare-dns.com https://your-relay/proxy`.\n\n### Tests\n- Linux router lab: a client behind a router running Shroudly with `--router`, a censor on the far side. Sites load through it with iptables and with nftables, with and without the record split; the counters show only the first packets were queued.\n- Windows lab: a 30 MB download with the record split on; the main hook must see almost none of it, the grown-connections hook must carry the split connections.\n- ODoH: the HPKE part checked against the RFC 9180 test vectors, and a full query sealed and opened again.\n- The router installer is checked with shellcheck as a plain POSIX shell script (routers have no bash).\n\n2.7.2's notes: [v2.7.2](https://github.com/umutxyp/Shroudly/releases/tag/v2.7.2).\n",
+          "arm64_apks": [
+            {
+              "name": "Shroudly-2.7.3-Android-arm64.apk",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/Shroudly-2.7.3-Android-arm64.apk",
+              "size": 12171125
+            }
+          ],
+          "assets": [
+            {
+              "name": "latest-linux-arm.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/latest-linux-arm.yml",
+              "size": 576
+            },
+            {
+              "name": "latest-linux-arm64.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/latest-linux-arm64.yml",
+              "size": 406
+            },
+            {
+              "name": "latest-linux.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/latest-linux.yml",
+              "size": 911
+            },
+            {
+              "name": "latest-mac.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/latest-mac.yml",
+              "size": 566
+            },
+            {
+              "name": "latest.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/latest.yml",
+              "size": 680
+            },
+            {
+              "name": "legacy-linux.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/legacy-linux.yml",
+              "size": 725
+            },
+            {
+              "name": "legacy.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/legacy.yml",
+              "size": 347
+            },
+            {
+              "name": "Shroudly-2.7.3-Android-arm64.apk",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/Shroudly-2.7.3-Android-arm64.apk",
+              "size": 12171125
+            },
+            {
+              "name": "Shroudly-2.7.3-Android-lite.apk",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/Shroudly-2.7.3-Android-lite.apk",
+              "size": 3415854
+            },
+            {
+              "name": "Shroudly-2.7.3-Android.apk",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/Shroudly-2.7.3-Android.apk",
+              "size": 32117445
+            },
+            {
+              "name": "Shroudly-2.7.3-iOS.ipa",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/Shroudly-2.7.3-iOS.ipa",
+              "size": 8515029
+            },
+            {
+              "name": "Shroudly-2.7.3-Linux-amd64.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/Shroudly-2.7.3-Linux-amd64.deb",
+              "size": 50874096
+            },
+            {
+              "name": "Shroudly-2.7.3-Linux-arm64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/Shroudly-2.7.3-Linux-arm64.AppImage",
+              "size": 62090842
+            },
+            {
+              "name": "Shroudly-2.7.3-Linux-arm64.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/Shroudly-2.7.3-Linux-arm64.deb",
+              "size": 49216368
+            },
+            {
+              "name": "Shroudly-2.7.3-Linux-Compat-amd64.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/Shroudly-2.7.3-Linux-Compat-amd64.deb",
+              "size": 97934768
+            },
+            {
+              "name": "Shroudly-2.7.3-Linux-Compat-arm64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/Shroudly-2.7.3-Linux-Compat-arm64.AppImage",
+              "size": 116241302
+            },
+            {
+              "name": "Shroudly-2.7.3-Linux-Compat-armv7l.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/Shroudly-2.7.3-Linux-Compat-armv7l.AppImage",
+              "size": 115304141
+            },
+            {
+              "name": "Shroudly-2.7.3-Linux-Compat-armv7l.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/Shroudly-2.7.3-Linux-Compat-armv7l.deb",
+              "size": 95787300
+            },
+            {
+              "name": "Shroudly-2.7.3-Linux-Compat-x64.pacman",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/Shroudly-2.7.3-Linux-Compat-x64.pacman",
+              "size": 89438020
+            },
+            {
+              "name": "Shroudly-2.7.3-Linux-Compat-x86_64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/Shroudly-2.7.3-Linux-Compat-x86_64.AppImage",
+              "size": 116119663
+            },
+            {
+              "name": "Shroudly-2.7.3-Linux-Compat-x86_64.rpm",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/Shroudly-2.7.3-Linux-Compat-x86_64.rpm",
+              "size": 85693262
+            },
+            {
+              "name": "Shroudly-2.7.3-Linux-x64.pacman",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/Shroudly-2.7.3-Linux-x64.pacman",
+              "size": 45888564
+            },
+            {
+              "name": "Shroudly-2.7.3-Linux-x86_64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/Shroudly-2.7.3-Linux-x86_64.AppImage",
+              "size": 62905118
+            },
+            {
+              "name": "Shroudly-2.7.3-Linux-x86_64.rpm",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/Shroudly-2.7.3-Linux-x86_64.rpm",
+              "size": 44915777
+            },
+            {
+              "name": "Shroudly-2.7.3-macOS-arm64.dmg",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/Shroudly-2.7.3-macOS-arm64.dmg",
+              "size": 56733632
+            },
+            {
+              "name": "Shroudly-2.7.3-macOS-arm64.zip",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/Shroudly-2.7.3-macOS-arm64.zip",
+              "size": 57296748
+            },
+            {
+              "name": "Shroudly-2.7.3-macOS-x64.dmg",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/Shroudly-2.7.3-macOS-x64.dmg",
+              "size": 59464250
+            },
+            {
+              "name": "Shroudly-2.7.3-macOS-x64.zip",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/Shroudly-2.7.3-macOS-x64.zip",
+              "size": 60035532
+            },
+            {
+              "name": "Shroudly-2.7.3-OldLinux-amd64.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/Shroudly-2.7.3-OldLinux-amd64.deb",
+              "size": 75720268
+            },
+            {
+              "name": "Shroudly-2.7.3-OldLinux-x86_64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/Shroudly-2.7.3-OldLinux-x86_64.AppImage",
+              "size": 88581312
+            },
+            {
+              "name": "Shroudly-2.7.3-OldLinux-x86_64.rpm",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/Shroudly-2.7.3-OldLinux-x86_64.rpm",
+              "size": 66859169
+            },
+            {
+              "name": "Shroudly-2.7.3-Windows-arm64-Setup.exe",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/Shroudly-2.7.3-Windows-arm64-Setup.exe",
+              "size": 33422123
+            },
+            {
+              "name": "Shroudly-2.7.3-Windows-ia32-Setup.exe",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/Shroudly-2.7.3-Windows-ia32-Setup.exe",
+              "size": 34397399
+            },
+            {
+              "name": "Shroudly-2.7.3-Windows-x64-Setup.exe",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/Shroudly-2.7.3-Windows-x64-Setup.exe",
+              "size": 36800930
+            },
+            {
+              "name": "Shroudly-2.7.3-Windows7-8-Setup.exe",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/Shroudly-2.7.3-Windows7-8-Setup.exe",
+              "size": 132940916
+            },
+            {
+              "name": "shroudly-router-aarch64.gz",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/shroudly-router-aarch64.gz",
+              "size": 176187
+            },
+            {
+              "name": "shroudly-router-armv6.gz",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/shroudly-router-armv6.gz",
+              "size": 168358
+            },
+            {
+              "name": "shroudly-router-armv7.gz",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/shroudly-router-armv7.gz",
+              "size": 161231
+            },
+            {
+              "name": "shroudly-router-i386.gz",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/shroudly-router-i386.gz",
+              "size": 164069
+            },
+            {
+              "name": "shroudly-router-install.sh",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/shroudly-router-install.sh",
+              "size": 24585
+            },
+            {
+              "name": "shroudly-router-mips.gz",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/shroudly-router-mips.gz",
+              "size": 190802
+            },
+            {
+              "name": "shroudly-router-mipsel.gz",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/shroudly-router-mipsel.gz",
+              "size": 189928
+            },
+            {
+              "name": "shroudly-router-x86_64.gz",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/shroudly-router-x86_64.gz",
+              "size": 168313
+            },
+            {
+              "name": "shroudly-router.sha256",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/shroudly-router.sha256",
+              "size": 618
+            },
+            {
+              "name": "tauri-linux-arm64.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/tauri-linux-arm64.yml",
+              "size": 584
+            },
+            {
+              "name": "tauri-linux.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/tauri-linux.yml",
+              "size": 908
+            }
+          ]
+        },
+        {
+          "tag": "v2.7.2",
+          "title": "Shroudly v2.7.2",
+          "published_at": "2026-12-12T19:55:27Z",
+          "prerelease": false,
+          "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.2",
+          "notes": "## Shroudly 2.7.2\n\n**On Windows, Advanced mode now gets games and programs that go around Shroudly through networks that put the whole connection back together before they read it (TTNet, Superonline). The Riot Client is one of them.**\n\n### Advanced mode on networks that read whole connections (Windows)\n- Some programs never use a proxy: games, launchers, the Riot Client in places. Advanced mode reaches them at the packet layer. It sends a decoy before the first request and cuts the request so that no piece holds the whole site name. Networks like TTNet and Superonline put the pieces back together before they read the name, so the cut does not fool them. On a TTNet line with Advanced mode on, the Riot Client was cut off at the handshake. The same name opened through Shroudly's engine, which splits the TLS record itself (`tlsrec-sni-mid`).\n- Advanced mode now splits the TLS record too (tlsrec, issue #48), on by default on Windows. The first request becomes two TLS records with the name across the border between them. A filter that reads one record at a time never sees the whole name, even after it puts the stream back together.\n- This was on by default once before, in 2.6.29. It grew the engine's own connections a second time, and nearly every site through Shroudly failed. It went back to opt-in. Now Advanced mode looks up whose connection a first request belongs to in Windows' own connection table. A connection of Shroudly's engine keeps exactly what the engine sent, with the technique the engine found for that site. A request already split into records is never split again, on any system.\n- A server that the usual way does not open still gets the stronger way (2.6.85). A connection whose record already grew is not changed on a resend.\n- The table that keeps the grown connections' numbers in step is now looked up by hash, not by walking all 4096 entries. With the record split on, every HTTPS packet of every program goes through it, downloads included.\n- To turn it off, set `advancedTlsRec` to `false` in the settings file. The signed remote settings can also turn the default off (`advancedTlsRec: false` in remote.json) without a new release; a user's own setting still wins. On macOS and Linux it stays the user's choice: there Advanced mode cannot yet tell the engine's connections apart.\n\n### Tests\n- Windows lab, real sites: with the record split on, sites load directly, and through the engine with its cut and with its own record split. A 30 MB download is timed. The engine reports how many requests it split (`grown`), how many it left because they were the engine's (`grow_own`), and how many were already split (`grow_split`).\n- Linux lab, behind a censor that puts the stream back together: the engine runs as the proxy beside Advanced mode with the record split on, once for each of its techniques that cut or split the record. Both names load through it.\n- Engine unit tests for the hashed table (thousands of connections, ends in the middle of a chain), the one-record check, the \"went the stronger way\" lookup and the engine's program names.\n\n2.7.1's notes: [v2.7.1](https://github.com/umutxyp/Shroudly/releases/tag/v2.7.1).\n",
+          "arm64_apks": [
+            {
+              "name": "Shroudly-2.7.2-Android-arm64.apk",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/Shroudly-2.7.2-Android-arm64.apk",
+              "size": 12171069
+            }
+          ],
+          "assets": [
+            {
+              "name": "latest-linux-arm.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/latest-linux-arm.yml",
+              "size": 576
+            },
+            {
+              "name": "latest-linux-arm64.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/latest-linux-arm64.yml",
+              "size": 406
+            },
+            {
+              "name": "latest-linux.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/latest-linux.yml",
+              "size": 911
+            },
+            {
+              "name": "latest-mac.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/latest-mac.yml",
+              "size": 566
+            },
+            {
+              "name": "latest.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/latest.yml",
+              "size": 680
+            },
+            {
+              "name": "legacy-linux.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/legacy-linux.yml",
+              "size": 725
+            },
+            {
+              "name": "legacy.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/legacy.yml",
+              "size": 347
+            },
+            {
+              "name": "Shroudly-2.7.2-Android-arm64.apk",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/Shroudly-2.7.2-Android-arm64.apk",
+              "size": 12171069
+            },
+            {
+              "name": "Shroudly-2.7.2-Android-lite.apk",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/Shroudly-2.7.2-Android-lite.apk",
+              "size": 3415626
+            },
+            {
+              "name": "Shroudly-2.7.2-Android.apk",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/Shroudly-2.7.2-Android.apk",
+              "size": 32117213
+            },
+            {
+              "name": "Shroudly-2.7.2-iOS.ipa",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/Shroudly-2.7.2-iOS.ipa",
+              "size": 8514998
+            },
+            {
+              "name": "Shroudly-2.7.2-Linux-amd64.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/Shroudly-2.7.2-Linux-amd64.deb",
+              "size": 50868540
+            },
+            {
+              "name": "Shroudly-2.7.2-Linux-arm64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/Shroudly-2.7.2-Linux-arm64.AppImage",
+              "size": 62046250
+            },
+            {
+              "name": "Shroudly-2.7.2-Linux-arm64.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/Shroudly-2.7.2-Linux-arm64.deb",
+              "size": 49169316
+            },
+            {
+              "name": "Shroudly-2.7.2-Linux-Compat-amd64.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/Shroudly-2.7.2-Linux-Compat-amd64.deb",
+              "size": 97859132
+            },
+            {
+              "name": "Shroudly-2.7.2-Linux-Compat-arm64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/Shroudly-2.7.2-Linux-Compat-arm64.AppImage",
+              "size": 116212878
+            },
+            {
+              "name": "Shroudly-2.7.2-Linux-Compat-armv7l.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/Shroudly-2.7.2-Linux-Compat-armv7l.AppImage",
+              "size": 115287777
+            },
+            {
+              "name": "Shroudly-2.7.2-Linux-Compat-armv7l.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/Shroudly-2.7.2-Linux-Compat-armv7l.deb",
+              "size": 95708008
+            },
+            {
+              "name": "Shroudly-2.7.2-Linux-Compat-x64.pacman",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/Shroudly-2.7.2-Linux-Compat-x64.pacman",
+              "size": 89419356
+            },
+            {
+              "name": "Shroudly-2.7.2-Linux-Compat-x86_64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/Shroudly-2.7.2-Linux-Compat-x86_64.AppImage",
+              "size": 116086902
+            },
+            {
+              "name": "Shroudly-2.7.2-Linux-Compat-x86_64.rpm",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/Shroudly-2.7.2-Linux-Compat-x86_64.rpm",
+              "size": 85672942
+            },
+            {
+              "name": "Shroudly-2.7.2-Linux-x64.pacman",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/Shroudly-2.7.2-Linux-x64.pacman",
+              "size": 45897060
+            },
+            {
+              "name": "Shroudly-2.7.2-Linux-x86_64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/Shroudly-2.7.2-Linux-x86_64.AppImage",
+              "size": 62856075
+            },
+            {
+              "name": "Shroudly-2.7.2-Linux-x86_64.rpm",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/Shroudly-2.7.2-Linux-x86_64.rpm",
+              "size": 44891429
+            },
+            {
+              "name": "Shroudly-2.7.2-macOS-arm64.dmg",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/Shroudly-2.7.2-macOS-arm64.dmg",
+              "size": 56693422
+            },
+            {
+              "name": "Shroudly-2.7.2-macOS-arm64.zip",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/Shroudly-2.7.2-macOS-arm64.zip",
+              "size": 57262167
+            },
+            {
+              "name": "Shroudly-2.7.2-macOS-x64.dmg",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/Shroudly-2.7.2-macOS-x64.dmg",
+              "size": 59422137
+            },
+            {
+              "name": "Shroudly-2.7.2-macOS-x64.zip",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/Shroudly-2.7.2-macOS-x64.zip",
+              "size": 60002117
+            },
+            {
+              "name": "Shroudly-2.7.2-OldLinux-amd64.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/Shroudly-2.7.2-OldLinux-amd64.deb",
+              "size": 75680844
+            },
+            {
+              "name": "Shroudly-2.7.2-OldLinux-x86_64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/Shroudly-2.7.2-OldLinux-x86_64.AppImage",
+              "size": 88552665
+            },
+            {
+              "name": "Shroudly-2.7.2-OldLinux-x86_64.rpm",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/Shroudly-2.7.2-OldLinux-x86_64.rpm",
+              "size": 66827349
+            },
+            {
+              "name": "Shroudly-2.7.2-Windows-arm64-Setup.exe",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/Shroudly-2.7.2-Windows-arm64-Setup.exe",
+              "size": 33395148
+            },
+            {
+              "name": "Shroudly-2.7.2-Windows-ia32-Setup.exe",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/Shroudly-2.7.2-Windows-ia32-Setup.exe",
+              "size": 34379710
+            },
+            {
+              "name": "Shroudly-2.7.2-Windows-x64-Setup.exe",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/Shroudly-2.7.2-Windows-x64-Setup.exe",
+              "size": 36781553
+            },
+            {
+              "name": "Shroudly-2.7.2-Windows7-8-Setup.exe",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/Shroudly-2.7.2-Windows7-8-Setup.exe",
+              "size": 132950999
+            },
+            {
+              "name": "tauri-linux-arm64.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/tauri-linux-arm64.yml",
+              "size": 584
+            },
+            {
+              "name": "tauri-linux.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/tauri-linux.yml",
+              "size": 908
+            }
+          ]
+        },
+        {
+          "tag": "v2.7.1",
+          "title": "Shroudly v2.7.1",
+          "published_at": "2026-12-12T20:14:44Z",
+          "prerelease": false,
+          "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.1",
+          "notes": "## Shroudly 2.7.1\n\n**Tor downloads where github.com and torproject.org are both blocked, and a Tor Browser beside Shroudly no longer holds back its last way out (issue #123). League of Legends and VALORANT start again where the network blocks the Riot Client but not Riot's website.**\n\n### Tor on networks that block GitHub and the Tor Project (Windows, macOS, Linux)\n- The computers fetch Tor the first time a site needs it. Its sources were this repository's release (github.com), the Tor Project's archive and dist.torproject.org. A network that cuts github.com and torproject.org by address left none of them: every try ended in \"SOCKS connect failed\", and dist.torproject.org answered 404, as it keeps only the newest Tor Browser.\n- The same files now also come from this repository's `tor-files` branch, through raw.githubusercontent.com. That name is served by Fastly, not from github.com's addresses, and Shroudly already reads its remote settings there. Where that name is cut too, the request goes through another Fastly site (www.python.org, pypi.org, www.fastly.com, www.ted.com), as the site list and the ad list already do.\n- Whichever way it comes, a file is used only if its SHA-256 is the one pinned from the Tor Project's signed list. `scripts/tor-files-branch.sh` puts a pinned version into the branch, after the same check.\n\n### A Tor Browser is not \"another tool in the way\" (every computer)\n- A Tor running beside Shroudly (the Tor Browser, a Tor of your own) was counted like a VPN or another bypass tool. The app said to close it, and Shroudly's own Tor was never started while it ran, whatever the site needed.\n- Tor only carries the programs set to use it, so it changes none of Shroudly's connections. It is now named in the log and the report (\"it does not interfere\"), and nothing more. Shroudly's own Tor runs on its own port and folder beside it.\n\n### League of Legends and VALORANT where the network blocks the Riot Client (Windows, macOS)\n- Whether a network blocks Riot was judged by Riot's website alone (www.leagueoflegends.com). A TTNet line left the website open and cut the name the Riot Client goes to first (clientconfig.rpg.riotgames.com) at the handshake. Shroudly took Riot for open and sent its sign-in and games straight out, around itself, into the block: \"no internet connection\" while the Riot Client fetched a required update.\n- The Riot Client's own names (its settings, the sign-in) are now asked about too. One of them blocked: Riot is blocked here, and its programs go through Shroudly, as they do where the website is blocked.\n- A check made while Advanced mode's packet driver is at work goes out with its decoys, so \"opens\" then means \"opens with Advanced mode\", not \"opens on the bare network\". A service found open that way is no longer sent around Shroudly: Vanguard has the driver unloaded while a game runs, and the game would be on the bare network. The log says \"with Advanced mode on\".\n- The first names a Riot program asks for through Games and apps mode are logged with the way each went, so a report shows what the client did.\n- A service found open earlier is looked at again when the engine needs a technique for one of its names, or sees it cut: that name is asked about itself, once. Blocked, the service goes through Shroudly again at once (Discord, Roblox and Riot alike).\n- Where Riot is open, the program proxy of Games and apps mode now sends its names straight out too, as the system proxy (PAC) already did. Up to 2.7.0 only one of the two knew, so the same name could go two ways.\n- Riot's client is found installed by its own folder for the user too (a client on another drive), and the first request a Riot program makes through Games and apps mode starts the check.\n- Restart the Riot Client once after updating (quit it from the tray), so it picks the route up.\n- From the logs of one report; the reporter could not try the last build. If League or VALORANT still say \"no internet connection\" for you on 2.7.1, please send the log (Logs → Save logs) a minute after the error.\n\n### Updates\n- 2.6.97 to 2.6.99 cannot download an update by themselves (fixed in 2.7.0). They show \"2.7.1-download-at-shroudly.codeshare.me\" as the new version: install 2.7.1 once from [codeshare.me](https://codeshare.me/projects/shroudly#download). 2.7.0 and every other version update by themselves.\n\n### Tests\n- Autopilot: a service's other names are asked about after its own; one blocked is the verdict, by that name; a name the engine needed a technique for while the service counted as open is asked about itself once, and a blocked answer ends the \"open\" verdict. The Riot Client's per-user folder on Windows.\n- Program proxy: the direct list is set once (the same list again changes nothing); Riot's names and their subdomains go straight, look-alikes (riotgames.com.evil.example, notriotgames.com) and other names through the engine; emptied when Riot is found blocked, it drops every remembered decision and Riot goes through the engine again.\n- Diagnostics: a Tor of the user's, the Tor Browser and a second tor.exe are named, never as a conflict, so they neither warn nor hold back the last way out; Shroudly's own tor.exe is not named at all.\n- Tor download: a source whose name is cut is asked for through its front (the front's name in the ClientHello and its certificate checked, the source's in Host); what comes through a front is refused when its SHA-256 differs; the order of the sources. Checked by hand against the real raw.githubusercontent.com, directly and through www.python.org: the pinned SHA-256.\n\n### Downloads\n| OS | Intel / AMD (x64) | ARM |\n|----|-------------------|-----|\n| Windows 10 / 11 | `Shroudly-2.7.1-Windows-x64-Setup.exe` · 32-bit: `Shroudly-2.7.1-Windows-ia32-Setup.exe` | `Shroudly-2.7.1-Windows-arm64-Setup.exe` |\n| **Windows 7 / 8 / 8.1** | `Shroudly-2.7.1-Windows7-8-Setup.exe` (32- and 64-bit) | |\n| macOS 12+ | `Shroudly-2.7.1-macOS-x64.dmg` (Intel) | `Shroudly-2.7.1-macOS-arm64.dmg` (Apple Silicon) |\n| Debian / Ubuntu (22.04, Debian 12 and later) | `Shroudly-2.7.1-Linux-amd64.deb` | `Shroudly-2.7.1-Linux-arm64.deb` |\n| Arch / Manjaro | `Shroudly-2.7.1-Linux-x64.pacman` | AppImage |\n| Fedora / openSUSE | `Shroudly-2.7.1-Linux-x86_64.rpm` | AppImage |\n| Any distribution with WebKitGTK 4.1 | `Shroudly-2.7.1-Linux-x86_64.AppImage` | `Shroudly-2.7.1-Linux-arm64.AppImage` |\n| **Older Linux** (Ubuntu 18.04/20.04, Debian 10/11, RHEL 8/9) | `Shroudly-2.7.1-Linux-Compat-x86_64.AppImage` · `-Linux-Compat-amd64.deb` · `-Linux-Compat-x86_64.rpm` · `-Linux-Compat-x64.pacman` | `Shroudly-2.7.1-Linux-Compat-arm64.AppImage` |\n| **Old Linux** (CentOS / RHEL 7, Debian 9, Ubuntu 16.04) | `Shroudly-2.7.1-OldLinux-x86_64.AppImage` · `Shroudly-2.7.1-OldLinux-amd64.deb` · `Shroudly-2.7.1-OldLinux-x86_64.rpm` | |\n| 32-bit ARM (armhf) | | `Shroudly-2.7.1-Linux-Compat-armv7l.AppImage` · `Shroudly-2.7.1-Linux-Compat-armv7l.deb` |\n| **Android 8+, Android TV, Google TV** | `Shroudly-2.7.1-Android.apk` (one APK for every device) | same |\n| Android, smaller | `Shroudly-2.7.1-Android-arm64.apk` (64-bit ARM phones only, most of them) · `Shroudly-2.7.1-Android-lite.apk` (every phone, without Tor) | same |\n| **iPhone / iPad (iOS 16+), Mac (macOS 13+)** | | [Get it on the App Store](https://apps.apple.com/app/id6830329471) (iPhone, iPad and Mac) · 2.7.1 with the TestFlight testers first · `Shroudly-2.7.1-iOS.ipa` for TrollStore · Apple TV (tvOS 17+): TestFlight testers |\n| **Google Play** (Android, Android TV) | [Get it on Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) | same |\n| **A Linux server** | [one line](https://github.com/umutxyp/Shroudly#on-a-server) | same |\n",
+          "arm64_apks": [
+            {
+              "name": "Shroudly-2.7.1-Android-arm64.apk",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/Shroudly-2.7.1-Android-arm64.apk",
+              "size": 12171069
+            }
+          ],
+          "assets": [
+            {
+              "name": "latest-linux-arm.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/latest-linux-arm.yml",
+              "size": 576
+            },
+            {
+              "name": "latest-linux-arm64.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/latest-linux-arm64.yml",
+              "size": 406
+            },
+            {
+              "name": "latest-linux.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/latest-linux.yml",
+              "size": 911
+            },
+            {
+              "name": "latest-mac.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/latest-mac.yml",
+              "size": 566
+            },
+            {
+              "name": "latest.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/latest.yml",
+              "size": 680
+            },
+            {
+              "name": "legacy-linux.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/legacy-linux.yml",
+              "size": 725
+            },
+            {
+              "name": "legacy.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/legacy.yml",
+              "size": 347
+            },
+            {
+              "name": "Shroudly-2.7.1-Android-arm64.apk",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/Shroudly-2.7.1-Android-arm64.apk",
+              "size": 12171069
+            },
+            {
+              "name": "Shroudly-2.7.1-Android-lite.apk",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/Shroudly-2.7.1-Android-lite.apk",
+              "size": 3415622
+            },
+            {
+              "name": "Shroudly-2.7.1-Android.apk",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/Shroudly-2.7.1-Android.apk",
+              "size": 32117213
+            },
+            {
+              "name": "Shroudly-2.7.1-iOS.ipa",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/Shroudly-2.7.1-iOS.ipa",
+              "size": 8514976
+            },
+            {
+              "name": "Shroudly-2.7.1-Linux-amd64.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/Shroudly-2.7.1-Linux-amd64.deb",
+              "size": 50841232
+            },
+            {
+              "name": "Shroudly-2.7.1-Linux-arm64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/Shroudly-2.7.1-Linux-arm64.AppImage",
+              "size": 62034065
+            },
+            {
+              "name": "Shroudly-2.7.1-Linux-arm64.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/Shroudly-2.7.1-Linux-arm64.deb",
+              "size": 49216784
+            },
+            {
+              "name": "Shroudly-2.7.1-Linux-Compat-amd64.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/Shroudly-2.7.1-Linux-Compat-amd64.deb",
+              "size": 97888284
+            },
+            {
+              "name": "Shroudly-2.7.1-Linux-Compat-arm64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/Shroudly-2.7.1-Linux-Compat-arm64.AppImage",
+              "size": 116196325
+            },
+            {
+              "name": "Shroudly-2.7.1-Linux-Compat-armv7l.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/Shroudly-2.7.1-Linux-Compat-armv7l.AppImage",
+              "size": 115279508
+            },
+            {
+              "name": "Shroudly-2.7.1-Linux-Compat-armv7l.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/Shroudly-2.7.1-Linux-Compat-armv7l.deb",
+              "size": 95729316
+            },
+            {
+              "name": "Shroudly-2.7.1-Linux-Compat-x64.pacman",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/Shroudly-2.7.1-Linux-Compat-x64.pacman",
+              "size": 89424708
+            },
+            {
+              "name": "Shroudly-2.7.1-Linux-Compat-x86_64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/Shroudly-2.7.1-Linux-Compat-x86_64.AppImage",
+              "size": 116078652
+            },
+            {
+              "name": "Shroudly-2.7.1-Linux-Compat-x86_64.rpm",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/Shroudly-2.7.1-Linux-Compat-x86_64.rpm",
+              "size": 85660354
+            },
+            {
+              "name": "Shroudly-2.7.1-Linux-x64.pacman",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/Shroudly-2.7.1-Linux-x64.pacman",
+              "size": 45883096
+            },
+            {
+              "name": "Shroudly-2.7.1-Linux-x86_64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/Shroudly-2.7.1-Linux-x86_64.AppImage",
+              "size": 62844156
+            },
+            {
+              "name": "Shroudly-2.7.1-Linux-x86_64.rpm",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/Shroudly-2.7.1-Linux-x86_64.rpm",
+              "size": 44887789
+            },
+            {
+              "name": "Shroudly-2.7.1-macOS-arm64.dmg",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/Shroudly-2.7.1-macOS-arm64.dmg",
+              "size": 56692809
+            },
+            {
+              "name": "Shroudly-2.7.1-macOS-arm64.zip",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/Shroudly-2.7.1-macOS-arm64.zip",
+              "size": 57256156
+            },
+            {
+              "name": "Shroudly-2.7.1-macOS-x64.dmg",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/Shroudly-2.7.1-macOS-x64.dmg",
+              "size": 59403391
+            },
+            {
+              "name": "Shroudly-2.7.1-macOS-x64.zip",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/Shroudly-2.7.1-macOS-x64.zip",
+              "size": 59993124
+            },
+            {
+              "name": "Shroudly-2.7.1-OldLinux-amd64.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/Shroudly-2.7.1-OldLinux-amd64.deb",
+              "size": 75673300
+            },
+            {
+              "name": "Shroudly-2.7.1-OldLinux-x86_64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/Shroudly-2.7.1-OldLinux-x86_64.AppImage",
+              "size": 88540312
+            },
+            {
+              "name": "Shroudly-2.7.1-OldLinux-x86_64.rpm",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/Shroudly-2.7.1-OldLinux-x86_64.rpm",
+              "size": 66818169
+            },
+            {
+              "name": "Shroudly-2.7.1-Windows-arm64-Setup.exe",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/Shroudly-2.7.1-Windows-arm64-Setup.exe",
+              "size": 33391329
+            },
+            {
+              "name": "Shroudly-2.7.1-Windows-ia32-Setup.exe",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/Shroudly-2.7.1-Windows-ia32-Setup.exe",
+              "size": 34372911
+            },
+            {
+              "name": "Shroudly-2.7.1-Windows-x64-Setup.exe",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/Shroudly-2.7.1-Windows-x64-Setup.exe",
+              "size": 36772539
+            },
+            {
+              "name": "Shroudly-2.7.1-Windows7-8-Setup.exe",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/Shroudly-2.7.1-Windows7-8-Setup.exe",
+              "size": 132906242
+            },
+            {
+              "name": "tauri-linux-arm64.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/tauri-linux-arm64.yml",
+              "size": 584
+            },
+            {
+              "name": "tauri-linux.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/tauri-linux.yml",
+              "size": 908
+            }
+          ]
+        },
         {
           "tag": "v2.7.0",
           "title": "Shroudly v2.7.0",
@@ -9083,346 +9779,6 @@
               "size": 132690312
             }
           ]
-        },
-        {
-          "tag": "v2.6.80",
-          "title": "Shroudly v2.6.80",
-          "published_at": "2026-11-16T00:09:23Z",
-          "prerelease": false,
-          "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.6.80",
-          "notes": "## Shroudly 2.6.80\n\n**QUIC turned off is refused on the spot on every system; the country is read from the time zone first; \"Something not working?\" only after Shroudly itself went wrong; a Roblox installer from the browser goes through Shroudly by itself; Tor 16.0.1.**\n\n### Every system\n- QUIC turned off (the default on phones, \"QUIC to TCP\" in the desktop's Advanced mode): an app's or a program's QUIC Initial is now answered on the spot with a Version Negotiation that offers no real version, so it gives QUIC up at once and uses TCP. Dropped unanswered, apps first waited for QUIC's own timeout: Instagram's comments opened late, or minutes later, in Turkey. On Android, iPhone, iPad and the Mac the engine answers it; on Windows and Linux in Advanced mode the packet layer does. Nothing of it goes out to the network, as before.\n- The country Shroudly takes you to be in (its decoy names, the national-network check) is now read from the time zone first, and only then from a shutdown seen before; a site of another country answering alone no longer counts as a national-only network. One had made a phone in Turkey \"Iranian\" for good.\n\n- \"Something not working?\" shows only after Shroudly itself went wrong (protection could not start, the engine ended or stuck, apps or browsers not getting through it), for a day, and goes again once a report is sent; in every country. A network down, a blocked address or a refused permission does not count.\n- Tor 16.0.1 (was 16.0) on Windows, macOS, Linux and Android, with the Snowflake and bridge fixes it brings.\n\n### Desktop\n- A Roblox installer started from the browser, before Roblox is installed, goes around the system proxy; on a network that blocks Roblox (by DNS or otherwise) it failed. Shroudly now checks at once when it sees one running, turns Games and apps mode on where Roblox is blocked, and starts the installer again through itself.\n\n### Android, iPhone, iPad and the Mac\n- When the system ends Shroudly to save memory or battery while protection is on and starts it again, the log now says so; a report showed only the engine starting over and over (Roblox during a WhatsApp call).\n- Android: the explanation under \"Only listed sites\" is behind its title's (i), as every other section's, and About no longer repeats Settings (the bar's gear opens them; issue #47). The Play build carries androidx.fragment 1.9.1.\n\n### Downloads\n| OS | Intel / AMD (x64) | ARM |\n|----|-------------------|-----|\n| Windows 10 / 11 | `Shroudly-2.6.80-Windows-x64-Setup.exe` · 32-bit: `Shroudly-2.6.80-Windows-ia32-Setup.exe` | `Shroudly-2.6.80-Windows-arm64-Setup.exe` |\n| **Windows 7 / 8 / 8.1** | `Shroudly-2.6.80-Windows7-8-Setup.exe` (32- and 64-bit) | |\n| macOS 12+ | `Shroudly-2.6.80-macOS-x64.dmg` (Intel) | `Shroudly-2.6.80-macOS-arm64.dmg` (Apple Silicon) |\n| Debian / Ubuntu | `Shroudly-2.6.80-Linux-amd64.deb` | `Shroudly-2.6.80-Linux-arm64.AppImage` |\n| Arch / Manjaro | `Shroudly-2.6.80-Linux-x64.pacman` | AppImage |\n| Fedora / openSUSE / RHEL | `Shroudly-2.6.80-Linux-x86_64.rpm` | AppImage |\n| Any distribution | `Shroudly-2.6.80-Linux-x86_64.AppImage` | `Shroudly-2.6.80-Linux-arm64.AppImage` |\n| 32-bit ARM (armhf) | | `Shroudly-2.6.80-Linux-armv7l.AppImage` · `Shroudly-2.6.80-Linux-armv7l.deb` |\n| **Android 8+, Android TV, Google TV** | `Shroudly-2.6.80-Android.apk` (one APK for every device) | same |\n| Android, smaller | `Shroudly-2.6.80-Android-arm64.apk` (64-bit ARM phones only, most of them) · `Shroudly-2.6.80-Android-lite.apk` (every phone, without Tor) | same |\n| **iPhone / iPad (iOS 16+), Mac, Apple TV (tvOS 17+)** | | App Store: 2.6.61 in review; 2.6.80 with the TestFlight testers; `Shroudly-2.6.80-iOS.ipa` for TrollStore |\n| **Google Play** (Android, Android TV) | [Get it on Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) | same |\n| **A Linux server** | [one line](https://github.com/umutxyp/Shroudly#on-a-server) | same |\n",
-          "arm64_apks": [
-            {
-              "name": "Shroudly-2.6.80-Android-arm64.apk",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.80/Shroudly-2.6.80-Android-arm64.apk",
-              "size": 12252561
-            }
-          ],
-          "assets": [
-            {
-              "name": "latest-linux-arm.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.80/latest-linux-arm.yml",
-              "size": 559
-            },
-            {
-              "name": "latest-linux-arm64.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.80/latest-linux-arm64.yml",
-              "size": 395
-            },
-            {
-              "name": "latest-linux.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.80/latest-linux.yml",
-              "size": 882
-            },
-            {
-              "name": "latest-mac.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.80/latest-mac.yml",
-              "size": 518
-            },
-            {
-              "name": "latest.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.80/latest.yml",
-              "size": 651
-            },
-            {
-              "name": "legacy.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.80/legacy.yml",
-              "size": 350
-            },
-            {
-              "name": "Shroudly-2.6.80-Android-arm64.apk",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.80/Shroudly-2.6.80-Android-arm64.apk",
-              "size": 12252561
-            },
-            {
-              "name": "Shroudly-2.6.80-Android-lite.apk",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.80/Shroudly-2.6.80-Android-lite.apk",
-              "size": 3314758
-            },
-            {
-              "name": "Shroudly-2.6.80-Android.apk",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.80/Shroudly-2.6.80-Android.apk",
-              "size": 32521225
-            },
-            {
-              "name": "Shroudly-2.6.80-iOS.ipa",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.80/Shroudly-2.6.80-iOS.ipa",
-              "size": 8300673
-            },
-            {
-              "name": "Shroudly-2.6.80-Linux-amd64.deb",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.80/Shroudly-2.6.80-Linux-amd64.deb",
-              "size": 96520060
-            },
-            {
-              "name": "Shroudly-2.6.80-Linux-arm64.AppImage",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.80/Shroudly-2.6.80-Linux-arm64.AppImage",
-              "size": 115933881
-            },
-            {
-              "name": "Shroudly-2.6.80-Linux-armv7l.AppImage",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.80/Shroudly-2.6.80-Linux-armv7l.AppImage",
-              "size": 115091057
-            },
-            {
-              "name": "Shroudly-2.6.80-Linux-armv7l.deb",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.80/Shroudly-2.6.80-Linux-armv7l.deb",
-              "size": 94732392
-            },
-            {
-              "name": "Shroudly-2.6.80-Linux-x64.pacman",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.80/Shroudly-2.6.80-Linux-x64.pacman",
-              "size": 87898940
-            },
-            {
-              "name": "Shroudly-2.6.80-Linux-x86_64.AppImage",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.80/Shroudly-2.6.80-Linux-x86_64.AppImage",
-              "size": 115799987
-            },
-            {
-              "name": "Shroudly-2.6.80-Linux-x86_64.rpm",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.80/Shroudly-2.6.80-Linux-x86_64.rpm",
-              "size": 85504273
-            },
-            {
-              "name": "Shroudly-2.6.80-macOS-arm64.dmg",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.80/Shroudly-2.6.80-macOS-arm64.dmg",
-              "size": 116368017
-            },
-            {
-              "name": "Shroudly-2.6.80-macOS-arm64.zip",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.80/Shroudly-2.6.80-macOS-arm64.zip",
-              "size": 116183510
-            },
-            {
-              "name": "Shroudly-2.6.80-macOS-x64.dmg",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.80/Shroudly-2.6.80-macOS-x64.dmg",
-              "size": 123002206
-            },
-            {
-              "name": "Shroudly-2.6.80-macOS-x64.zip",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.80/Shroudly-2.6.80-macOS-x64.zip",
-              "size": 122862747
-            },
-            {
-              "name": "Shroudly-2.6.80-Windows-arm64-Setup.exe",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.80/Shroudly-2.6.80-Windows-arm64-Setup.exe",
-              "size": 94661387
-            },
-            {
-              "name": "Shroudly-2.6.80-Windows-ia32-Setup.exe",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.80/Shroudly-2.6.80-Windows-ia32-Setup.exe",
-              "size": 86934801
-            },
-            {
-              "name": "Shroudly-2.6.80-Windows-x64-Setup.exe",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.80/Shroudly-2.6.80-Windows-x64-Setup.exe",
-              "size": 99337045
-            },
-            {
-              "name": "Shroudly-2.6.80-Windows7-8-Setup.exe",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.80/Shroudly-2.6.80-Windows7-8-Setup.exe",
-              "size": 132689839
-            }
-          ]
-        },
-        {
-          "tag": "v2.6.79",
-          "title": "Shroudly v2.6.79",
-          "published_at": "2026-11-15T15:11:58Z",
-          "prerelease": false,
-          "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.6.79",
-          "notes": "## Shroudly 2.6.79\n\n**Roblox games join again in Turkey; casting to a TV works with protection on (Android); an app blocked by its servers' addresses gets the Tor question; reports must come from a real try.**\n\n### Desktop\n- Roblox: joining a game failed with an HTTP error on Türk Telekom. Its DNS gives Roblox the block page over IPv4 and its own server over IPv6; when the addresses from encrypted DNS did not answer, Shroudly tried the network's and \"opened\" Roblox there. A name the network's DNS answers with a block page is now never followed there.\n- A report goes only when the log shows Shroudly was started, and the site or app field must name one (not \"VPN\", \"internet\" or \"everything\").\n\n### Android\n- The local network and multicast stay off the VPN: casting to a TV, finding devices and a TV running Shroudly answering its network all work with protection on.\n- An app no list knows that cannot reach three of its servers within a minute gets the Tor question (as a program does on the desktop).\n- The Roblox fix above.\n- \"Something not working?\" shows in Iran too, with the same stricter report rules.\n\n### iPhone, iPad and the Mac\n- The stricter report rules; the Mac also has the Roblox fix.\n\n### Downloads\n| OS | Intel / AMD (x64) | ARM |\n|----|-------------------|-----|\n| Windows 10 / 11 | `Shroudly-2.6.79-Windows-x64-Setup.exe` · 32-bit: `Shroudly-2.6.79-Windows-ia32-Setup.exe` | `Shroudly-2.6.79-Windows-arm64-Setup.exe` |\n| **Windows 7 / 8 / 8.1** | `Shroudly-2.6.79-Windows7-8-Setup.exe` (32- and 64-bit) | |\n| macOS 12+ | `Shroudly-2.6.79-macOS-x64.dmg` (Intel) | `Shroudly-2.6.79-macOS-arm64.dmg` (Apple Silicon) |\n| Debian / Ubuntu | `Shroudly-2.6.79-Linux-amd64.deb` | `Shroudly-2.6.79-Linux-arm64.AppImage` |\n| Arch / Manjaro | `Shroudly-2.6.79-Linux-x64.pacman` | AppImage |\n| Fedora / openSUSE / RHEL | `Shroudly-2.6.79-Linux-x86_64.rpm` | AppImage |\n| Any distribution | `Shroudly-2.6.79-Linux-x86_64.AppImage` | `Shroudly-2.6.79-Linux-arm64.AppImage` |\n| 32-bit ARM (armhf) | | `Shroudly-2.6.79-Linux-armv7l.AppImage` · `Shroudly-2.6.79-Linux-armv7l.deb` |\n| **Android 8+, Android TV, Google TV** | `Shroudly-2.6.79-Android.apk` (one APK for every device) | same |\n| Android, smaller | `Shroudly-2.6.79-Android-arm64.apk` (64-bit ARM phones only, most of them) · `Shroudly-2.6.79-Android-lite.apk` (every phone, without Tor) | same |\n| **iPhone / iPad (iOS 16+), Mac, Apple TV (tvOS 17+)** | | App Store: 2.6.61 in review; 2.6.79 with the TestFlight testers; `Shroudly-2.6.79-iOS.ipa` for TrollStore |\n| **Google Play** (Android, Android TV) | [Get it on Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) | same |\n| **A Linux server** | [one line](https://github.com/umutxyp/Shroudly#on-a-server) | same |\n",
-          "arm64_apks": [
-            {
-              "name": "Shroudly-2.6.79-Android-arm64.apk",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.79/Shroudly-2.6.79-Android-arm64.apk",
-              "size": 12100333
-            }
-          ],
-          "assets": [
-            {
-              "name": "latest-linux-arm.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.79/latest-linux-arm.yml",
-              "size": 559
-            },
-            {
-              "name": "latest-linux-arm64.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.79/latest-linux-arm64.yml",
-              "size": 395
-            },
-            {
-              "name": "latest-linux.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.79/latest-linux.yml",
-              "size": 882
-            },
-            {
-              "name": "latest-mac.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.79/latest-mac.yml",
-              "size": 518
-            },
-            {
-              "name": "latest.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.79/latest.yml",
-              "size": 651
-            },
-            {
-              "name": "legacy.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.79/legacy.yml",
-              "size": 350
-            },
-            {
-              "name": "Shroudly-2.6.79-Android-arm64.apk",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.79/Shroudly-2.6.79-Android-arm64.apk",
-              "size": 12100333
-            },
-            {
-              "name": "Shroudly-2.6.79-Android-lite.apk",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.79/Shroudly-2.6.79-Android-lite.apk",
-              "size": 3311742
-            },
-            {
-              "name": "Shroudly-2.6.79-Android.apk",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.79/Shroudly-2.6.79-Android.apk",
-              "size": 32013209
-            },
-            {
-              "name": "Shroudly-2.6.79-iOS.ipa",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.79/Shroudly-2.6.79-iOS.ipa",
-              "size": 8299437
-            },
-            {
-              "name": "Shroudly-2.6.79-Linux-amd64.deb",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.79/Shroudly-2.6.79-Linux-amd64.deb",
-              "size": 96738424
-            },
-            {
-              "name": "Shroudly-2.6.79-Linux-arm64.AppImage",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.79/Shroudly-2.6.79-Linux-arm64.AppImage",
-              "size": 115909201
-            },
-            {
-              "name": "Shroudly-2.6.79-Linux-armv7l.AppImage",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.79/Shroudly-2.6.79-Linux-armv7l.AppImage",
-              "size": 115074498
-            },
-            {
-              "name": "Shroudly-2.6.79-Linux-armv7l.deb",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.79/Shroudly-2.6.79-Linux-armv7l.deb",
-              "size": 94949384
-            },
-            {
-              "name": "Shroudly-2.6.79-Linux-x64.pacman",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.79/Shroudly-2.6.79-Linux-x64.pacman",
-              "size": 87821404
-            },
-            {
-              "name": "Shroudly-2.6.79-Linux-x86_64.AppImage",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.79/Shroudly-2.6.79-Linux-x86_64.AppImage",
-              "size": 115779372
-            },
-            {
-              "name": "Shroudly-2.6.79-Linux-x86_64.rpm",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.79/Shroudly-2.6.79-Linux-x86_64.rpm",
-              "size": 85491953
-            },
-            {
-              "name": "Shroudly-2.6.79-macOS-arm64.dmg",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.79/Shroudly-2.6.79-macOS-arm64.dmg",
-              "size": 116367884
-            },
-            {
-              "name": "Shroudly-2.6.79-macOS-arm64.zip",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.79/Shroudly-2.6.79-macOS-arm64.zip",
-              "size": 116178911
-            },
-            {
-              "name": "Shroudly-2.6.79-macOS-x64.dmg",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.79/Shroudly-2.6.79-macOS-x64.dmg",
-              "size": 122994846
-            },
-            {
-              "name": "Shroudly-2.6.79-macOS-x64.zip",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.79/Shroudly-2.6.79-macOS-x64.zip",
-              "size": 122857800
-            },
-            {
-              "name": "Shroudly-2.6.79-Windows-arm64-Setup.exe",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.79/Shroudly-2.6.79-Windows-arm64-Setup.exe",
-              "size": 94667571
-            },
-            {
-              "name": "Shroudly-2.6.79-Windows-ia32-Setup.exe",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.79/Shroudly-2.6.79-Windows-ia32-Setup.exe",
-              "size": 86931836
-            },
-            {
-              "name": "Shroudly-2.6.79-Windows-x64-Setup.exe",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.79/Shroudly-2.6.79-Windows-x64-Setup.exe",
-              "size": 99332797
-            },
-            {
-              "name": "Shroudly-2.6.79-Windows7-8-Setup.exe",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.79/Shroudly-2.6.79-Windows7-8-Setup.exe",
-              "size": 132705713
-            }
-          ]
-        },
-        {
-          "tag": "tor-16.0.1",
-          "title": "Tor 16.0.1 (Tor Project builds, mirror)",
-          "published_at": "2026-11-16T12:22:56Z",
-          "prerelease": true,
-          "url": "https://github.com/umutxyp/Shroudly/releases/tag/tor-16.0.1",
-          "notes": "The Tor Project's own Tor Expert Bundle 16.0.1, unchanged, for networks that cut torproject.org (Russia). Shroudly checks each file against the SHA-256 pinned in electron/tor-files.js before using it, so only the Tor Project's file is ever used. Source: https://dist.torproject.org/torbrowser/16.0.1/ . Not a Shroudly release.",
-          "arm64_apks": [],
-          "assets": [
-            {
-              "name": "tor-expert-bundle-android-aarch64-16.0.1.tar.gz",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/tor-16.0.1/tor-expert-bundle-android-aarch64-16.0.1.tar.gz",
-              "size": 19741621
-            },
-            {
-              "name": "tor-expert-bundle-android-armv7-16.0.1.tar.gz",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/tor-16.0.1/tor-expert-bundle-android-armv7-16.0.1.tar.gz",
-              "size": 20238304
-            },
-            {
-              "name": "tor-expert-bundle-android-x86_64-16.0.1.tar.gz",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/tor-16.0.1/tor-expert-bundle-android-x86_64-16.0.1.tar.gz",
-              "size": 15096778
-            },
-            {
-              "name": "tor-expert-bundle-linux-aarch64-16.0.1.tar.gz",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/tor-16.0.1/tor-expert-bundle-linux-aarch64-16.0.1.tar.gz",
-              "size": 33412005
-            },
-            {
-              "name": "tor-expert-bundle-linux-x86_64-16.0.1.tar.gz",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/tor-16.0.1/tor-expert-bundle-linux-x86_64-16.0.1.tar.gz",
-              "size": 33731966
-            },
-            {
-              "name": "tor-expert-bundle-macos-aarch64-16.0.1.tar.gz",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/tor-16.0.1/tor-expert-bundle-macos-aarch64-16.0.1.tar.gz",
-              "size": 19005562
-            },
-            {
-              "name": "tor-expert-bundle-macos-x86_64-16.0.1.tar.gz",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/tor-16.0.1/tor-expert-bundle-macos-x86_64-16.0.1.tar.gz",
-              "size": 19557344
-            },
-            {
-              "name": "tor-expert-bundle-windows-i686-16.0.1.tar.gz",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/tor-16.0.1/tor-expert-bundle-windows-i686-16.0.1.tar.gz",
-              "size": 22892072
-            },
-            {
-              "name": "tor-expert-bundle-windows-x86_64-16.0.1.tar.gz",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/tor-16.0.1/tor-expert-bundle-windows-x86_64-16.0.1.tar.gz",
-              "size": 23767908
-            }
-          ]
         }
       ]
     },
@@ -11022,6 +11378,62 @@
       "url": "https://github.com/KaringX/karing/releases/tag/v1.2.27.3012",
       "first_seen": "2026-12-12T02:44:54.563891+00:00",
       "prerelease": true
+    },
+    {
+      "app": "Karing",
+      "repo": "KaringX/karing",
+      "tag": "v1.2.27.3013",
+      "url": "https://github.com/KaringX/karing/releases/tag/v1.2.27.3013",
+      "first_seen": "2026-12-13T01:26:21.013664+00:00",
+      "prerelease": false
+    },
+    {
+      "app": "ArasClient",
+      "repo": "ArasTey/ArasClient",
+      "tag": "v1.9.4-beta",
+      "url": "https://github.com/ArasTey/ArasClient/releases/tag/v1.9.4-beta",
+      "first_seen": "2026-12-13T01:26:21.949760+00:00",
+      "prerelease": true
+    },
+    {
+      "app": "ArasClient",
+      "repo": "ArasTey/ArasClient",
+      "tag": "v1.9.3-beta",
+      "url": "https://github.com/ArasTey/ArasClient/releases/tag/v1.9.3-beta",
+      "first_seen": "2026-12-13T01:26:21.949775+00:00",
+      "prerelease": true
+    },
+    {
+      "app": "ArasClient",
+      "repo": "ArasTey/ArasClient",
+      "tag": "v1.9.2",
+      "url": "https://github.com/ArasTey/ArasClient/releases/tag/v1.9.2",
+      "first_seen": "2026-12-13T01:26:21.949777+00:00",
+      "prerelease": false
+    },
+    {
+      "app": "Shroudly",
+      "repo": "umutxyp/Shroudly",
+      "tag": "v2.7.3",
+      "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.3",
+      "first_seen": "2026-12-13T01:26:22.352344+00:00",
+      "prerelease": false
+    },
+    {
+      "app": "Shroudly",
+      "repo": "umutxyp/Shroudly",
+      "tag": "v2.7.2",
+      "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.2",
+      "first_seen": "2026-12-13T01:26:22.352359+00:00",
+      "prerelease": false
+    },
+    {
+      "app": "Shroudly",
+      "repo": "umutxyp/Shroudly",
+      "tag": "v2.7.1",
+      "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.1",
+      "first_seen": "2026-12-13T01:26:22.352361+00:00",
+      "prerelease": false
     }
   ]
 }
