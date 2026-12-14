@@ -806,5 +806,21 @@
     "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.1",
     "first_seen": "2026-12-13T01:26:22.352361+00:00",
     "prerelease": false
+  },
+  "KaringX/karing@v1.2.28.3100": {
+    "app": "Karing",
+    "repo": "KaringX/karing",
+    "tag": "v1.2.28.3100",
+    "url": "https://github.com/KaringX/karing/releases/tag/v1.2.28.3100",
+    "first_seen": "2026-12-14T01:16:00.924054+00:00",
+    "prerelease": false
+  },
+  "umutxyp/Shroudly@v2.7.4": {
+    "app": "Shroudly",
+    "repo": "umutxyp/Shroudly",
+    "tag": "v2.7.4",
+    "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.4",
+    "first_seen": "2026-12-14T01:16:02.773564+00:00",
+    "prerelease": false
   }
 }

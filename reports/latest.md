@@ -1,6 +1,6 @@
 # گزارش پایش نسخه‌ها
 
-آخرین بررسی (UTC): 2026-12-13T01:26:22.680316+00:00
+آخرین بررسی (UTC): 2026-12-14T01:16:03.175437+00:00
 
 > فقط داده‌های رسمی GitHub گزارش می‌شود؛ این ابزار درباره نصب یا ارتقا توصیه نمی‌کند.
 
@@ -251,6 +251,21 @@ Fix geo files update bug
 .
 
 ## Karing — `KaringX/karing`
+### v1.2.28.3100 (Stable)
+- Tag: `v1.2.28.3100`
+- تاریخ انتشار: 2026-12-13T10:06:37Z
+- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.28.3100
+- APKهای ARM64:
+  - [karing_1.2.28.3100_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_android_arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+1. Fixed an issue where Naive nodes caused the proxy process to crash.
+2. Fixed an issue where TLS certificates were not being converted.
+3. Fixed an xhttp h3 error: "unsupported usage for uTLS."
+4. Fixed an issue that caused errors when editing `udp_over_tcp` settings.
+
+iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
+
 ### v1.2.27.3013 (Stable)
 - Tag: `v1.2.27.3013`
 - تاریخ انتشار: 2026-12-12T03:26:50Z
@@ -306,19 +321,6 @@ iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/k
 1. Added 'inbound' and 'user_id' fields for custom diversion groups, with support for invert . #1510
 2. Removed 'tun-rules' (please use the functionality provided in update 1 instead).
 3. 'Custom diversion groups' no longer display rules based on the platform.
-
-iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
-
-### v1.2.27.3008 (Pre-release)
-- Tag: `v1.2.27.3008`
-- تاریخ انتشار: 2026-12-09T09:03:21Z
-- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.27.3008
-- APKهای ARM64:
-  - [karing_1.2.27.3008_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.27.3008/karing_1.2.27.3008_android_arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-1. Merge translation improvements #2194
-2. Windows: Fix an issue where the system proxy was not cleared upon shutdown or user logoff #1260
 
 iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
 
@@ -381,6 +383,15 @@ Compared to 0.17.73:
 [^1]: https://words.filippo.io/nsa-advisory/
 [^2]: https://github.com/golang/go/issues/82315
 [^3]: https://github.com/golang/go/issues/83641
+
+---
+
+Edited on December 14, 2026
+
+Known issue: There is a bug in the quic-go fork used by Hysteria 2. When "Chrome Parrot" is enabled, connection may fail if the handshake encounters Hello Retry Request. See https://github.com/HyNetworks/quic-go/pull/11.
+
+---
+
 
 ### 0.17.75 (Stable)
 - Tag: `0.17.75`
@@ -784,6 +795,35 @@ its assets leaves people on the old version until they are attached.
 
 
 ## Shroudly — `umutxyp/Shroudly`
+### Shroudly v2.7.4 (Stable)
+- Tag: `v2.7.4`
+- تاریخ انتشار: 2026-12-13T23:07:17Z
+- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.7.4
+- APKهای ARM64:
+  - [Shroudly-2.7.4-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.7.4/Shroudly-2.7.4-Android-arm64.apk)
+
+**یادداشت توسعه‌دهنده:**
+## Shroudly 2.7.4
+
+**Tor with your own bridges, for networks where Snowflake and Tor's usual bridges are all blocked (issue #128). On Android, Shroudly now says when the phone's own battery manager ends it, and where that maker's setting is.**
+
+### Tor with your own bridges (desktop)
+- Settings → the last way out (Tor) → **Your own bridges**. Paste bridges from bridges.torproject.org, the Telegram bot @GetBridgesBot, the email address bridges@torproject.org or a friend, one per line, as they come ("Bridge " in front or not). obfs4, webtunnel, snowflake, meek and plain bridges are taken; anything else is left out, and Shroudly says how many lines it left out.
+- When a site needs Tor, Tor tries your bridges first, alone. If they do not get through, the usual ways follow as before: Snowflake, then meek and obfs4 with it, then the bridges the Tor Project gives for your country.
+- Webtunnel bridges among them are looked up over encrypted DNS, not the network's (as since 2.6.93).
+- A report says only how many bridges of your own there are, never the bridges.
+
+### Android: the phone maker's own battery manager
+- Some phones end apps by themselves even when Android lets them run in the background (vivo, Xiaomi, Huawei, Samsung, OPPO and others). On a vivo with Android's setting already right, Shroudly was ended four times in an hour, and the Roblox game on it dropped each time.
+- When that happens, the card on the main screen now says so and gives that maker's own setting (autostart, background power, never-sleeping apps), not only Android's.
+
+### Tests
+- The bridge lines: what is a bridge and what is not, "Bridge " and repeats taken off, plain bridges without a transport; the order (your own first, then Snowflake when they stall; none of your own: Snowflake first as before).
+- Android unit tests for when the card shows and which maker's steps it gives.
+
+2.7.3's notes: [v2.7.3](https://github.com/umutxyp/Shroudly/releases/tag/v2.7.3).
+
+
 ### Shroudly v2.7.3 (Stable)
 - Tag: `v2.7.3`
 - تاریخ انتشار: 2026-12-12T23:06:57Z
@@ -967,56 +1007,6 @@ its assets leaves people on the old version until they are attached.
 | **Android 8+, Android TV, Google TV** | `Shroudly-2.7.0-Android.apk` (one APK for every device) | same |
 | Android, smaller | `Shroudly-2.7.0-Android-arm64.apk` (64-bit ARM phones only, most of them) · `Shroudly-2.7.0-Android-lite.apk` (every phone, without Tor) | same |
 | **iPhone / iPad (iOS 16+), Mac (macOS 13+)** | | [Get it on the App Store](https://apps.apple.com/app/id6830329471) (iPhone, iPad and Mac) · 2.7.0 with the TestFlight testers first · `Shroudly-2.7.0-iOS.ipa` for TrollStore · Apple TV (tvOS 17+): TestFlight testers |
-| **Google Play** (Android, Android TV) | [Get it on Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) | same |
-| **A Linux server** | [one line](https://github.com/umutxyp/Shroudly#on-a-server) | same |
-
-
-### Shroudly v2.6.99 (Stable)
-- Tag: `v2.6.99`
-- تاریخ انتشار: 2026-12-10T17:05:08Z
-- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.6.99
-- APKهای ARM64:
-  - [Shroudly-2.6.99-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.6.99/Shroudly-2.6.99-Android-arm64.apk)
-
-**یادداشت توسعه‌دهنده:**
-## Shroudly 2.6.99
-
-**Roblox's Play button in a browser opens Roblox again, and YouTube's pictures load more often where some of Google's servers are blocked.**
-
-### Roblox from a browser (Windows)
-- With Games and apps mode on, Roblox's links (the Play button on roblox.com, joining a friend, Studio's Edit button) go through Shroudly, which starts Roblox (or Bloxstrap, Fishstrap, Corestrap...) with its setting and steps aside. Since 2.6.97 the new, lighter Shroudly window passed such a link on to the Shroudly already running, which only brought its window up: Roblox never started. Many reports and issues #115-#119 said so.
-- The link is now handled on its own again, as it was before 2.6.97: Roblox starts, nothing of Shroudly comes up. A test on every system checks that such a start never reaches the running Shroudly.
-
-### Google's servers that answer (every platform)
-- 2.6.98 kept the one Google server that last answered and tried it for a Google name whose own addresses got nowhere. On a Russian mobile network (t2) that one was at times the very address the name had just failed at, and the name was then left alone for half an hour: YouTube's pictures stayed grey after every start.
-- Now several are kept, the latest first. Each is tried once per site; one that gets nowhere is not tried again for that site, the next is. A site left alone tries again as soon as another of Google's servers answers. Right after Shroudly starts, when none is known yet, the server the network's own DNS gives for www.google.com is tried.
-- YouTube's videos come from other servers (googlevideo.com), which this does not change.
-
-### Fewer reports about what Shroudly cannot change (desktop)
-- "Something not working?" shows after Shroudly itself went wrong. Errors that come from the computer were counted too: Advanced mode's driver turned off by another network filter (GoodbyeDPI, zapret, a VPN) or a cleaning tool (Windows' errors 1058 and 433), a download the network stopped, logs that could not be saved. They are told with what to do and no longer offer a report.
-- Errors 1058 and 433 from the driver are now said as what they are: another program has it turned off; close or remove it, restart Windows, then turn Advanced mode on again.
-
-### Tests
-- Engine: several front ends kept, the latest first, never one twice; one that got nowhere for a site never handed to it again, another site keeps its own; a site left alone tries again when a new one answers; names that are not Google's left as before; the whole engine suite.
-- The Tauri shell runs "--open-link" with no window (a static check, and on Windows, macOS and Linux a real start while Shroudly runs).
-- Report offer: the computer's and the network's errors offer none, Shroudly's own still do.
-
-### Downloads
-| OS | Intel / AMD (x64) | ARM |
-|----|-------------------|-----|
-| Windows 10 / 11 | `Shroudly-2.6.99-Windows-x64-Setup.exe` · 32-bit: `Shroudly-2.6.99-Windows-ia32-Setup.exe` | `Shroudly-2.6.99-Windows-arm64-Setup.exe` |
-| **Windows 7 / 8 / 8.1** | `Shroudly-2.6.99-Windows7-8-Setup.exe` (32- and 64-bit) | |
-| macOS 12+ | `Shroudly-2.6.99-macOS-x64.dmg` (Intel) | `Shroudly-2.6.99-macOS-arm64.dmg` (Apple Silicon) |
-| Debian / Ubuntu (22.04, Debian 12 and later) | `Shroudly-2.6.99-Linux-amd64.deb` | `Shroudly-2.6.99-Linux-arm64.deb` |
-| Arch / Manjaro | `Shroudly-2.6.99-Linux-x64.pacman` | AppImage |
-| Fedora / openSUSE | `Shroudly-2.6.99-Linux-x86_64.rpm` | AppImage |
-| Any distribution with WebKitGTK 4.1 | `Shroudly-2.6.99-Linux-x86_64.AppImage` | `Shroudly-2.6.99-Linux-arm64.AppImage` |
-| **Older Linux** (Ubuntu 18.04/20.04, Debian 10/11, RHEL 8/9) | `Shroudly-2.6.99-Linux-Compat-x86_64.AppImage` · `-Linux-Compat-amd64.deb` · `-Linux-Compat-x86_64.rpm` · `-Linux-Compat-x64.pacman` | `Shroudly-2.6.99-Linux-Compat-arm64.AppImage` |
-| **Old Linux** (CentOS / RHEL 7, Debian 9, Ubuntu 16.04) | `Shroudly-2.6.99-OldLinux-x86_64.AppImage` · `Shroudly-2.6.99-OldLinux-amd64.deb` · `Shroudly-2.6.99-OldLinux-x86_64.rpm` | |
-| 32-bit ARM (armhf) | | `Shroudly-2.6.99-Linux-Compat-armv7l.AppImage` · `Shroudly-2.6.99-Linux-Compat-armv7l.deb` |
-| **Android 8+, Android TV, Google TV** | `Shroudly-2.6.99-Android.apk` (one APK for every device) | same |
-| Android, smaller | `Shroudly-2.6.99-Android-arm64.apk` (64-bit ARM phones only, most of them) · `Shroudly-2.6.99-Android-lite.apk` (every phone, without Tor) | same |
-| **iPhone / iPad (iOS 16+), Mac (macOS 13+)** | | [Get it on the App Store](https://apps.apple.com/app/id6830329471) (iPhone, iPad and Mac) · 2.6.99 with the TestFlight testers first · `Shroudly-2.6.99-iOS.ipa` for TrollStore · Apple TV (tvOS 17+): TestFlight testers |
 | **Google Play** (Android, Android TV) | [Get it on Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) | same |
 | **A Linux server** | [one line](https://github.com/umutxyp/Shroudly#on-a-server) | same |
 
@@ -1280,5 +1270,7 @@ menu UI improved
 - Shroudly — `v2.7.3` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.3
 - Shroudly — `v2.7.2` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.2
 - Shroudly — `v2.7.1` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.1
+- Karing — `v1.2.28.3100` — Stable — https://github.com/KaringX/karing/releases/tag/v1.2.28.3100
+- Shroudly — `v2.7.4` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.4
 
 برای ثبت آگاهی، پس از اعلام کاربر «متوجه شدم»، مورد مربوط باید از `state/pending_ack.json` حذف شود. تا پیش از آن، موارد pending در گزارش‌های بعدی تکرار می‌شوند.
