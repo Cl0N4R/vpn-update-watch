@@ -822,5 +822,69 @@
     "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.4",
     "first_seen": "2026-12-14T01:16:02.773564+00:00",
     "prerelease": false
+  },
+  "patterniha/PattNG@2.4.6-P83": {
+    "app": "PattNG",
+    "repo": "patterniha/PattNG",
+    "tag": "2.4.6-P83",
+    "url": "https://github.com/patterniha/PattNG/releases/tag/2.4.6-P83",
+    "first_seen": "2026-12-15T06:56:36.727620+00:00",
+    "prerelease": false
+  },
+  "patterniha/PattNG@2.4.6-P82": {
+    "app": "PattNG",
+    "repo": "patterniha/PattNG",
+    "tag": "2.4.6-P82",
+    "url": "https://github.com/patterniha/PattNG/releases/tag/2.4.6-P82",
+    "first_seen": "2026-12-15T06:56:36.727645+00:00",
+    "prerelease": false
+  },
+  "KaringX/karing@v1.2.29.3200": {
+    "app": "Karing",
+    "repo": "KaringX/karing",
+    "tag": "v1.2.29.3200",
+    "url": "https://github.com/KaringX/karing/releases/tag/v1.2.29.3200",
+    "first_seen": "2026-12-15T06:56:37.185521+00:00",
+    "prerelease": true
+  },
+  "ExclaveNetwork/Exclave@0.17.84": {
+    "app": "Exclave",
+    "repo": "ExclaveNetwork/Exclave",
+    "tag": "0.17.84",
+    "url": "https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.84",
+    "first_seen": "2026-12-15T06:56:37.865623+00:00",
+    "prerelease": false
+  },
+  "ExclaveNetwork/Exclave@0.17.83": {
+    "app": "Exclave",
+    "repo": "ExclaveNetwork/Exclave",
+    "tag": "0.17.83",
+    "url": "https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.83",
+    "first_seen": "2026-12-15T06:56:37.865641+00:00",
+    "prerelease": false
+  },
+  "ExclaveNetwork/Exclave@0.17.78": {
+    "app": "Exclave",
+    "repo": "ExclaveNetwork/Exclave",
+    "tag": "0.17.78",
+    "url": "https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.78",
+    "first_seen": "2026-12-15T06:56:37.865643+00:00",
+    "prerelease": false
+  },
+  "ExclaveNetwork/Exclave@0.17.77": {
+    "app": "Exclave",
+    "repo": "ExclaveNetwork/Exclave",
+    "tag": "0.17.77",
+    "url": "https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.77",
+    "first_seen": "2026-12-15T06:56:37.865645+00:00",
+    "prerelease": false
+  },
+  "umutxyp/Shroudly@v2.7.5": {
+    "app": "Shroudly",
+    "repo": "umutxyp/Shroudly",
+    "tag": "v2.7.5",
+    "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.5",
+    "first_seen": "2026-12-15T06:56:38.977339+00:00",
+    "prerelease": false
   }
 }

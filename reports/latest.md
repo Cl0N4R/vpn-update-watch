@@ -1,6 +1,6 @@
 # گزارش پایش نسخه‌ها
 
-آخرین بررسی (UTC): 2026-12-14T01:16:03.175437+00:00
+آخرین بررسی (UTC): 2026-12-15T06:56:39.439929+00:00
 
 > فقط داده‌های رسمی GitHub گزارش می‌شود؛ این ابزار درباره نصب یا ارتقا توصیه نمی‌کند.
 
@@ -195,6 +195,31 @@ The Remote DNS only accepts IPv4 and IPv6 now to boost up performance specially 
 
 
 ## PattNG — `patterniha/PattNG`
+### PattNG v2.4.6-P83 (Stable)
+- Tag: `2.4.6-P83`
+- تاریخ انتشار: 2026-12-14T19:34:34Z
+- صفحه رسمی: https://github.com/patterniha/PattNG/releases/tag/2.4.6-P83
+- APKهای ARM64:
+  - [PattNG_2.4.6-P83_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.6-P83/PattNG_2.4.6-P83_arm64-v8a.apk)
+  - [PattNG_fdroid_2.4.6-P83_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.6-P83/PattNG_fdroid_2.4.6-P83_arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+.
+
+### PattNG v2.4.6-P82 (Stable)
+- Tag: `2.4.6-P82`
+- تاریخ انتشار: 2026-12-14T10:52:13Z
+- صفحه رسمی: https://github.com/patterniha/PattNG/releases/tag/2.4.6-P82
+- APKهای ARM64:
+  - [PattNG_2.4.6-P82_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.6-P82/PattNG_2.4.6-P82_arm64-v8a.apk)
+  - [PattNG_fdroid_2.4.6-P82_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.6-P82/PattNG_fdroid_2.4.6-P82_arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+Add SNI-Spoofing (zero copy) by @parsa222
+
+Use Aether core v2.5.0 by @CluvexStudio
+
+
 ### PattNG v2.4.5-P81 (Stable)
 - Tag: `2.4.5-P81`
 - تاریخ انتشار: 2026-12-09T10:10:13Z
@@ -228,29 +253,30 @@ Fix geo files update bug
 **یادداشت توسعه‌دهنده:**
 .
 
-### PattNG v2.4.4-P78 (Stable)
-- Tag: `2.4.4-P78`
-- تاریخ انتشار: 2026-12-02T11:17:16Z
-- صفحه رسمی: https://github.com/patterniha/PattNG/releases/tag/2.4.4-P78
-- APKهای ARM64:
-  - [PattNG_2.4.4-P78_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.4-P78/PattNG_2.4.4-P78_arm64-v8a.apk)
-  - [PattNG_fdroid_2.4.4-P78_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.4-P78/PattNG_fdroid_2.4.4-P78_arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-.
-
-### PattNG v2.4.3-P77 (Stable)
-- Tag: `2.4.3-P77`
-- تاریخ انتشار: 2026-12-01T20:17:08Z
-- صفحه رسمی: https://github.com/patterniha/PattNG/releases/tag/2.4.3-P77
-- APKهای ARM64:
-  - [PattNG_2.4.3-P77_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.3-P77/PattNG_2.4.3-P77_arm64-v8a.apk)
-  - [PattNG_fdroid_2.4.3-P77_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.3-P77/PattNG_fdroid_2.4.3-P77_arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-.
-
 ## Karing — `KaringX/karing`
+### v1.2.29.3200 (Pre-release)
+- Tag: `v1.2.29.3200`
+- تاریخ انتشار: 2026-12-15T06:42:58Z
+- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.29.3200
+- APKهای ARM64:
+  - [karing_1.2.29.3200_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.29.3200/karing_1.2.29.3200_android_arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+1. Fixed a panic caused by core logging.
+2. Updated Flutter and dependencies; migrated some dependencies.
+3. Updated Go (Golang).
+4. Improved UDPOverTCP.
+5. Fixed an issue where editing a manually added WireGuard configuration would cause an error.
+6. Android: For apps with a resolution exceeding 4K, certain pages will now open in an external browser.
+7. Improved error handling for issues related to `Platform.resolvedExecutable`.
+8. Filtered out local DNS (127.0.0.1) from the configuration to prevent resolution failures.
+9. iOS: Disabled loopback.
+10. PC: Fixed an issue where the language in the system tray did not update after changing the application language.
+11. Added support for adding V2Ray "Sudoku" nodes.
+12. Linux: Removed the dependency on `libayatana-appindicator3`. #2102
+
+iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
+
 ### v1.2.28.3100 (Stable)
 - Tag: `v1.2.28.3100`
 - تاریخ انتشار: 2026-12-13T10:06:37Z
@@ -310,20 +336,6 @@ iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/k
 
 iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
 
-### v1.2.27.3009 (Pre-release)
-- Tag: `v1.2.27.3009`
-- تاریخ انتشار: 2026-12-10T05:31:04Z
-- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.27.3009
-- APKهای ARM64:
-  - [karing_1.2.27.3009_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.27.3009/karing_1.2.27.3009_android_arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-1. Added 'inbound' and 'user_id' fields for custom diversion groups, with support for invert . #1510
-2. Removed 'tun-rules' (please use the functionality provided in update 1 instead).
-3. 'Custom diversion groups' no longer display rules based on the platform.
-
-iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
-
 ## MLM VPN — `mlmvpn/mlmvpn_android`
 ### v1.2.49 — گروه‌های لحظه‌ای مثل تلگرام، خبر پاسخ و سنجاق، و اینترنت و باتری کمتر در گره (Stable)
 - Tag: `v1.2.49`
@@ -360,6 +372,66 @@ iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/k
 
 
 ## Exclave — `ExclaveNetwork/Exclave`
+### 0.17.84 (Stable)
+- Tag: `0.17.84`
+- تاریخ انتشار: 2026-12-14T17:39:12Z
+- صفحه رسمی: https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.84
+- APKهای ARM64:
+  - [Exclave-0.17.84-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.84/Exclave-0.17.84-arm64-v8a.apk)
+  - [Exclave-0.17.84-legacy-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.84/Exclave-0.17.84-legacy-arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+Compared to 0.17.81:
+
+- Fix Hysteria 2 Chrome Parrot causing connection failure if QUIC handshake encounters Hello Retry Request. See https://github.com/HyNetworks/quic-go/pull/11.
+
+### 0.17.83 (Stable)
+- Tag: `0.17.83`
+- تاریخ انتشار: 2026-12-14T15:15:04Z
+- صفحه رسمی: https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.83
+- APKهای ARM64:
+  - [Exclave-0.17.83-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.83/Exclave-0.17.83-arm64-v8a.apk)
+  - [Exclave-0.17.83-legacy-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.83/Exclave-0.17.83-legacy-arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+Compared to 0.17.81:
+
+- Fix Hysteria 2 Chrome Parrot causing connection failure if QUIC handshake encounters Hello Retry Request. See https://github.com/HyNetworks/quic-go/pull/11.
+
+### 0.17.78 (Stable)
+- Tag: `0.17.78`
+- تاریخ انتشار: 2026-12-14T17:32:30Z
+- صفحه رسمی: https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.78
+- APKهای ARM64:
+  - [Exclave-0.17.78-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.78/Exclave-0.17.78-arm64-v8a.apk)
+  - [Exclave-0.17.78-legacy-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.78/Exclave-0.17.78-legacy-arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+Compared to 0.17.75:
+
+- Fix Hysteria 2 Chrome Parrot causing connection failure if QUIC handshake encounters Hello Retry Request. See https://github.com/HyNetworks/quic-go/pull/11.
+
+The only difference from 0.17.84 is that this version is compiled with `tlsdemote256ecc=0`.
+
+A separate version with `tlsdemote256ecc=0` enabled will no longer be provided. Upgrade to 0.17.84 and set GODEBUG `tlsdemote256ecc=0` on your own instead.
+
+### 0.17.77 (Stable)
+- Tag: `0.17.77`
+- تاریخ انتشار: 2026-12-14T15:06:02Z
+- صفحه رسمی: https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.77
+- APKهای ARM64:
+  - [Exclave-0.17.77-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.77/Exclave-0.17.77-arm64-v8a.apk)
+  - [Exclave-0.17.77-legacy-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.77/Exclave-0.17.77-legacy-arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+Compared to 0.17.75:
+
+- Fix Hysteria 2 Chrome Parrot causing connection failure if QUIC handshake encounters Hello Retry Request. See https://github.com/HyNetworks/quic-go/pull/11.
+
+The only difference from 0.17.83 is that this version is compiled with `tlsdemote256ecc=0`.
+
+A separate version with `tlsdemote256ecc=0` enabled will no longer be provided. Upgrade to 0.17.83 and set GODEBUG `tlsdemote256ecc=0` on your own instead.
+
 ### 0.17.81 (Stable)
 - Tag: `0.17.81`
 - تاریخ انتشار: 2026-12-09T16:36:36Z
@@ -391,80 +463,6 @@ Edited on December 14, 2026
 Known issue: There is a bug in the quic-go fork used by Hysteria 2. When "Chrome Parrot" is enabled, connection may fail if the handshake encounters Hello Retry Request. See https://github.com/HyNetworks/quic-go/pull/11.
 
 ---
-
-
-### 0.17.75 (Stable)
-- Tag: `0.17.75`
-- تاریخ انتشار: 2026-12-09T16:29:18Z
-- صفحه رسمی: https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.75
-- APKهای ARM64:
-  - [Exclave-0.17.75-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.75/Exclave-0.17.75-arm64-v8a.apk)
-  - [Exclave-0.17.75-legacy-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.75/Exclave-0.17.75-legacy-arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-Compared to 0.17.73:
-
-- SSH can now enable both public key authentication and password authentication.
-- By updating `golang.org/x/crypto`, SSH now supports `ssh-mldsa44-ed25519` signature algorithm.
-- Breaking change: SSH now refuses to connect to a server without host key configured unless "skip host key verification" is enabled.
-
-The only difference from 0.17.81 is that this version is compiled with `tlsdemote256ecc=0`.
-
-### 0.17.80 (Stable)
-- Tag: `0.17.80`
-- تاریخ انتشار: 2026-12-08T18:25:20Z
-- صفحه رسمی: https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.80
-- APKهای ARM64:
-  - [Exclave-0.17.80-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.80/Exclave-0.17.80-arm64-v8a.apk)
-  - [Exclave-0.17.80-legacy-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.80/Exclave-0.17.80-legacy-arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-Compared to 0.17.73:
-
-- SSH can now enable both public key authentication and password authentication.
-- By updating `golang.org/x/crypto`, SSH now supports `ssh-mldsa44-ed25519` signature algorithm. [^1] [^2]
-- Breaking change: SSH now refuses to connect to a server without host key configured unless "skip host key verification" is enabled.
-- Major behavior change by updating Go to 1.27.5: `crypto/tls` now sends X25519MLKEM768 and P-384 as the key share by default, instead of the previous X25519MLKEM768 and X25519. [^1] [^3]
-  - For TLS-based protocols, a neither-X25519MLKEM768-nor-P384 (e.g. X25519-only) server is still able to connect, but with Hello Retry Request and at the cost of an extra RTT.
-  - uTLS and uTLS-based REALITY are unaffected so far. uTLS mimics the Client Hello (including key share) of browsers and currently lacks maintenance, so it is unlikely to have such a major behavior change in the near future.
-  - REALITY and JLS/ShadowQUIC do not support Hello Retry Request, and REALITY must use X25519MLKEM768 or X25519. Exclave uses `crypto/tls` forks for REALITY and ShadowQUIC, and merging the latest changes from `crypto/tls` is a breaking change for REALITY and ShadowQUIC, so Exclave currently still keeps the previous key share behavior, sends X25519MLKEM768 and X25519 as the key share for REALITY and ShadowQUIC, and waits for more information for further decision.
-  - To restore the previous key share behavior for `crypto/tls`, set `GODEBUG` value `tlsdemote256ecc=0` (see Exclave wiki "Experiments" page for how to do this).
-
-[^1]: https://words.filippo.io/nsa-advisory/
-[^2]: https://github.com/golang/go/issues/82315
-[^3]: https://github.com/golang/go/issues/83641
-
-### 0.17.74 (Stable)
-- Tag: `0.17.74`
-- تاریخ انتشار: 2026-12-08T18:13:05Z
-- صفحه رسمی: https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.74
-- APKهای ARM64:
-  - [Exclave-0.17.74-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.74/Exclave-0.17.74-arm64-v8a.apk)
-  - [Exclave-0.17.74-legacy-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.74/Exclave-0.17.74-legacy-arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-Compared to 0.17.73:
-
-- SSH can now enable both public key authentication and password authentication.
-- By updating `golang.org/x/crypto`, SSH now supports `ssh-mldsa44-ed25519` signature algorithm.
-- Breaking change: SSH now refuses to connect to a server without host key configured unless "skip host key verification" is enabled.
-
-### 0.17.73 (Stable)
-- Tag: `0.17.73`
-- تاریخ انتشار: 2026-12-01T10:10:58Z
-- صفحه رسمی: https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.73
-- APKهای ARM64:
-  - [Exclave-0.17.73-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.73/Exclave-0.17.73-arm64-v8a.apk)
-  - [Exclave-0.17.73-legacy-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.73/Exclave-0.17.73-legacy-arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-- Don't send ALPS not within ALPN for uTLS Chrome fingerprint >= 122. [^1][^2]
-- Update mieru to 3.40.0.
-- Breaking change: Remove REALITY fingerprint `random`, `randomized` and `randomnoalpn`. `randomized` and `randomnoalpn` now matches uTLS behavior instead.
-- Remove experimental flag `overrideUTLSFingerprintForTLS` and `overrideUTLSFingerprintForREALITY`.
-
-[^1]: See https://t.me/acgdaily/61701 but it will not be treated as a "vulnerability".
-[^2]: uTLS helps circumvent TLS Client Hello fingerprinting, but also exposes many additional patterns because of parroting. Do not use uTLS if the fingerprint of Go is not blocked, and do not rely on uTLS as a long-term solution even if you have to use uTLS.
 
 
 ## ArasClient — `ArasTey/ArasClient`
@@ -795,6 +793,34 @@ its assets leaves people on the old version until they are attached.
 
 
 ## Shroudly — `umutxyp/Shroudly`
+### Shroudly v2.7.5 (Stable)
+- Tag: `v2.7.5`
+- تاریخ انتشار: 2026-12-15T00:02:16Z
+- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.7.5
+- APKهای ARM64:
+  - [Shroudly-2.7.5-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.7.5/Shroudly-2.7.5-Android-arm64.apk)
+
+**یادداشت توسعه‌دهنده:**
+## Shroudly 2.7.5
+
+**Your own Tor bridges now on Android too (issue #133). On Windows, Microsoft account sign-in windows that games, launchers or Office open now get through Shroudly (issue #132).**
+
+### Android: Tor with your own bridges
+- Settings → the last way out (Tor) → **Your own bridges**, as on the desktop since 2.7.4. Paste bridges from bridges.torproject.org, the Telegram bot @GetBridgesBot or a friend, one per line ("Bridge " in front or not). obfs4, webtunnel, snowflake, meek and plain bridges are taken; anything else is left out, and Shroudly says how many lines it kept and left out.
+- When a site needs Tor, Tor tries your bridges first, alone. If they do not get through, the usual ways follow as before: Snowflake, then meek and obfs4, then the bridges the Tor Project gives for your country.
+- A report says only how many bridges of your own there are, never the bridges.
+
+### Windows: Microsoft account sign-in windows
+- A program that is not from the Store (a game launcher, Office and others) has Windows open its Microsoft account sign-in window. That window runs in Windows' app sandbox, which Windows keeps away from Shroudly unless it is allowed, so it only said "You'll need the Internet for this" (0x800704cf).
+- Shroudly used to leave Windows' own parts alone, including this window. Now, while the sign-in window is on screen, Shroudly asks Windows for permission once, as it does for Store apps: one permission prompt, and the "Ask for permission by itself" and "Microsoft Store apps" settings work as before. The same sign-in parts running in the background, with no window, are still left alone.
+
+### Tests
+- Desktop: the sign-in window on screen counts (both Windows sign-in parts); the same parts with no window, and Start, do not.
+- Android: the bridge lines (what is a bridge, "Bridge " and repeats taken off, plain bridges, at most 32), and Tor's settings with your own bridges alone (no transport line for plain bridges only).
+
+2.7.4's notes: [v2.7.4](https://github.com/umutxyp/Shroudly/releases/tag/v2.7.4).
+
+
 ### Shroudly v2.7.4 (Stable)
 - Tag: `v2.7.4`
 - تاریخ انتشار: 2026-12-13T23:07:17Z
@@ -949,64 +975,6 @@ its assets leaves people on the old version until they are attached.
 | **Android 8+, Android TV, Google TV** | `Shroudly-2.7.1-Android.apk` (one APK for every device) | same |
 | Android, smaller | `Shroudly-2.7.1-Android-arm64.apk` (64-bit ARM phones only, most of them) · `Shroudly-2.7.1-Android-lite.apk` (every phone, without Tor) | same |
 | **iPhone / iPad (iOS 16+), Mac (macOS 13+)** | | [Get it on the App Store](https://apps.apple.com/app/id6830329471) (iPhone, iPad and Mac) · 2.7.1 with the TestFlight testers first · `Shroudly-2.7.1-iOS.ipa` for TrollStore · Apple TV (tvOS 17+): TestFlight testers |
-| **Google Play** (Android, Android TV) | [Get it on Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) | same |
-| **A Linux server** | [one line](https://github.com/umutxyp/Shroudly#on-a-server) | same |
-
-
-### Shroudly v2.7.0 (Stable)
-- Tag: `v2.7.0`
-- تاریخ انتشار: 2026-12-10T20:09:56Z
-- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.7.0
-- APKهای ARM64:
-  - [Shroudly-2.7.0-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.7.0/Shroudly-2.7.0-Android-arm64.apk)
-
-**یادداشت توسعه‌دهنده:**
-## Shroudly 2.7.0
-
-**Shroudly on the computer downloads its updates again; several of your own servers can be kept; and Shroudly's makers can now reach every copy with a short note. If yours is 2.6.97, 2.6.98 or 2.6.99, install this version once by hand: those versions cannot download it by themselves.**
-
-### Updates (Windows, macOS, Linux)
-- Since 2.6.97 the desktop app runs in a new, lighter window shell, which makes Shroudly's own web requests itself. The answer it gave back had everything but one thing: it could not be written straight into a file. Every update download writes its file that way, so each one stopped at once and showed "Couldn't download version …". Checking for updates still worked, which is why the new version was found every time.
-- The answer is now a real stream, as it was before 2.6.97. Downloads work again on all three systems: Shroudly's own macOS download, and the updater used on Windows and Linux. Roblox's installer, downloaded the same way, works again too.
-- If a download ever fails, Shroudly now says so above its window with **Try again** and **Open download page** (this computer's own file, from Shroudly's mirror). Before, there was only one line under About.
-
-**If you are on 2.6.97, 2.6.98 or 2.6.99:** download the file for your computer from the table below (or from shroudly.codeshare.me) and install it over the one you have. Your settings stay. From 2.7.0 on, updates come by themselves again.
-
-### Several of your own servers (every platform, issue #114)
-- "Your own server" keeps the servers you have used (up to ten). One is in use at a time; the others are listed under it with **Use** and **Remove**.
-- **Stop using** no longer forgets the server: it stays in the list for later. Only **Remove** deletes it.
-- Saved servers are shown without their passwords.
-
-### Notes from Shroudly's makers, and updates that cannot wait (every platform)
-- Shroudly can now show a short note from its makers when the window opens (on Android and Apple devices, as a dialog), in your language, closed for good with one tap. It comes in the same signed remote settings file as the technique settings: a file not signed with Shroudly's key is refused, the note is plain text (no markup), and its link can only lead to Shroudly's own pages or its store listings.
-- On the computer, those settings can also say that copies older than a given version must update: such a copy then downloads and installs the update even with automatic updates off, still only the release's own files checked against their SHA-512. Nothing else can be sent this way, never any code.
-
-### Also in this version (from 2.6.98 and 2.6.99, for those who could not update)
-- Roblox's Play button in a browser opens Roblox again: since 2.6.97 it only brought up Shroudly's window.
-- YouTube's pictures load more often on networks that block some of Google's servers: Shroudly keeps several of Google's servers that answer and tries them one after another.
-
-### Tests
-- Notes: text in the language, then its base language, then English; links to any other host, a look-alike, another GitHub project, http, a password or a port dropped; markup shown as text, direction overrides and control characters dropped; not past its end; aimed by platform and version; the same rules in the Android and Apple code (unit tests on each).
-- A copy told it must update downloads by itself with automatic updates off; one that need not waits for the user; a rule that cannot be read changes nothing.
-- Saved servers: newest first, never twice, only links that parse, at most ten; the window cannot write the list directly.
-- A new test downloads a 3 MB file through the window shell's requests, behind a redirect as GitHub's links are: written with pipe as the macOS updater does it, through a chain of transforms as electron-updater does it, and with electron-updater's own download code and its SHA-512 check. On 2.6.99's code the first of these fails.
-
-### Downloads
-| OS | Intel / AMD (x64) | ARM |
-|----|-------------------|-----|
-| Windows 10 / 11 | `Shroudly-2.7.0-Windows-x64-Setup.exe` · 32-bit: `Shroudly-2.7.0-Windows-ia32-Setup.exe` | `Shroudly-2.7.0-Windows-arm64-Setup.exe` |
-| **Windows 7 / 8 / 8.1** | `Shroudly-2.7.0-Windows7-8-Setup.exe` (32- and 64-bit) | |
-| macOS 12+ | `Shroudly-2.7.0-macOS-x64.dmg` (Intel) | `Shroudly-2.7.0-macOS-arm64.dmg` (Apple Silicon) |
-| Debian / Ubuntu (22.04, Debian 12 and later) | `Shroudly-2.7.0-Linux-amd64.deb` | `Shroudly-2.7.0-Linux-arm64.deb` |
-| Arch / Manjaro | `Shroudly-2.7.0-Linux-x64.pacman` | AppImage |
-| Fedora / openSUSE | `Shroudly-2.7.0-Linux-x86_64.rpm` | AppImage |
-| Any distribution with WebKitGTK 4.1 | `Shroudly-2.7.0-Linux-x86_64.AppImage` | `Shroudly-2.7.0-Linux-arm64.AppImage` |
-| **Older Linux** (Ubuntu 18.04/20.04, Debian 10/11, RHEL 8/9) | `Shroudly-2.7.0-Linux-Compat-x86_64.AppImage` · `-Linux-Compat-amd64.deb` · `-Linux-Compat-x86_64.rpm` · `-Linux-Compat-x64.pacman` | `Shroudly-2.7.0-Linux-Compat-arm64.AppImage` |
-| **Old Linux** (CentOS / RHEL 7, Debian 9, Ubuntu 16.04) | `Shroudly-2.7.0-OldLinux-x86_64.AppImage` · `Shroudly-2.7.0-OldLinux-amd64.deb` · `Shroudly-2.7.0-OldLinux-x86_64.rpm` | |
-| 32-bit ARM (armhf) | | `Shroudly-2.7.0-Linux-Compat-armv7l.AppImage` · `Shroudly-2.7.0-Linux-Compat-armv7l.deb` |
-| **Android 8+, Android TV, Google TV** | `Shroudly-2.7.0-Android.apk` (one APK for every device) | same |
-| Android, smaller | `Shroudly-2.7.0-Android-arm64.apk` (64-bit ARM phones only, most of them) · `Shroudly-2.7.0-Android-lite.apk` (every phone, without Tor) | same |
-| **iPhone / iPad (iOS 16+), Mac (macOS 13+)** | | [Get it on the App Store](https://apps.apple.com/app/id6830329471) (iPhone, iPad and Mac) · 2.7.0 with the TestFlight testers first · `Shroudly-2.7.0-iOS.ipa` for TrollStore · Apple TV (tvOS 17+): TestFlight testers |
 | **Google Play** (Android, Android TV) | [Get it on Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) | same |
 | **A Linux server** | [one line](https://github.com/umutxyp/Shroudly#on-a-server) | same |
 
@@ -1272,5 +1240,13 @@ menu UI improved
 - Shroudly — `v2.7.1` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.1
 - Karing — `v1.2.28.3100` — Stable — https://github.com/KaringX/karing/releases/tag/v1.2.28.3100
 - Shroudly — `v2.7.4` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.4
+- PattNG — `2.4.6-P83` — Stable — https://github.com/patterniha/PattNG/releases/tag/2.4.6-P83
+- PattNG — `2.4.6-P82` — Stable — https://github.com/patterniha/PattNG/releases/tag/2.4.6-P82
+- Karing — `v1.2.29.3200` — Pre-release — https://github.com/KaringX/karing/releases/tag/v1.2.29.3200
+- Exclave — `0.17.84` — Stable — https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.84
+- Exclave — `0.17.83` — Stable — https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.83
+- Exclave — `0.17.78` — Stable — https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.78
+- Exclave — `0.17.77` — Stable — https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.77
+- Shroudly — `v2.7.5` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.5
 
 برای ثبت آگاهی، پس از اعلام کاربر «متوجه شدم»، مورد مربوط باید از `state/pending_ack.json` حذف شود. تا پیش از آن، موارد pending در گزارش‌های بعدی تکرار می‌شوند.
