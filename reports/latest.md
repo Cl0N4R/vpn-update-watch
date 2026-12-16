@@ -1,6 +1,6 @@
 # گزارش پایش نسخه‌ها
 
-آخرین بررسی (UTC): 2026-12-16T04:29:43.370544+00:00
+آخرین بررسی (UTC): 2026-12-16T19:34:47.445721+00:00
 
 > فقط داده‌های رسمی GitHub گزارش می‌شود؛ این ابزار درباره نصب یا ارتقا توصیه نمی‌کند.
 
@@ -254,6 +254,40 @@ Fix geo files update bug
 .
 
 ## Karing — `KaringX/karing`
+### v1.2.29.3202 (Pre-release)
+- Tag: `v1.2.29.3202`
+- تاریخ انتشار: 2026-12-16T09:07:59Z
+- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.29.3202
+- APKهای ARM64:
+  - [karing_1.2.29.3202_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.29.3202/karing_1.2.29.3202_android_arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+1. Fixed a network conversion error #2232
+2. Linux: Fixed an issue where the application would fail to launch on some systems #2233
+
+iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
+
+### v1.2.29.3201 (Pre-release)
+- Tag: `v1.2.29.3201`
+- تاریخ انتشار: 2026-12-16T04:35:42Z
+- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.29.3201
+- APKهای ARM64:
+  - [karing_1.2.29.3201_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.29.3201/karing_1.2.29.3201_android_arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+1. Fixed an error in default network conversion (introduced in 3005; subscriptions require a refresh) #2232 #2219
+2. Merged Russian (ru) translations #2228
+3. Fixed garbled text issues in 'netcheck' #2229
+4. Improved data type compatibility for xhttp conversions #2227
+5. Improved case-sensitivity handling during fingerprint conversion #2226
+6. Enhanced stack trace display for errors occurring when adding configurations
+7. Improved error messages related to YAML types
+8. Linux: Fixed a rendering issue that caused a black screen (introduced by Flutter 3.5.0)
+9. Linux: Added the `KARING_ENABLE_IMPELLER` environment variable; set to `1` to enable Impeller
+10. PC: Fixed an issue where the save path could not be selected during export (introduced in 3200)
+
+iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
+
 ### v1.2.29.3200 (Pre-release)
 - Tag: `v1.2.29.3200`
 - تاریخ انتشار: 2026-12-15T06:42:58Z
@@ -302,38 +336,6 @@ iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/k
 
 **یادداشت توسعه‌دهنده:**
 1. Improve 're-set [custom diversion group]' – invert the display layout
-
-iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
-
-### v1.2.27.3012 (Pre-release)
-- Tag: `v1.2.27.3012`
-- تاریخ انتشار: 2026-12-11T05:48:16Z
-- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.27.3012
-- APKهای ARM64:
-  - [karing_1.2.27.3012_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.27.3012/karing_1.2.27.3012_android_arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-1. Update core
-2. Update rulesets
-3. Pre-set [custom diversion group]: Added `geosite:google-play@cn` to the CN ruleset
-4. Android: Pre-set [custom diversion group] – added interception for TUN leaks #1510
-5. Android: Pre-set [custom diversion group] – added interception for Xiaomi-related leaks in the CN ruleset
-6. Fixed an issue where some traffic-routing data could be erroneously deleted during connection
-7. Fixed several layout errors
-
-iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
-
-### v1.2.27.3010 (Pre-release)
-- Tag: `v1.2.27.3010`
-- تاریخ انتشار: 2026-12-10T11:38:27Z
-- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.27.3010
-- APKهای ARM64:
-  - [karing_1.2.27.3010_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.27.3010/karing_1.2.27.3010_android_arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-1. Fixed an address translation error in Masque.
-2. Improved latency detection: results are now saved after every 200 checks, preventing data loss that previously occurred when the number of nodes was too large.
-3. Corrected an error in the `userId` prompt .
 
 iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
 
@@ -449,6 +451,73 @@ The only difference from 0.17.83 is that this version is compiled with `tlsdemot
 A separate version with `tlsdemote256ecc=0` enabled will no longer be provided. Upgrade to 0.17.83 and set GODEBUG `tlsdemote256ecc=0` on your own instead.
 
 ## ArasClient — `ArasTey/ArasClient`
+### ArasClient 1.9.5 (Stable)
+- Tag: `v1.9.5`
+- تاریخ انتشار: 2026-12-16T07:17:51Z
+- صفحه رسمی: https://github.com/ArasTey/ArasClient/releases/tag/v1.9.5
+- APKهای ARM64:
+  - [ArasClient_1.9.5_arm64-v8a.apk](https://github.com/ArasTey/ArasClient/releases/download/v1.9.5/ArasClient_1.9.5_arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+# ArasClient 1.9.5
+
+These APKs were compiled and signed by this workflow run, from the
+pinned sources — not copied off a developer machine. Take the file
+that matches your phone; the universal build installs anywhere and is
+the largest.
+
+## What changed
+
+Since `v1.9.4-beta`:
+
+
+### New
+- Psiphon's signed server list now ships inside the APK, so a fresh install has servers before it can download a list of its own. It can be refreshed from the Asset files screen like a geo file, and the build records when the bundled list was published so an upgrade replaces an older copy without touching a file the user picked
+- The Psiphon carrier and the standalone Psiphon profile offer the exit countries their own server list actually contains, and let the fronting scan choose which of Psiphon's built-in CDN edge lists it tries. Clearing Psiphon data forgets the servers and lists it has learned
+- The MASQUE SNI manager takes a handshake address (host:port), so names can be tested before the endpoint scan has put a gateway on the profile; the pair only steers the test and never changes what the profile connects to
+- Profiles that dial through Xray, and the Aether exit node, offer PattNG's dial modes: the oob.0, oob.0,0 and ttl.10 presets, plus Decoy222, which sends a decoy TLS ClientHello (its SNI spoofing) before the real one. Share links carry the setting
+
+### Improved
+- The Aether editor's identity and advanced sections fold away, keeping the actions most profiles need within reach
+- Aether 2.5.2 hands the HTTP/3 connection over on IPv6 gateways too, so a handshake helper works on both IP versions
+
+### Fixed
+- Importing a link, shared text or QR code no longer replaces the profiles of the default group: the imported profiles join them, and a subscription update still replaces its own
+
+
+## Install
+
+1. Download the APK for your architecture (`arm64-v8a` fits most modern phones).
+2. Allow installs from unknown sources for the app you downloaded with.
+3. Install. An existing ArasClient is upgraded in place: the signing key has not changed.
+
+The in-app updater downloads these same files, so a release without
+its assets leaves people on the old version until they are attached.
+
+## Build information
+
+| | |
+|---|---|
+| versionName | `1.9.5` |
+| versionCode | `1905` (per-ABI builds use +1..+4) |
+| commit | `d316aef933993d03d2c0df6fb6df113773b4f564` |
+| xray core | `ArasTey/xray-core@4edcd5c1456d315668f4961ad491ecaee22b131a` |
+| core bindings | `ArasTey/AndroidLibXrayLite@3e76c36ed4682cd1347b1d07278fbddedd1d5ff1` |
+| Go / JDK / NDK | `1.27` / `17` / `27.2.12479018` |
+| signing certificate | `3b2a6fa9c328d002ff737976a7b384423ad844346927d208052bb49ed920b5ba` |
+| build run | [49740952707](https://github.com/ArasTey/ArasClient/actions/runs/49740952707) |
+
+## Checksums
+
+```
+4b4e58369d6cae0fbb8dc9d1c4d763c976c9dc4e9cadd0195887f3a2dea637db  ArasClient_1.9.5_arm64-v8a.apk
+bf39b2e4efa6933eca1fc8f75cf75c070ddf19dd4df845467f946feec425f74e  ArasClient_1.9.5_armeabi-v7a.apk
+44dde2e02e7c6446d1b05d1aefe29c23e7b78c97473f31496b1b8e7c1f1cfdf1  ArasClient_1.9.5_x86_64.apk
+1ef5571e10b2859a631530cf6c359172601ccf415de2900aa1cad5d3c137cae7  ArasClient_1.9.5_x86.apk
+d736dd0621fe5cb96764dcd066af2b68ded12d11b5ddec5a9da8bc344fb86c00  ArasClient_1.9.5_universal.apk
+```
+
+
 ### ArasClient 1.9.4-beta (Pre-release)
 - Tag: `v1.9.4-beta`
 - تاریخ انتشار: 2026-12-12T19:16:52Z
@@ -705,77 +774,34 @@ d672acbe5fee46541d2adbb56881a81c0510639048875a3b07f8908bab01efb9  ArasClient_1.9
 
 
 
-### ArasClient 1.9.0 (Stable)
-- Tag: `v1.9.0`
-- تاریخ انتشار: 2026-11-22T16:16:23Z
-- صفحه رسمی: https://github.com/ArasTey/ArasClient/releases/tag/v1.9.0
+## Shroudly — `umutxyp/Shroudly`
+### Shroudly v2.7.6 (Stable)
+- Tag: `v2.7.6`
+- تاریخ انتشار: 2026-12-16T07:39:47Z
+- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.7.6
 - APKهای ARM64:
-  - [ArasClient_1.9.0_arm64-v8a.apk](https://github.com/ArasTey/ArasClient/releases/download/v1.9.0/ArasClient_1.9.0_arm64-v8a.apk)
+  - [Shroudly-2.7.6-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.7.6/Shroudly-2.7.6-Android-arm64.apk)
 
 **یادداشت توسعه‌دهنده:**
-# ArasClient 1.9.0
+## Shroudly 2.7.6
 
-These APKs were compiled and signed by this workflow run, from the
-pinned sources — not copied off a developer machine. Take the file
-that matches your phone; the universal build installs anywhere and is
-the largest.
+**A name that a network blocks by its own address now opens at another of its site's servers that answers there (issue #129: Roblox Studio on TTNet).**
 
-## What changed
+### Another server of the same site
+- Some networks block a site by the addresses on their censor's list. TTNet in Turkey cuts the address roblox.com itself has, and the Roblox names that share it (pulsar.roblox.com, silver.roblox.com, which Roblox Studio waits on) went nowhere: "could not be reached", even with Advanced mode on. Meanwhile www.roblox.com opened at another Roblox server, which answers for those names too.
+- Shroudly now keeps, for each site, the servers where its connections got an answer lately. When every address of a name gets nowhere (the network's own DNS included), the name is tried at one of those servers, on the same connection. The server has to be in the same network block as the name's own address: the same company's network, never another provider's. If it gets through, the name goes there for half an hour.
+- The app still checks the site's certificate against the name, so no other server can pass for the site. Only for HTTPS (port 443), and never with "Only this server" for DNS.
+- The log says so: "its addresses get nowhere here; trying another of its site's servers that answers here".
 
-Since `v1.8.97`:
+Desktop, Android, iPhone, iPad, Mac and Apple TV: the engine is the same everywhere.
 
-### New
-- Four app themes, picked during onboarding and switchable in Settings
-- First-run coach-mark guide that spotlights the real controls instead of text pages
-- Jalali (Persian) dates for subscription expiry
+### Tests
+- The engine: a blocked name is answered at its site's other server on its first connection, its next connection goes straight there, a name in another network is never sent there, and nothing of this happens with "Only this server".
+- Android: the new log lines.
 
-### Improved
-- Subscription tab rail and two-column config cards rebuilt in the PattNG style
-- Ping results are color-coded by delay; tap the stop icon to cancel a running test
-- Bottom bar text shrinks to fit instead of truncating
-- Unified corner radius across cards and bars; cleaner menus and insets
-- Inter + Dastkhat typography
-
-### Under the hood
-- New xray core (patterniha v26.11.21) with Serverless-for-Iran v62 support
-- Rebuilt native libraries: libaether 2.4.0 and the hev socks tunnel 2.20.0, with the JNI package-name fix and a hardened tun2socks start that can no longer kill the VPN process
-- The whole release is now compiled and signed by GitHub Actions from pinned sources
-
-## Install
-
-1. Download the APK for your architecture (`arm64-v8a` fits most modern phones).
-2. Allow installs from unknown sources for the app you downloaded with.
-3. Install. An existing ArasClient is upgraded in place: the signing key has not changed.
-
-The in-app updater downloads these same files, so a release without
-its assets leaves people on the old version until they are attached.
-
-## Build information
-
-| | |
-|---|---|
-| versionName | `1.9.0` |
-| versionCode | `1900` (per-ABI builds use +1..+4) |
-| commit | `1b7664df49c9923a41877073c3cfba37d282e300` |
-| xray core | `ArasTey/xray-core@aras-core-26.11.21` |
-| core bindings | `ArasTey/AndroidLibXrayLite@33f200abc13762b5c79a11597f2273fdef1d21e7` |
-| Go / JDK / NDK | `1.27` / `17` / `27.2.12479018` |
-| signing certificate | `3b2a6fa9c328d002ff737976a7b384423ad844346927d208052bb49ed920b5ba` |
-| build run | [45041139883](https://github.com/ArasTey/ArasClient/actions/runs/45041139883) |
-
-## Checksums
-
-```
-1d9679766e30b37fcb9b296c7dc44e0e41b2693aeba9b01476b16c413ea3b2e6  ArasClient_1.9.0_arm64-v8a.apk
-4b4ebfb35505b23ed33a1ab348d5a2a5e7176ef34c78250fbe3309dd2ed90f6e  ArasClient_1.9.0_armeabi-v7a.apk
-0e0953d3feafa590ab77b46d5c27fe72733646e00f7a1b56fd991b17d374e67f  ArasClient_1.9.0_x86_64.apk
-47d3211d62ad4ab00d750eb4b8b9d68365b9691024fa0849ff86c86bf93da986  ArasClient_1.9.0_x86.apk
-739af586464c73cdc8e545a3161c8dae344b10c983ab042119da68dfe115fdd9  ArasClient_1.9.0_universal.apk
-```
+2.7.5's notes: [v2.7.5](https://github.com/umutxyp/Shroudly/releases/tag/v2.7.5).
 
 
-
-## Shroudly — `umutxyp/Shroudly`
 ### Shroudly v2.7.5 (Stable)
 - Tag: `v2.7.5`
 - تاریخ انتشار: 2026-12-15T00:02:16Z
@@ -899,67 +925,6 @@ its assets leaves people on the old version until they are attached.
 - Engine unit tests for the hashed table (thousands of connections, ends in the middle of a chain), the one-record check, the "went the stronger way" lookup and the engine's program names.
 
 2.7.1's notes: [v2.7.1](https://github.com/umutxyp/Shroudly/releases/tag/v2.7.1).
-
-
-### Shroudly v2.7.1 (Stable)
-- Tag: `v2.7.1`
-- تاریخ انتشار: 2026-12-12T20:14:44Z
-- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.7.1
-- APKهای ARM64:
-  - [Shroudly-2.7.1-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.7.1/Shroudly-2.7.1-Android-arm64.apk)
-
-**یادداشت توسعه‌دهنده:**
-## Shroudly 2.7.1
-
-**Tor downloads where github.com and torproject.org are both blocked, and a Tor Browser beside Shroudly no longer holds back its last way out (issue #123). League of Legends and VALORANT start again where the network blocks the Riot Client but not Riot's website.**
-
-### Tor on networks that block GitHub and the Tor Project (Windows, macOS, Linux)
-- The computers fetch Tor the first time a site needs it. Its sources were this repository's release (github.com), the Tor Project's archive and dist.torproject.org. A network that cuts github.com and torproject.org by address left none of them: every try ended in "SOCKS connect failed", and dist.torproject.org answered 404, as it keeps only the newest Tor Browser.
-- The same files now also come from this repository's `tor-files` branch, through raw.githubusercontent.com. That name is served by Fastly, not from github.com's addresses, and Shroudly already reads its remote settings there. Where that name is cut too, the request goes through another Fastly site (www.python.org, pypi.org, www.fastly.com, www.ted.com), as the site list and the ad list already do.
-- Whichever way it comes, a file is used only if its SHA-256 is the one pinned from the Tor Project's signed list. `scripts/tor-files-branch.sh` puts a pinned version into the branch, after the same check.
-
-### A Tor Browser is not "another tool in the way" (every computer)
-- A Tor running beside Shroudly (the Tor Browser, a Tor of your own) was counted like a VPN or another bypass tool. The app said to close it, and Shroudly's own Tor was never started while it ran, whatever the site needed.
-- Tor only carries the programs set to use it, so it changes none of Shroudly's connections. It is now named in the log and the report ("it does not interfere"), and nothing more. Shroudly's own Tor runs on its own port and folder beside it.
-
-### League of Legends and VALORANT where the network blocks the Riot Client (Windows, macOS)
-- Whether a network blocks Riot was judged by Riot's website alone (www.leagueoflegends.com). A TTNet line left the website open and cut the name the Riot Client goes to first (clientconfig.rpg.riotgames.com) at the handshake. Shroudly took Riot for open and sent its sign-in and games straight out, around itself, into the block: "no internet connection" while the Riot Client fetched a required update.
-- The Riot Client's own names (its settings, the sign-in) are now asked about too. One of them blocked: Riot is blocked here, and its programs go through Shroudly, as they do where the website is blocked.
-- A check made while Advanced mode's packet driver is at work goes out with its decoys, so "opens" then means "opens with Advanced mode", not "opens on the bare network". A service found open that way is no longer sent around Shroudly: Vanguard has the driver unloaded while a game runs, and the game would be on the bare network. The log says "with Advanced mode on".
-- The first names a Riot program asks for through Games and apps mode are logged with the way each went, so a report shows what the client did.
-- A service found open earlier is looked at again when the engine needs a technique for one of its names, or sees it cut: that name is asked about itself, once. Blocked, the service goes through Shroudly again at once (Discord, Roblox and Riot alike).
-- Where Riot is open, the program proxy of Games and apps mode now sends its names straight out too, as the system proxy (PAC) already did. Up to 2.7.0 only one of the two knew, so the same name could go two ways.
-- Riot's client is found installed by its own folder for the user too (a client on another drive), and the first request a Riot program makes through Games and apps mode starts the check.
-- Restart the Riot Client once after updating (quit it from the tray), so it picks the route up.
-- From the logs of one report; the reporter could not try the last build. If League or VALORANT still say "no internet connection" for you on 2.7.1, please send the log (Logs → Save logs) a minute after the error.
-
-### Updates
-- 2.6.97 to 2.6.99 cannot download an update by themselves (fixed in 2.7.0). They show "2.7.1-download-at-shroudly.codeshare.me" as the new version: install 2.7.1 once from [codeshare.me](https://codeshare.me/projects/shroudly#download). 2.7.0 and every other version update by themselves.
-
-### Tests
-- Autopilot: a service's other names are asked about after its own; one blocked is the verdict, by that name; a name the engine needed a technique for while the service counted as open is asked about itself once, and a blocked answer ends the "open" verdict. The Riot Client's per-user folder on Windows.
-- Program proxy: the direct list is set once (the same list again changes nothing); Riot's names and their subdomains go straight, look-alikes (riotgames.com.evil.example, notriotgames.com) and other names through the engine; emptied when Riot is found blocked, it drops every remembered decision and Riot goes through the engine again.
-- Diagnostics: a Tor of the user's, the Tor Browser and a second tor.exe are named, never as a conflict, so they neither warn nor hold back the last way out; Shroudly's own tor.exe is not named at all.
-- Tor download: a source whose name is cut is asked for through its front (the front's name in the ClientHello and its certificate checked, the source's in Host); what comes through a front is refused when its SHA-256 differs; the order of the sources. Checked by hand against the real raw.githubusercontent.com, directly and through www.python.org: the pinned SHA-256.
-
-### Downloads
-| OS | Intel / AMD (x64) | ARM |
-|----|-------------------|-----|
-| Windows 10 / 11 | `Shroudly-2.7.1-Windows-x64-Setup.exe` · 32-bit: `Shroudly-2.7.1-Windows-ia32-Setup.exe` | `Shroudly-2.7.1-Windows-arm64-Setup.exe` |
-| **Windows 7 / 8 / 8.1** | `Shroudly-2.7.1-Windows7-8-Setup.exe` (32- and 64-bit) | |
-| macOS 12+ | `Shroudly-2.7.1-macOS-x64.dmg` (Intel) | `Shroudly-2.7.1-macOS-arm64.dmg` (Apple Silicon) |
-| Debian / Ubuntu (22.04, Debian 12 and later) | `Shroudly-2.7.1-Linux-amd64.deb` | `Shroudly-2.7.1-Linux-arm64.deb` |
-| Arch / Manjaro | `Shroudly-2.7.1-Linux-x64.pacman` | AppImage |
-| Fedora / openSUSE | `Shroudly-2.7.1-Linux-x86_64.rpm` | AppImage |
-| Any distribution with WebKitGTK 4.1 | `Shroudly-2.7.1-Linux-x86_64.AppImage` | `Shroudly-2.7.1-Linux-arm64.AppImage` |
-| **Older Linux** (Ubuntu 18.04/20.04, Debian 10/11, RHEL 8/9) | `Shroudly-2.7.1-Linux-Compat-x86_64.AppImage` · `-Linux-Compat-amd64.deb` · `-Linux-Compat-x86_64.rpm` · `-Linux-Compat-x64.pacman` | `Shroudly-2.7.1-Linux-Compat-arm64.AppImage` |
-| **Old Linux** (CentOS / RHEL 7, Debian 9, Ubuntu 16.04) | `Shroudly-2.7.1-OldLinux-x86_64.AppImage` · `Shroudly-2.7.1-OldLinux-amd64.deb` · `Shroudly-2.7.1-OldLinux-x86_64.rpm` | |
-| 32-bit ARM (armhf) | | `Shroudly-2.7.1-Linux-Compat-armv7l.AppImage` · `Shroudly-2.7.1-Linux-Compat-armv7l.deb` |
-| **Android 8+, Android TV, Google TV** | `Shroudly-2.7.1-Android.apk` (one APK for every device) | same |
-| Android, smaller | `Shroudly-2.7.1-Android-arm64.apk` (64-bit ARM phones only, most of them) · `Shroudly-2.7.1-Android-lite.apk` (every phone, without Tor) | same |
-| **iPhone / iPad (iOS 16+), Mac (macOS 13+)** | | [Get it on the App Store](https://apps.apple.com/app/id6830329471) (iPhone, iPad and Mac) · 2.7.1 with the TestFlight testers first · `Shroudly-2.7.1-iOS.ipa` for TrollStore · Apple TV (tvOS 17+): TestFlight testers |
-| **Google Play** (Android, Android TV) | [Get it on Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) | same |
-| **A Linux server** | [one line](https://github.com/umutxyp/Shroudly#on-a-server) | same |
 
 
 ## MahsaNG — `GFW-knocker/MahsaNG`
@@ -1232,5 +1197,9 @@ menu UI improved
 - Exclave — `0.17.77` — Stable — https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.77
 - Shroudly — `v2.7.5` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.5
 - Exclave — `0.17.85` — Stable — https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.85
+- Karing — `v1.2.29.3202` — Pre-release — https://github.com/KaringX/karing/releases/tag/v1.2.29.3202
+- Karing — `v1.2.29.3201` — Pre-release — https://github.com/KaringX/karing/releases/tag/v1.2.29.3201
+- ArasClient — `v1.9.5` — Stable — https://github.com/ArasTey/ArasClient/releases/tag/v1.9.5
+- Shroudly — `v2.7.6` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.6
 
 برای ثبت آگاهی، پس از اعلام کاربر «متوجه شدم»، مورد مربوط باید از `state/pending_ack.json` حذف شود. تا پیش از آن، موارد pending در گزارش‌های بعدی تکرار می‌شوند.
