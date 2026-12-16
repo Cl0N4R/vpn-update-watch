@@ -1,6 +1,6 @@
 # گزارش پایش نسخه‌ها
 
-آخرین بررسی (UTC): 2026-12-15T06:56:39.439929+00:00
+آخرین بررسی (UTC): 2026-12-16T04:29:43.370544+00:00
 
 > فقط داده‌های رسمی GitHub گزارش می‌شود؛ این ابزار درباره نصب یا ارتقا توصیه نمی‌کند.
 
@@ -274,6 +274,7 @@ Fix geo files update bug
 10. PC: Fixed an issue where the language in the system tray did not update after changing the application language.
 11. Added support for adding V2Ray "Sudoku" nodes.
 12. Linux: Removed the dependency on `libayatana-appindicator3`. #2102
+13.  Fixed: compare path in LocalImageProvider equality (Co-authored-by: cleoanka)- #2215
 
 iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
 
@@ -372,6 +373,21 @@ iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/k
 
 
 ## Exclave — `ExclaveNetwork/Exclave`
+### 0.17.85 (Stable)
+- Tag: `0.17.85`
+- تاریخ انتشار: 2026-12-15T07:30:28Z
+- صفحه رسمی: https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.85
+- APKهای ARM64:
+  - [Exclave-0.17.85-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.85/Exclave-0.17.85-arm64-v8a.apk)
+  - [Exclave-0.17.85-legacy-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.85/Exclave-0.17.85-legacy-arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+- Update mieru to v3.41.0 and add support for so-called "TCP fragment traffic pattern".
+
+mieru chose to introduce a [breaking change](https://github.com/enfein/mieru/releases/tag/v3.41.0) in the current protocol version rather than in the next major protocol version. This unfortunately means that Exclave <= 0.17.28 will be rejected by mita server >= v3.41.0.
+
+The author of mieru claimed that a [vulnerability](https://github.com/enfein/mieru/issues/339) affecting all mieru versions was found in mieru UDP proxy protocol, which leads to traffic identification. Unfortunately, no details have not been disclosed yet. The author of mieru urged users to stop using mieru UDP proxy protocol and use mieru TCP protocol instead. The author of mieru claimed that it requires a breaking change in the next major protocol version to fix this vulnerability, but there is no ETA. 
+
 ### 0.17.84 (Stable)
 - Tag: `0.17.84`
 - تاریخ انتشار: 2026-12-14T17:39:12Z
@@ -431,39 +447,6 @@ Compared to 0.17.75:
 The only difference from 0.17.83 is that this version is compiled with `tlsdemote256ecc=0`.
 
 A separate version with `tlsdemote256ecc=0` enabled will no longer be provided. Upgrade to 0.17.83 and set GODEBUG `tlsdemote256ecc=0` on your own instead.
-
-### 0.17.81 (Stable)
-- Tag: `0.17.81`
-- تاریخ انتشار: 2026-12-09T16:36:36Z
-- صفحه رسمی: https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.81
-- APKهای ARM64:
-  - [Exclave-0.17.81-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.81/Exclave-0.17.81-arm64-v8a.apk)
-  - [Exclave-0.17.81-legacy-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.81/Exclave-0.17.81-legacy-arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-Compared to 0.17.73:
-
-- SSH can now enable both public key authentication and password authentication.
-- By updating `golang.org/x/crypto`, SSH now supports `ssh-mldsa44-ed25519` signature algorithm. [^1] [^2]
-- Breaking change: SSH now refuses to connect to a server without host key configured unless "skip host key verification" is enabled.
-- Major behavior change by updating Go to 1.27.5: `crypto/tls` now sends X25519MLKEM768 and P-384 as the key share by default, instead of the previous X25519MLKEM768 and X25519. [^1] [^3]
-  - For TLS-based protocols, a neither-X25519MLKEM768-nor-P384 (e.g. X25519-only) server is still able to connect, but with Hello Retry Request and at the cost of an extra RTT.
-  - uTLS and uTLS-based REALITY are unaffected so far. uTLS mimics the Client Hello (including key share) of browsers and currently lacks maintenance, so it is unlikely to have such a major behavior change in the near future.
-  - REALITY and JLS/ShadowQUIC do not support Hello Retry Request, and REALITY must use X25519MLKEM768 or X25519. Exclave uses `crypto/tls` forks for REALITY and ShadowQUIC, and merging the latest changes from `crypto/tls` is a breaking change for REALITY and ShadowQUIC, so Exclave currently still keeps the previous key share behavior, sends X25519MLKEM768 and X25519 as the key share for REALITY and ShadowQUIC, and waits for more information for further decision.
-  - To restore the previous key share behavior for `crypto/tls`, set `GODEBUG` value `tlsdemote256ecc=0` (see Exclave wiki "Experiments" page for how to do this).
-
-[^1]: https://words.filippo.io/nsa-advisory/
-[^2]: https://github.com/golang/go/issues/82315
-[^3]: https://github.com/golang/go/issues/83641
-
----
-
-Edited on December 14, 2026
-
-Known issue: There is a bug in the quic-go fork used by Hysteria 2. When "Chrome Parrot" is enabled, connection may fail if the handshake encounters Hello Retry Request. See https://github.com/HyNetworks/quic-go/pull/11.
-
----
-
 
 ## ArasClient — `ArasTey/ArasClient`
 ### ArasClient 1.9.4-beta (Pre-release)
@@ -1248,5 +1231,6 @@ menu UI improved
 - Exclave — `0.17.78` — Stable — https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.78
 - Exclave — `0.17.77` — Stable — https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.77
 - Shroudly — `v2.7.5` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.5
+- Exclave — `0.17.85` — Stable — https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.85
 
 برای ثبت آگاهی، پس از اعلام کاربر «متوجه شدم»، مورد مربوط باید از `state/pending_ack.json` حذف شود. تا پیش از آن، موارد pending در گزارش‌های بعدی تکرار می‌شوند.

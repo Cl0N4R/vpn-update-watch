@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-15T06:56:39.439929+00:00",
+  "checked_at_utc": "2026-12-16T04:29:43.370544+00:00",
   "device": {
     "android_version": 13,
     "architecture": "arm64-v8a",
@@ -2994,7 +2994,7 @@
           "published_at": "2026-12-15T06:42:58Z",
           "prerelease": true,
           "url": "https://github.com/KaringX/karing/releases/tag/v1.2.29.3200",
-          "notes": "1. Fixed a panic caused by core logging.\r\n2. Updated Flutter and dependencies; migrated some dependencies.\r\n3. Updated Go (Golang).\r\n4. Improved UDPOverTCP.\r\n5. Fixed an issue where editing a manually added WireGuard configuration would cause an error.\r\n6. Android: For apps with a resolution exceeding 4K, certain pages will now open in an external browser.\r\n7. Improved error handling for issues related to `Platform.resolvedExecutable`.\r\n8. Filtered out local DNS (127.0.0.1) from the configuration to prevent resolution failures.\r\n9. iOS: Disabled loopback.\r\n10. PC: Fixed an issue where the language in the system tray did not update after changing the application language.\r\n11. Added support for adding V2Ray \"Sudoku\" nodes.\r\n12. Linux: Removed the dependency on `libayatana-appindicator3`. #2102\r\n\r\niOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552",
+          "notes": "1. Fixed a panic caused by core logging.\r\n2. Updated Flutter and dependencies; migrated some dependencies.\r\n3. Updated Go (Golang).\r\n4. Improved UDPOverTCP.\r\n5. Fixed an issue where editing a manually added WireGuard configuration would cause an error.\r\n6. Android: For apps with a resolution exceeding 4K, certain pages will now open in an external browser.\r\n7. Improved error handling for issues related to `Platform.resolvedExecutable`.\r\n8. Filtered out local DNS (127.0.0.1) from the configuration to prevent resolution failures.\r\n9. iOS: Disabled loopback.\r\n10. PC: Fixed an issue where the language in the system tray did not update after changing the application language.\r\n11. Added support for adding V2Ray \"Sudoku\" nodes.\r\n12. Linux: Removed the dependency on `libayatana-appindicator3`. #2102\r\n13.  Fixed: compare path in LocalImageProvider equality (Co-authored-by: cleoanka)- #2215\r\n\r\niOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552",
           "arm64_apks": [
             {
               "name": "karing_1.2.29.3200_android_arm64-v8a.apk",
@@ -4377,6 +4377,68 @@
       "error": null,
       "releases": [
         {
+          "tag": "0.17.85",
+          "title": "0.17.85",
+          "published_at": "2026-12-15T07:30:28Z",
+          "prerelease": false,
+          "url": "https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.85",
+          "notes": "- Update mieru to v3.41.0 and add support for so-called \"TCP fragment traffic pattern\".\r\n\r\nmieru chose to introduce a [breaking change](https://github.com/enfein/mieru/releases/tag/v3.41.0) in the current protocol version rather than in the next major protocol version. This unfortunately means that Exclave <= 0.17.28 will be rejected by mita server >= v3.41.0.\r\n\r\nThe author of mieru claimed that a [vulnerability](https://github.com/enfein/mieru/issues/339) affecting all mieru versions was found in mieru UDP proxy protocol, which leads to traffic identification. Unfortunately, no details have not been disclosed yet. The author of mieru urged users to stop using mieru UDP proxy protocol and use mieru TCP protocol instead. The author of mieru claimed that it requires a breaking change in the next major protocol version to fix this vulnerability, but there is no ETA. ",
+          "arm64_apks": [
+            {
+              "name": "Exclave-0.17.85-arm64-v8a.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.85/Exclave-0.17.85-arm64-v8a.apk",
+              "size": 25464344
+            },
+            {
+              "name": "Exclave-0.17.85-legacy-arm64-v8a.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.85/Exclave-0.17.85-legacy-arm64-v8a.apk",
+              "size": 25411843
+            }
+          ],
+          "assets": [
+            {
+              "name": "Exclave-0.17.85-arm64-v8a.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.85/Exclave-0.17.85-arm64-v8a.apk",
+              "size": 25464344
+            },
+            {
+              "name": "Exclave-0.17.85-armeabi-v7a.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.85/Exclave-0.17.85-armeabi-v7a.apk",
+              "size": 26129658
+            },
+            {
+              "name": "Exclave-0.17.85-legacy-arm64-v8a.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.85/Exclave-0.17.85-legacy-arm64-v8a.apk",
+              "size": 25411843
+            },
+            {
+              "name": "Exclave-0.17.85-legacy-armeabi-v7a.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.85/Exclave-0.17.85-legacy-armeabi-v7a.apk",
+              "size": 26076226
+            },
+            {
+              "name": "Exclave-0.17.85-legacy-x86.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.85/Exclave-0.17.85-legacy-x86.apk",
+              "size": 27303393
+            },
+            {
+              "name": "Exclave-0.17.85-legacy-x86_64.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.85/Exclave-0.17.85-legacy-x86_64.apk",
+              "size": 26694981
+            },
+            {
+              "name": "Exclave-0.17.85-x86.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.85/Exclave-0.17.85-x86.apk",
+              "size": 27357258
+            },
+            {
+              "name": "Exclave-0.17.85-x86_64.apk",
+              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.85/Exclave-0.17.85-x86_64.apk",
+              "size": 26746695
+            }
+          ]
+        },
+        {
           "tag": "0.17.84",
           "title": "0.17.84",
           "published_at": "2026-12-14T17:39:12Z",
@@ -5551,68 +5613,6 @@
               "name": "Exclave-0.17.62-x86_64.apk",
               "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.62/Exclave-0.17.62-x86_64.apk",
               "size": 26162687
-            }
-          ]
-        },
-        {
-          "tag": "0.17.60",
-          "title": "0.17.60",
-          "published_at": "2026-10-10T12:36:12Z",
-          "prerelease": false,
-          "url": "https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.60",
-          "notes": "Compared to 0.17.56:\r\n\r\n- The regular version now requires Android 7.0 or later. Use the legacy version for Android 5.0, 5.1 and 6.0.\r\n- Third-party breaking change and \"[security fix](https://github.com/v2fly/v2ray-core/releases/tag/v5.54.2)\" for V2Ray QUIC transport: The default ALPN is now \"h3\" rather than \"h2\" and \"http/1.1\". QUIC connection ID length now follows quic-go default rather than being an uncommon value. The ALPN breaking change does not apply to the built-in Shadowsocks v2ray-plugin.\r\n- Replace the uTLS-based REALITY implementation with a Go-TLS-derived one and no longer mimic browsers by default. The uTLS-based REALITY implementation can still be used, but it is no longer the default.\r\n- Add experimental [RFC 9298](https://www.rfc-editor.org/info/rfc9298/) CONNECT-UDP support for HTTP/1.1, HTTP/2 and HTTP/3 CONNECT tunnels.\r\n- Update Hysteria 2 Chrome Parrot to Chrome 154.\r\n- Fix XHTTP HTTP/2 XMUX number of connections (https://github.com/XTLS/Xray-core/issues/6797).\r\n- Fix UDP DNS deadlock (by [@wybb](https://github.com/wybb)).\r\n- Optimize profile list refresh (by [@Erspit](https://github.com/Erspit)).\r\n- Fix crash on proxy shutdown (#492).\r\n\r\nCompared to 0.17.58:\r\n- Minor fixes.",
-          "arm64_apks": [
-            {
-              "name": "Exclave-0.17.60-arm64-v8a.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.60/Exclave-0.17.60-arm64-v8a.apk",
-              "size": 24879936
-            },
-            {
-              "name": "Exclave-0.17.60-legacy-arm64-v8a.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.60/Exclave-0.17.60-legacy-arm64-v8a.apk",
-              "size": 25741686
-            }
-          ],
-          "assets": [
-            {
-              "name": "Exclave-0.17.60-arm64-v8a.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.60/Exclave-0.17.60-arm64-v8a.apk",
-              "size": 24879936
-            },
-            {
-              "name": "Exclave-0.17.60-armeabi-v7a.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.60/Exclave-0.17.60-armeabi-v7a.apk",
-              "size": 25536858
-            },
-            {
-              "name": "Exclave-0.17.60-legacy-arm64-v8a.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.60/Exclave-0.17.60-legacy-arm64-v8a.apk",
-              "size": 25741686
-            },
-            {
-              "name": "Exclave-0.17.60-legacy-armeabi-v7a.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.60/Exclave-0.17.60-legacy-armeabi-v7a.apk",
-              "size": 26397708
-            },
-            {
-              "name": "Exclave-0.17.60-legacy-x86.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.60/Exclave-0.17.60-legacy-x86.apk",
-              "size": 27619519
-            },
-            {
-              "name": "Exclave-0.17.60-legacy-x86_64.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.60/Exclave-0.17.60-legacy-x86_64.apk",
-              "size": 26991571
-            },
-            {
-              "name": "Exclave-0.17.60-x86.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.60/Exclave-0.17.60-x86.apk",
-              "size": 26757646
-            },
-            {
-              "name": "Exclave-0.17.60-x86_64.apk",
-              "url": "https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.60/Exclave-0.17.60-x86_64.apk",
-              "size": 26129019
             }
           ]
         }
@@ -11785,6 +11785,14 @@
       "tag": "v2.7.5",
       "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.5",
       "first_seen": "2026-12-15T06:56:38.977339+00:00",
+      "prerelease": false
+    },
+    {
+      "app": "Exclave",
+      "repo": "ExclaveNetwork/Exclave",
+      "tag": "0.17.85",
+      "url": "https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.85",
+      "first_seen": "2026-12-16T04:29:41.510800+00:00",
       "prerelease": false
     }
   ]
