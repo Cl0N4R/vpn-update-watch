@@ -926,5 +926,13 @@
     "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.6",
     "first_seen": "2026-12-16T19:34:46.946640+00:00",
     "prerelease": false
+  },
+  "KaringX/karing@v1.2.29.3203": {
+    "app": "Karing",
+    "repo": "KaringX/karing",
+    "tag": "v1.2.29.3203",
+    "url": "https://github.com/KaringX/karing/releases/tag/v1.2.29.3203",
+    "first_seen": "2026-12-17T15:58:20.656607+00:00",
+    "prerelease": true
   }
 }

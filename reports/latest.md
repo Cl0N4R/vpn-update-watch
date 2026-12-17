@@ -1,6 +1,6 @@
 # گزارش پایش نسخه‌ها
 
-آخرین بررسی (UTC): 2026-12-16T19:34:47.445721+00:00
+آخرین بررسی (UTC): 2026-12-17T15:58:24.163296+00:00
 
 > فقط داده‌های رسمی GitHub گزارش می‌شود؛ این ابزار درباره نصب یا ارتقا توصیه نمی‌کند.
 
@@ -254,6 +254,22 @@ Fix geo files update bug
 .
 
 ## Karing — `KaringX/karing`
+### v1.2.29.3203 (Pre-release)
+- Tag: `v1.2.29.3203`
+- تاریخ انتشار: 2026-12-17T02:34:55Z
+- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.29.3203
+- APKهای ARM64:
+  - [karing_1.2.29.3203_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.29.3203/karing_1.2.29.3203_android_arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+1. Fixed an issue where existing routing rules would be overwritten when manually adding preset routing rules #1963
+2. Standardized the text editor background to black, ensuring all content remains visible when using the dark theme #2235
+3. PC: Fixed an issue where the window size could not be adjusted by dragging its edges (introduced in version 3200) #2238 #2234
+4. Improved latency testing: Long-press the "lightning icon" to test only those nodes that have failed or have not yet been tested #2204
+
+
+iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
+
 ### v1.2.29.3202 (Pre-release)
 - Tag: `v1.2.29.3202`
 - تاریخ انتشار: 2026-12-16T09:07:59Z
@@ -324,18 +340,6 @@ iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/k
 2. Fixed an issue where TLS certificates were not being converted.
 3. Fixed an xhttp h3 error: "unsupported usage for uTLS."
 4. Fixed an issue that caused errors when editing `udp_over_tcp` settings.
-
-iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
-
-### v1.2.27.3013 (Stable)
-- Tag: `v1.2.27.3013`
-- تاریخ انتشار: 2026-12-12T03:26:50Z
-- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.27.3013
-- APKهای ARM64:
-  - [karing_1.2.27.3013_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.27.3013/karing_1.2.27.3013_android_arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-1. Improve 're-set [custom diversion group]' – invert the display layout
 
 iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
 
@@ -1201,5 +1205,6 @@ menu UI improved
 - Karing — `v1.2.29.3201` — Pre-release — https://github.com/KaringX/karing/releases/tag/v1.2.29.3201
 - ArasClient — `v1.9.5` — Stable — https://github.com/ArasTey/ArasClient/releases/tag/v1.9.5
 - Shroudly — `v2.7.6` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.6
+- Karing — `v1.2.29.3203` — Pre-release — https://github.com/KaringX/karing/releases/tag/v1.2.29.3203
 
 برای ثبت آگاهی، پس از اعلام کاربر «متوجه شدم»، مورد مربوط باید از `state/pending_ack.json` حذف شود. تا پیش از آن، موارد pending در گزارش‌های بعدی تکرار می‌شوند.
