@@ -1,6 +1,6 @@
 # گزارش پایش نسخه‌ها
 
-آخرین بررسی (UTC): 2026-12-17T15:58:24.163296+00:00
+آخرین بررسی (UTC): 2026-12-18T15:54:32.894546+00:00
 
 > فقط داده‌های رسمی GitHub گزارش می‌شود؛ این ابزار درباره نصب یا ارتقا توصیه نمی‌کند.
 
@@ -254,6 +254,39 @@ Fix geo files update bug
 .
 
 ## Karing — `KaringX/karing`
+### v1.2.29.3205 (Pre-release)
+- Tag: `v1.2.29.3205`
+- تاریخ انتشار: 2026-12-18T06:01:56Z
+- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.29.3205
+- APKهای ARM64:
+  - [karing_1.2.29.3205_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.29.3205/karing_1.2.29.3205_android_arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+1. PC: Added logs for tray initialization failures to facilitate troubleshooting. #2239
+2. Windows: Fixed an issue where WebDAV synchronization would fail with a 502 error when connecting to a Tailscale IP while the engine was running (#2023).
+3. Linux: Resolved an issue involving excessive lag/wait times on the sudo password prompt screen (#1662).
+
+iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
+
+### v1.2.29.3204 (Pre-release)
+- Tag: `v1.2.29.3204`
+- تاریخ انتشار: 2026-12-18T03:44:03Z
+- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.29.3204
+- APKهای ARM64:
+  - [karing_1.2.29.3204_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.29.3204/karing_1.2.29.3204_android_arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+1. Linux: Fixed an issue where windows opened from the system sidebar would appear black or have incorrect dimensions.
+2. Fixed an issue where certain symbols in the text editor were not visible in dark mode, caused by a Flutter upgrade. #2247
+3. Fixed an ECH parsing error (requires a subscription update). #2237
+4. Fixed an issue where importing a profile file would automatically remove invalid servers (this also affects X25519MLKEM768 settings in profiles). #2245
+5. Fixed an issue where "uTLS is required by Reality client" (requires a subscription update). #2244
+6. Fixed an exception that occurred during backup export due to an uninitialized variable.
+7. Windows/Linux: Fixed an issue where opening the file dialog multiple times during file import could cause an exception.
+
+
+iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
+
 ### v1.2.29.3203 (Pre-release)
 - Tag: `v1.2.29.3203`
 - تاریخ انتشار: 2026-12-17T02:34:55Z
@@ -301,45 +334,6 @@ iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/k
 8. Linux: Fixed a rendering issue that caused a black screen (introduced by Flutter 3.5.0)
 9. Linux: Added the `KARING_ENABLE_IMPELLER` environment variable; set to `1` to enable Impeller
 10. PC: Fixed an issue where the save path could not be selected during export (introduced in 3200)
-
-iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
-
-### v1.2.29.3200 (Pre-release)
-- Tag: `v1.2.29.3200`
-- تاریخ انتشار: 2026-12-15T06:42:58Z
-- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.29.3200
-- APKهای ARM64:
-  - [karing_1.2.29.3200_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.29.3200/karing_1.2.29.3200_android_arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-1. Fixed a panic caused by core logging.
-2. Updated Flutter and dependencies; migrated some dependencies.
-3. Updated Go (Golang).
-4. Improved UDPOverTCP.
-5. Fixed an issue where editing a manually added WireGuard configuration would cause an error.
-6. Android: For apps with a resolution exceeding 4K, certain pages will now open in an external browser.
-7. Improved error handling for issues related to `Platform.resolvedExecutable`.
-8. Filtered out local DNS (127.0.0.1) from the configuration to prevent resolution failures.
-9. iOS: Disabled loopback.
-10. PC: Fixed an issue where the language in the system tray did not update after changing the application language.
-11. Added support for adding V2Ray "Sudoku" nodes.
-12. Linux: Removed the dependency on `libayatana-appindicator3`. #2102
-13.  Fixed: compare path in LocalImageProvider equality (Co-authored-by: cleoanka)- #2215
-
-iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
-
-### v1.2.28.3100 (Stable)
-- Tag: `v1.2.28.3100`
-- تاریخ انتشار: 2026-12-13T10:06:37Z
-- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.28.3100
-- APKهای ARM64:
-  - [karing_1.2.28.3100_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.28.3100/karing_1.2.28.3100_android_arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-1. Fixed an issue where Naive nodes caused the proxy process to crash.
-2. Fixed an issue where TLS certificates were not being converted.
-3. Fixed an xhttp h3 error: "unsupported usage for uTLS."
-4. Fixed an issue that caused errors when editing `udp_over_tcp` settings.
 
 iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
 
@@ -779,6 +773,46 @@ d672acbe5fee46541d2adbb56881a81c0510639048875a3b07f8908bab01efb9  ArasClient_1.9
 
 
 ## Shroudly — `umutxyp/Shroudly`
+### Shroudly v2.7.7 (Stable)
+- Tag: `v2.7.7`
+- تاریخ انتشار: 2026-12-17T22:58:24Z
+- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.7.7
+- APKهای ARM64:
+  - [Shroudly-2.7.7-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.7.7/Shroudly-2.7.7-Android-arm64.apk)
+
+**یادداشت توسعه‌دهنده:**
+## Shroudly 2.7.7
+
+**Shroudly starts first and stays the way you left it: apps that open with the computer no longer get stuck, Advanced mode stays on after a restart, and the Mac Dock stays clear after you sign in.**
+
+### Windows: Shroudly starts before other programs
+- Discord, Roblox and other apps that open with Windows often started before Shroudly at sign-in, got nowhere and stayed stuck until you restarted them. Shroudly now also starts from a sign-in task of its own (your user only, no administrator rights), which Windows runs at sign-in ahead of the usual startup list, so it is ready by the time the other apps connect.
+- The usual "start with Windows" entry stays as a second way in; a second copy started by it just steps aside.
+- Uninstalling removes the task.
+
+### Advanced mode stays on after a restart
+- When you turn Advanced mode on, Shroudly now also starts it with itself from then on (the "Start Advanced mode with Shroudly" setting follows your choice unless you set it yourself). Before, it came back off after a restart or a sign-in.
+- **Linux:** Advanced mode asks for your password only once. With that one permission, Shroudly keeps a copy of its engine that only root can change, and a polkit rule lets your user (signed in at this computer, not over SSH) start only that copy, only with Shroudly's own request. After that, Advanced mode turns on without a password, at start-up too. If the permission cannot be used (an old polkit, a changed copy), Shroudly asks for the password as before and says why in the log. Removing the package removes the rule and the copy.
+
+### Mac: no Dock icon after you sign in
+- At sign-in, macOS sometimes started Shroudly a second time right after the first; that second start counted as "open the window", so the window and its Dock icon came up by themselves. Shroudly now ignores it for the first moments after the sign-in and stays in the menu bar until you open it.
+- When Shroudly quits, its window goes with it, so no Dock icon is left behind.
+
+### Tor connects again right after a network change
+- When you switch networks (Wi-Fi to mobile data and back, another Wi-Fi, a VPN going up or down), Tor now connects again right away over the new network, instead of minutes later when its old connections timed out.
+- iPhone, iPad and Mac App Store: the engine is told about the new network too, so it does not start with what worked on the old one.
+
+Desktop (Windows, macOS, Linux), Android, iPhone, iPad and Mac.
+
+### Tests
+- Windows: a lab creates a standard user and checks that the sign-in task starts Shroudly as that user, before the startup list.
+- Linux: a lab gives the permission once and turns Advanced mode on as a normal user with no password; the copy refuses any other command, a request file that is a link and a request from another user. Package tests on Ubuntu, Debian, Fedora and Arch install the permission and check that removing the package removes it.
+- macOS: the app's end-to-end test opens the window, quits Shroudly and checks that the window's process ended with it.
+- Tor: a network change starts Tor again only when it was running or starting.
+
+2.7.6's notes: [v2.7.6](https://github.com/umutxyp/Shroudly/releases/tag/v2.7.6).
+
+
 ### Shroudly v2.7.6 (Stable)
 - Tag: `v2.7.6`
 - تاریخ انتشار: 2026-12-16T07:39:47Z
@@ -901,34 +935,6 @@ Desktop, Android, iPhone, iPad, Mac and Apple TV: the engine is the same everywh
 - The router installer is checked with shellcheck as a plain POSIX shell script (routers have no bash).
 
 2.7.2's notes: [v2.7.2](https://github.com/umutxyp/Shroudly/releases/tag/v2.7.2).
-
-
-### Shroudly v2.7.2 (Stable)
-- Tag: `v2.7.2`
-- تاریخ انتشار: 2026-12-12T19:55:27Z
-- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.7.2
-- APKهای ARM64:
-  - [Shroudly-2.7.2-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.7.2/Shroudly-2.7.2-Android-arm64.apk)
-
-**یادداشت توسعه‌دهنده:**
-## Shroudly 2.7.2
-
-**On Windows, Advanced mode now gets games and programs that go around Shroudly through networks that put the whole connection back together before they read it (TTNet, Superonline). The Riot Client is one of them.**
-
-### Advanced mode on networks that read whole connections (Windows)
-- Some programs never use a proxy: games, launchers, the Riot Client in places. Advanced mode reaches them at the packet layer. It sends a decoy before the first request and cuts the request so that no piece holds the whole site name. Networks like TTNet and Superonline put the pieces back together before they read the name, so the cut does not fool them. On a TTNet line with Advanced mode on, the Riot Client was cut off at the handshake. The same name opened through Shroudly's engine, which splits the TLS record itself (`tlsrec-sni-mid`).
-- Advanced mode now splits the TLS record too (tlsrec, issue #48), on by default on Windows. The first request becomes two TLS records with the name across the border between them. A filter that reads one record at a time never sees the whole name, even after it puts the stream back together.
-- This was on by default once before, in 2.6.29. It grew the engine's own connections a second time, and nearly every site through Shroudly failed. It went back to opt-in. Now Advanced mode looks up whose connection a first request belongs to in Windows' own connection table. A connection of Shroudly's engine keeps exactly what the engine sent, with the technique the engine found for that site. A request already split into records is never split again, on any system.
-- A server that the usual way does not open still gets the stronger way (2.6.85). A connection whose record already grew is not changed on a resend.
-- The table that keeps the grown connections' numbers in step is now looked up by hash, not by walking all 4096 entries. With the record split on, every HTTPS packet of every program goes through it, downloads included.
-- To turn it off, set `advancedTlsRec` to `false` in the settings file. The signed remote settings can also turn the default off (`advancedTlsRec: false` in remote.json) without a new release; a user's own setting still wins. On macOS and Linux it stays the user's choice: there Advanced mode cannot yet tell the engine's connections apart.
-
-### Tests
-- Windows lab, real sites: with the record split on, sites load directly, and through the engine with its cut and with its own record split. A 30 MB download is timed. The engine reports how many requests it split (`grown`), how many it left because they were the engine's (`grow_own`), and how many were already split (`grow_split`).
-- Linux lab, behind a censor that puts the stream back together: the engine runs as the proxy beside Advanced mode with the record split on, once for each of its techniques that cut or split the record. Both names load through it.
-- Engine unit tests for the hashed table (thousands of connections, ends in the middle of a chain), the one-record check, the "went the stronger way" lookup and the engine's program names.
-
-2.7.1's notes: [v2.7.1](https://github.com/umutxyp/Shroudly/releases/tag/v2.7.1).
 
 
 ## MahsaNG — `GFW-knocker/MahsaNG`
@@ -1206,5 +1212,8 @@ menu UI improved
 - ArasClient — `v1.9.5` — Stable — https://github.com/ArasTey/ArasClient/releases/tag/v1.9.5
 - Shroudly — `v2.7.6` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.6
 - Karing — `v1.2.29.3203` — Pre-release — https://github.com/KaringX/karing/releases/tag/v1.2.29.3203
+- Karing — `v1.2.29.3205` — Pre-release — https://github.com/KaringX/karing/releases/tag/v1.2.29.3205
+- Karing — `v1.2.29.3204` — Pre-release — https://github.com/KaringX/karing/releases/tag/v1.2.29.3204
+- Shroudly — `v2.7.7` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.7
 
 برای ثبت آگاهی، پس از اعلام کاربر «متوجه شدم»، مورد مربوط باید از `state/pending_ack.json` حذف شود. تا پیش از آن، موارد pending در گزارش‌های بعدی تکرار می‌شوند.
