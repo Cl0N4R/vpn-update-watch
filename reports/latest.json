@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-19T15:06:54.582569+00:00",
+  "checked_at_utc": "2026-12-20T15:24:27.391441+00:00",
   "device": {
     "android_version": 13,
     "architecture": "arm64-v8a",
@@ -6553,6 +6553,253 @@
       "error": null,
       "releases": [
         {
+          "tag": "v2.7.8",
+          "title": "Shroudly v2.7.8",
+          "published_at": "2026-12-19T18:16:59Z",
+          "prerelease": false,
+          "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.8",
+          "notes": "## Shroudly 2.7.8\n\n**Fixes on top of 2.7.7: the window waits on a slow computer, a connection cut half-way no longer counts as an unexpected error, and games and calls through your own server start more reliably on iPhone, iPad and Mac.**\n\n### Desktop: the window waits on a slow computer\n- On a slow or busy computer, Shroudly's window could take longer to open than Shroudly waited for it (10 seconds), and was then closed again. Shroudly now waits up to two minutes for it on a thread of its own, so nothing else waits meanwhile, and a window that answers late is kept.\n\n### A connection cut half-way is an ordinary error\n- When a connection dropped half-way through an answer (asking the router to open a port, or reading which store copy is live in your country), the error reached nothing that handled it. It was logged as an unexpected error and, while Shroudly was starting, could close it. It is now handled like any other network error.\n- Errors while Shroudly starts are now written to the log as well, instead of being passed over.\n\n### iPhone, iPad and Mac App Store: your own server's games and calls\n- Games and calls (UDP) through your own server start more reliably: if the local port they use is busy for a moment, Shroudly tries it again before giving up.\n\n### Engine and security\n- The engine compares names the same way everywhere (one place used the system's own comparison).\n- A dependency used while building (semver) was updated to a version without a slow-pattern weakness, and one name-trimming pattern was rewritten by hand for the same reason.\n\nDesktop (Windows, macOS, Linux), Android, iPhone, iPad and Mac.\n\n### Tests\n- Apple: the own-server UDP tests check that the relay got a port instead of stopping the test run.\n\n2.7.7's notes: [v2.7.7](https://github.com/umutxyp/Shroudly/releases/tag/v2.7.7).\n",
+          "arm64_apks": [
+            {
+              "name": "Shroudly-2.7.8-Android-arm64.apk",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/Shroudly-2.7.8-Android-arm64.apk",
+              "size": 12262729
+            }
+          ],
+          "assets": [
+            {
+              "name": "latest-linux-arm.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/latest-linux-arm.yml",
+              "size": 576
+            },
+            {
+              "name": "latest-linux-arm64.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/latest-linux-arm64.yml",
+              "size": 406
+            },
+            {
+              "name": "latest-linux.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/latest-linux.yml",
+              "size": 911
+            },
+            {
+              "name": "latest-mac.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/latest-mac.yml",
+              "size": 566
+            },
+            {
+              "name": "latest.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/latest.yml",
+              "size": 680
+            },
+            {
+              "name": "legacy-linux.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/legacy-linux.yml",
+              "size": 725
+            },
+            {
+              "name": "legacy.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/legacy.yml",
+              "size": 347
+            },
+            {
+              "name": "Shroudly-2.7.8-Android-arm64.apk",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/Shroudly-2.7.8-Android-arm64.apk",
+              "size": 12262729
+            },
+            {
+              "name": "Shroudly-2.7.8-Android-lite.apk",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/Shroudly-2.7.8-Android-lite.apk",
+              "size": 3511714
+            },
+            {
+              "name": "Shroudly-2.7.8-Android.apk",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/Shroudly-2.7.8-Android.apk",
+              "size": 32213237
+            },
+            {
+              "name": "Shroudly-2.7.8-iOS.ipa",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/Shroudly-2.7.8-iOS.ipa",
+              "size": 8530474
+            },
+            {
+              "name": "Shroudly-2.7.8-Linux-amd64.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/Shroudly-2.7.8-Linux-amd64.deb",
+              "size": 50721864
+            },
+            {
+              "name": "Shroudly-2.7.8-Linux-arm64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/Shroudly-2.7.8-Linux-arm64.AppImage",
+              "size": 62176949
+            },
+            {
+              "name": "Shroudly-2.7.8-Linux-arm64.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/Shroudly-2.7.8-Linux-arm64.deb",
+              "size": 49380544
+            },
+            {
+              "name": "Shroudly-2.7.8-Linux-Compat-amd64.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/Shroudly-2.7.8-Linux-Compat-amd64.deb",
+              "size": 97778808
+            },
+            {
+              "name": "Shroudly-2.7.8-Linux-Compat-arm64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/Shroudly-2.7.8-Linux-Compat-arm64.AppImage",
+              "size": 116286459
+            },
+            {
+              "name": "Shroudly-2.7.8-Linux-Compat-armv7l.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/Shroudly-2.7.8-Linux-Compat-armv7l.AppImage",
+              "size": 115336906
+            },
+            {
+              "name": "Shroudly-2.7.8-Linux-Compat-armv7l.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/Shroudly-2.7.8-Linux-Compat-armv7l.deb",
+              "size": 95814784
+            },
+            {
+              "name": "Shroudly-2.7.8-Linux-Compat-x64.pacman",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/Shroudly-2.7.8-Linux-Compat-x64.pacman",
+              "size": 89200676
+            },
+            {
+              "name": "Shroudly-2.7.8-Linux-Compat-x86_64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/Shroudly-2.7.8-Linux-Compat-x86_64.AppImage",
+              "size": 116168685
+            },
+            {
+              "name": "Shroudly-2.7.8-Linux-Compat-x86_64.rpm",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/Shroudly-2.7.8-Linux-Compat-x86_64.rpm",
+              "size": 85751862
+            },
+            {
+              "name": "Shroudly-2.7.8-Linux-x64.pacman",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/Shroudly-2.7.8-Linux-x64.pacman",
+              "size": 45746620
+            },
+            {
+              "name": "Shroudly-2.7.8-Linux-x86_64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/Shroudly-2.7.8-Linux-x86_64.AppImage",
+              "size": 62987220
+            },
+            {
+              "name": "Shroudly-2.7.8-Linux-x86_64.rpm",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/Shroudly-2.7.8-Linux-x86_64.rpm",
+              "size": 44991909
+            },
+            {
+              "name": "Shroudly-2.7.8-macOS-arm64.dmg",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/Shroudly-2.7.8-macOS-arm64.dmg",
+              "size": 56775796
+            },
+            {
+              "name": "Shroudly-2.7.8-macOS-arm64.zip",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/Shroudly-2.7.8-macOS-arm64.zip",
+              "size": 57320046
+            },
+            {
+              "name": "Shroudly-2.7.8-macOS-x64.dmg",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/Shroudly-2.7.8-macOS-x64.dmg",
+              "size": 59521358
+            },
+            {
+              "name": "Shroudly-2.7.8-macOS-x64.zip",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/Shroudly-2.7.8-macOS-x64.zip",
+              "size": 60060242
+            },
+            {
+              "name": "Shroudly-2.7.8-OldLinux-amd64.deb",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/Shroudly-2.7.8-OldLinux-amd64.deb",
+              "size": 75735908
+            },
+            {
+              "name": "Shroudly-2.7.8-OldLinux-x86_64.AppImage",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/Shroudly-2.7.8-OldLinux-x86_64.AppImage",
+              "size": 88630270
+            },
+            {
+              "name": "Shroudly-2.7.8-OldLinux-x86_64.rpm",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/Shroudly-2.7.8-OldLinux-x86_64.rpm",
+              "size": 66917117
+            },
+            {
+              "name": "Shroudly-2.7.8-Windows-arm64-Setup.exe",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/Shroudly-2.7.8-Windows-arm64-Setup.exe",
+              "size": 33468068
+            },
+            {
+              "name": "Shroudly-2.7.8-Windows-ia32-Setup.exe",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/Shroudly-2.7.8-Windows-ia32-Setup.exe",
+              "size": 34447351
+            },
+            {
+              "name": "Shroudly-2.7.8-Windows-x64-Setup.exe",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/Shroudly-2.7.8-Windows-x64-Setup.exe",
+              "size": 36846306
+            },
+            {
+              "name": "Shroudly-2.7.8-Windows7-8-Setup.exe",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/Shroudly-2.7.8-Windows7-8-Setup.exe",
+              "size": 132995176
+            },
+            {
+              "name": "shroudly-router-aarch64.gz",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/shroudly-router-aarch64.gz",
+              "size": 184241
+            },
+            {
+              "name": "shroudly-router-armv6.gz",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/shroudly-router-armv6.gz",
+              "size": 177036
+            },
+            {
+              "name": "shroudly-router-armv7.gz",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/shroudly-router-armv7.gz",
+              "size": 169687
+            },
+            {
+              "name": "shroudly-router-i386.gz",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/shroudly-router-i386.gz",
+              "size": 172902
+            },
+            {
+              "name": "shroudly-router-install.sh",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/shroudly-router-install.sh",
+              "size": 24585
+            },
+            {
+              "name": "shroudly-router-mips.gz",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/shroudly-router-mips.gz",
+              "size": 200413
+            },
+            {
+              "name": "shroudly-router-mipsel.gz",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/shroudly-router-mipsel.gz",
+              "size": 199454
+            },
+            {
+              "name": "shroudly-router-x86_64.gz",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/shroudly-router-x86_64.gz",
+              "size": 176562
+            },
+            {
+              "name": "shroudly-router.sha256",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/shroudly-router.sha256",
+              "size": 618
+            },
+            {
+              "name": "tauri-linux-arm64.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/tauri-linux-arm64.yml",
+              "size": 584
+            },
+            {
+              "name": "tauri-linux.yml",
+              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/tauri-linux.yml",
+              "size": 908
+            }
+          ]
+        },
+        {
           "tag": "v2.7.7",
           "title": "Shroudly v2.7.7",
           "published_at": "2026-12-17T22:58:24Z",
@@ -10134,148 +10381,6 @@
               "size": 132743594
             }
           ]
-        },
-        {
-          "tag": "v2.6.86",
-          "title": "Shroudly v2.6.86",
-          "published_at": "2026-11-20T05:07:56Z",
-          "prerelease": false,
-          "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.6.86",
-          "notes": "## Shroudly 2.6.86\n\n**Apps with a protocol of their own that no technique opens (Telegram in Jordan) go through the last way out (Tor); Advanced mode gives a site cut after its first kilobytes the stronger way before Tor, and says which servers got it.**\n\n### Every system with the last way out (Windows, macOS, Linux, Android, the Mac App Store app)\n- A destination of an app's own protocol (not TLS or HTTP: Telegram, straight to its addresses) that every technique failed on was only left alone for a while: its connections never went to the last way out, even with Tor ready beside them (a report from Jordan: Telegram did not connect, Tor ready, nothing carried). Now its next connections go through the last way out, where it is allowed, and one not running is asked for; after ten minutes the techniques are tried again. A destination a technique opens goes exactly as before; the iPhone and iPad app has no last way out and is unchanged.\n\n### Windows and Linux (Advanced mode)\n- A connection frozen after its first 16 to 20 KB sent its site to the last way out at once, a Tor that cannot start on Rostelecom, so the stronger way 2.6.85 gives that server never had its chance (x.com and Discord stayed white). With Advanced mode on, the site goes to the last way out only if the cuts go on. Without Advanced mode, as before.\n- The log says which server got the stronger way after a cut, once per address, and a report carries Advanced mode's counters (servers escalated, first segments sent the stronger way, with timestamps).\n\n### Downloads\n| OS | Intel / AMD (x64) | ARM |\n|----|-------------------|-----|\n| Windows 10 / 11 | `Shroudly-2.6.86-Windows-x64-Setup.exe` · 32-bit: `Shroudly-2.6.86-Windows-ia32-Setup.exe` | `Shroudly-2.6.86-Windows-arm64-Setup.exe` |\n| **Windows 7 / 8 / 8.1** | `Shroudly-2.6.86-Windows7-8-Setup.exe` (32- and 64-bit) | |\n| macOS 12+ | `Shroudly-2.6.86-macOS-x64.dmg` (Intel) | `Shroudly-2.6.86-macOS-arm64.dmg` (Apple Silicon) |\n| Debian / Ubuntu | `Shroudly-2.6.86-Linux-amd64.deb` | `Shroudly-2.6.86-Linux-arm64.AppImage` |\n| Arch / Manjaro | `Shroudly-2.6.86-Linux-x64.pacman` | AppImage |\n| Fedora / openSUSE / RHEL | `Shroudly-2.6.86-Linux-x86_64.rpm` | AppImage |\n| Any distribution | `Shroudly-2.6.86-Linux-x86_64.AppImage` | `Shroudly-2.6.86-Linux-arm64.AppImage` |\n| 32-bit ARM (armhf) | | `Shroudly-2.6.86-Linux-armv7l.AppImage` · `Shroudly-2.6.86-Linux-armv7l.deb` |\n| **Android 8+, Android TV, Google TV** | `Shroudly-2.6.86-Android.apk` (one APK for every device) | same |\n| Android, smaller | `Shroudly-2.6.86-Android-arm64.apk` (64-bit ARM phones only, most of them) · `Shroudly-2.6.86-Android-lite.apk` (every phone, without Tor) | same |\n| **iPhone / iPad (iOS 16+), Mac, Apple TV (tvOS 17+)** | | App Store: iPhone/iPad 2.6.82 in review, Mac 2.6.84 in review; 2.6.86 with the TestFlight testers; `Shroudly-2.6.86-iOS.ipa` for TrollStore |\n| **Google Play** (Android, Android TV) | [Get it on Google Play](https://play.google.com/store/apps/details?id=me.codeshare.shroudly) | same |\n| **A Linux server** | [one line](https://github.com/umutxyp/Shroudly#on-a-server) | same |\n",
-          "arm64_apks": [
-            {
-              "name": "Shroudly-2.6.86-Android-arm64.apk",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.86/Shroudly-2.6.86-Android-arm64.apk",
-              "size": 12135721
-            }
-          ],
-          "assets": [
-            {
-              "name": "latest-linux-arm.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.86/latest-linux-arm.yml",
-              "size": 559
-            },
-            {
-              "name": "latest-linux-arm64.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.86/latest-linux-arm64.yml",
-              "size": 395
-            },
-            {
-              "name": "latest-linux.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.86/latest-linux.yml",
-              "size": 882
-            },
-            {
-              "name": "latest-mac.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.86/latest-mac.yml",
-              "size": 518
-            },
-            {
-              "name": "latest.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.86/latest.yml",
-              "size": 651
-            },
-            {
-              "name": "legacy.yml",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.86/legacy.yml",
-              "size": 350
-            },
-            {
-              "name": "Shroudly-2.6.86-Android-arm64.apk",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.86/Shroudly-2.6.86-Android-arm64.apk",
-              "size": 12135721
-            },
-            {
-              "name": "Shroudly-2.6.86-Android-lite.apk",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.86/Shroudly-2.6.86-Android-lite.apk",
-              "size": 3358506
-            },
-            {
-              "name": "Shroudly-2.6.86-Android.apk",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.86/Shroudly-2.6.86-Android.apk",
-              "size": 32059889
-            },
-            {
-              "name": "Shroudly-2.6.86-iOS.ipa",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.86/Shroudly-2.6.86-iOS.ipa",
-              "size": 8354100
-            },
-            {
-              "name": "Shroudly-2.6.86-Linux-amd64.deb",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.86/Shroudly-2.6.86-Linux-amd64.deb",
-              "size": 97787888
-            },
-            {
-              "name": "Shroudly-2.6.86-Linux-arm64.AppImage",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.86/Shroudly-2.6.86-Linux-arm64.AppImage",
-              "size": 116007675
-            },
-            {
-              "name": "Shroudly-2.6.86-Linux-armv7l.AppImage",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.86/Shroudly-2.6.86-Linux-armv7l.AppImage",
-              "size": 115148339
-            },
-            {
-              "name": "Shroudly-2.6.86-Linux-armv7l.deb",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.86/Shroudly-2.6.86-Linux-armv7l.deb",
-              "size": 96143588
-            },
-            {
-              "name": "Shroudly-2.6.86-Linux-x64.pacman",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.86/Shroudly-2.6.86-Linux-x64.pacman",
-              "size": 89199884
-            },
-            {
-              "name": "Shroudly-2.6.86-Linux-x86_64.AppImage",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.86/Shroudly-2.6.86-Linux-x86_64.AppImage",
-              "size": 115885837
-            },
-            {
-              "name": "Shroudly-2.6.86-Linux-x86_64.rpm",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.86/Shroudly-2.6.86-Linux-x86_64.rpm",
-              "size": 85546915
-            },
-            {
-              "name": "Shroudly-2.6.86-macOS-arm64.dmg",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.86/Shroudly-2.6.86-macOS-arm64.dmg",
-              "size": 116411086
-            },
-            {
-              "name": "Shroudly-2.6.86-macOS-arm64.zip",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.86/Shroudly-2.6.86-macOS-arm64.zip",
-              "size": 116219751
-            },
-            {
-              "name": "Shroudly-2.6.86-macOS-x64.dmg",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.86/Shroudly-2.6.86-macOS-x64.dmg",
-              "size": 123056779
-            },
-            {
-              "name": "Shroudly-2.6.86-macOS-x64.zip",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.86/Shroudly-2.6.86-macOS-x64.zip",
-              "size": 122900095
-            },
-            {
-              "name": "Shroudly-2.6.86-Windows-arm64-Setup.exe",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.86/Shroudly-2.6.86-Windows-arm64-Setup.exe",
-              "size": 94683606
-            },
-            {
-              "name": "Shroudly-2.6.86-Windows-ia32-Setup.exe",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.86/Shroudly-2.6.86-Windows-ia32-Setup.exe",
-              "size": 86953091
-            },
-            {
-              "name": "Shroudly-2.6.86-Windows-x64-Setup.exe",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.86/Shroudly-2.6.86-Windows-x64-Setup.exe",
-              "size": 99370695
-            },
-            {
-              "name": "Shroudly-2.6.86-Windows7-8-Setup.exe",
-              "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.6.86/Shroudly-2.6.86-Windows7-8-Setup.exe",
-              "size": 132732522
-            }
-          ]
         }
       ]
     },
@@ -12082,6 +12187,14 @@
       "tag": "v2.7.7",
       "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.7",
       "first_seen": "2026-12-18T15:54:32.406196+00:00",
+      "prerelease": false
+    },
+    {
+      "app": "Shroudly",
+      "repo": "umutxyp/Shroudly",
+      "tag": "v2.7.8",
+      "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.8",
+      "first_seen": "2026-12-20T15:24:27.014310+00:00",
       "prerelease": false
     }
   ]

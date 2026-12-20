@@ -1,6 +1,6 @@
 # گزارش پایش نسخه‌ها
 
-آخرین بررسی (UTC): 2026-12-19T15:06:54.582569+00:00
+آخرین بررسی (UTC): 2026-12-20T15:24:27.391441+00:00
 
 > فقط داده‌های رسمی GitHub گزارش می‌شود؛ این ابزار درباره نصب یا ارتقا توصیه نمی‌کند.
 
@@ -773,6 +773,40 @@ d672acbe5fee46541d2adbb56881a81c0510639048875a3b07f8908bab01efb9  ArasClient_1.9
 
 
 ## Shroudly — `umutxyp/Shroudly`
+### Shroudly v2.7.8 (Stable)
+- Tag: `v2.7.8`
+- تاریخ انتشار: 2026-12-19T18:16:59Z
+- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.7.8
+- APKهای ARM64:
+  - [Shroudly-2.7.8-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/Shroudly-2.7.8-Android-arm64.apk)
+
+**یادداشت توسعه‌دهنده:**
+## Shroudly 2.7.8
+
+**Fixes on top of 2.7.7: the window waits on a slow computer, a connection cut half-way no longer counts as an unexpected error, and games and calls through your own server start more reliably on iPhone, iPad and Mac.**
+
+### Desktop: the window waits on a slow computer
+- On a slow or busy computer, Shroudly's window could take longer to open than Shroudly waited for it (10 seconds), and was then closed again. Shroudly now waits up to two minutes for it on a thread of its own, so nothing else waits meanwhile, and a window that answers late is kept.
+
+### A connection cut half-way is an ordinary error
+- When a connection dropped half-way through an answer (asking the router to open a port, or reading which store copy is live in your country), the error reached nothing that handled it. It was logged as an unexpected error and, while Shroudly was starting, could close it. It is now handled like any other network error.
+- Errors while Shroudly starts are now written to the log as well, instead of being passed over.
+
+### iPhone, iPad and Mac App Store: your own server's games and calls
+- Games and calls (UDP) through your own server start more reliably: if the local port they use is busy for a moment, Shroudly tries it again before giving up.
+
+### Engine and security
+- The engine compares names the same way everywhere (one place used the system's own comparison).
+- A dependency used while building (semver) was updated to a version without a slow-pattern weakness, and one name-trimming pattern was rewritten by hand for the same reason.
+
+Desktop (Windows, macOS, Linux), Android, iPhone, iPad and Mac.
+
+### Tests
+- Apple: the own-server UDP tests check that the relay got a port instead of stopping the test run.
+
+2.7.7's notes: [v2.7.7](https://github.com/umutxyp/Shroudly/releases/tag/v2.7.7).
+
+
 ### Shroudly v2.7.7 (Stable)
 - Tag: `v2.7.7`
 - تاریخ انتشار: 2026-12-17T22:58:24Z
@@ -895,46 +929,6 @@ Desktop, Android, iPhone, iPad, Mac and Apple TV: the engine is the same everywh
 - Android unit tests for when the card shows and which maker's steps it gives.
 
 2.7.3's notes: [v2.7.3](https://github.com/umutxyp/Shroudly/releases/tag/v2.7.3).
-
-
-### Shroudly v2.7.3 (Stable)
-- Tag: `v2.7.3`
-- تاریخ انتشار: 2026-12-12T23:06:57Z
-- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.7.3
-- APKهای ARM64:
-  - [Shroudly-2.7.3-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.7.3/Shroudly-2.7.3-Android-arm64.apk)
-
-**یادداشت توسعه‌دهنده:**
-## Shroudly 2.7.3
-
-**Shroudly now runs on a router: set it up once, and every phone, console, TV and computer on the network gets past the blocks with nothing installed on it.**
-
-### On a router
-- One line on the router (over SSH) sets it up:
-  `wget -O- https://github.com/umutxyp/Shroudly/releases/latest/download/shroudly-router-install.sh | sh`
-  Where github.com is blocked: `wget -O- https://shroudly.codeshare.me/dl/shroudly-router-install.sh | sh`
-- It runs on OpenWrt (GL.iNet routers too), Keenetic with Entware, ASUS with Asuswrt-Merlin, and any Linux box that routes the network (Raspberry Pi, a mini PC, a home server). Builds for every router processor in use: MIPS (both byte orders), ARMv6/ARMv7, ARM64, x86 and x86-64, each about 170 KB to download.
-- The installer finds the router's system and processor, checks the download against its checksum, installs the kernel parts it needs (NFQUEUE for iptables or nftables), turns off the hardware fast path where it would let traffic skip Shroudly (it tells you, and `--remove` puts it back), starts Shroudly at boot, and puts its rules back after a firewall reload.
-- It then tests a few blocked sites before and after. If they still fail, it turns on the TLS record split by itself and tests again, then tells you plainly what works and what does not.
-- `sh shroudly-router-install.sh --status` shows whether it runs and what it does; `--remove` takes everything off and puts the router back as it was.
-- Locked modems from a provider, without SSH or a way to run programs, cannot run it (nor anything like it). The way around them is a Raspberry Pi or an OpenWrt router behind the modem; the README lists what works: [On a router](https://github.com/umutxyp/Shroudly#on-a-router).
-- The router keeps only the first packets of each web connection and the connections whose record it split, so the rest of the traffic does not slow down.
-
-### Advanced mode keeps the line's full speed (Windows, Linux)
-- With the TLS record split on (the Windows default since 2.7.2), Advanced mode used to look at every HTTPS packet of every program, downloads included, to keep the numbers of the split connections in step. Now it opens a second hook only for the connections it actually split, by their local port, and leaves everything else alone. In the Windows lab, a 30 MB download through Shroudly's engine no longer passes through Advanced mode's main hook.
-- On Linux too, with the record split on, Advanced mode no longer takes every incoming HTTPS packet: only the first 12 packets of a web connection, and the connections it split.
-
-### Oblivious DNS (ODoH, issue #126)
-- Settings → DNS server has a new kind: Oblivious DoH (RFC 9230). Your lookup is sealed for the DNS server (HPKE) and sent through a relay: the relay sees who you are but not what you look up, the DNS server sees the question but not who asked.
-- Type the server (for example `odoh.cloudflare-dns.com`); Shroudly picks a working relay. You can name your own relay too: `odoh.cloudflare-dns.com https://your-relay/proxy`.
-
-### Tests
-- Linux router lab: a client behind a router running Shroudly with `--router`, a censor on the far side. Sites load through it with iptables and with nftables, with and without the record split; the counters show only the first packets were queued.
-- Windows lab: a 30 MB download with the record split on; the main hook must see almost none of it, the grown-connections hook must carry the split connections.
-- ODoH: the HPKE part checked against the RFC 9180 test vectors, and a full query sealed and opened again.
-- The router installer is checked with shellcheck as a plain POSIX shell script (routers have no bash).
-
-2.7.2's notes: [v2.7.2](https://github.com/umutxyp/Shroudly/releases/tag/v2.7.2).
 
 
 ## MahsaNG — `GFW-knocker/MahsaNG`
@@ -1215,5 +1209,6 @@ menu UI improved
 - Karing — `v1.2.29.3205` — Pre-release — https://github.com/KaringX/karing/releases/tag/v1.2.29.3205
 - Karing — `v1.2.29.3204` — Pre-release — https://github.com/KaringX/karing/releases/tag/v1.2.29.3204
 - Shroudly — `v2.7.7` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.7
+- Shroudly — `v2.7.8` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.8
 
 برای ثبت آگاهی، پس از اعلام کاربر «متوجه شدم»، مورد مربوط باید از `state/pending_ack.json` حذف شود. تا پیش از آن، موارد pending در گزارش‌های بعدی تکرار می‌شوند.
