@@ -966,5 +966,37 @@
     "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.8",
     "first_seen": "2026-12-20T15:24:27.014310+00:00",
     "prerelease": false
+  },
+  "bia-pain-bache/BPB-VPN@v1.4.0": {
+    "app": "BPB VPN",
+    "repo": "bia-pain-bache/BPB-VPN",
+    "tag": "v1.4.0",
+    "url": "https://github.com/bia-pain-bache/BPB-VPN/releases/tag/v1.4.0",
+    "first_seen": "2026-12-21T19:20:17.789789+00:00",
+    "prerelease": true
+  },
+  "patterniha/PattNG@2.4.7-P84": {
+    "app": "PattNG",
+    "repo": "patterniha/PattNG",
+    "tag": "2.4.7-P84",
+    "url": "https://github.com/patterniha/PattNG/releases/tag/2.4.7-P84",
+    "first_seen": "2026-12-21T19:20:18.302500+00:00",
+    "prerelease": false
+  },
+  "KaringX/karing@v1.2.29.3207": {
+    "app": "Karing",
+    "repo": "KaringX/karing",
+    "tag": "v1.2.29.3207",
+    "url": "https://github.com/KaringX/karing/releases/tag/v1.2.29.3207",
+    "first_seen": "2026-12-21T19:20:18.719117+00:00",
+    "prerelease": true
+  },
+  "umutxyp/Shroudly@v2.7.9": {
+    "app": "Shroudly",
+    "repo": "umutxyp/Shroudly",
+    "tag": "v2.7.9",
+    "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.9",
+    "first_seen": "2026-12-21T19:20:20.578399+00:00",
+    "prerelease": false
   }
 }

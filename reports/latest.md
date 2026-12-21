@@ -1,10 +1,75 @@
 # گزارش پایش نسخه‌ها
 
-آخرین بررسی (UTC): 2026-12-20T15:24:27.391441+00:00
+آخرین بررسی (UTC): 2026-12-21T19:20:20.960082+00:00
 
 > فقط داده‌های رسمی GitHub گزارش می‌شود؛ این ابزار درباره نصب یا ارتقا توصیه نمی‌کند.
 
 ## BPB VPN — `bia-pain-bache/BPB-VPN`
+### BPB 1.4.0 (Pre-release)
+- Tag: `v1.4.0`
+- تاریخ انتشار: 2026-12-20T18:36:49Z
+- صفحه رسمی: https://github.com/bia-pain-bache/BPB-VPN/releases/tag/v1.4.0
+- APKهای ARM64:
+  - [bpb-1.4.0-arm64-v8a.apk](https://github.com/bia-pain-bache/BPB-VPN/releases/download/v1.4.0/bpb-1.4.0-arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+# 🎉 Windows release
+
+The BPB core has been refactored several times to provide a fully consistent experience across all platforms, and this release is the result. Only `x64` and `arm64` architectures are supported.  
+Note that the Windows app waits for the TUN interface to come up before connecting, to prevent leaks. This takes a few seconds and is not a performance issue.  
+The Windows app has three modes: `VPN mode`, `Proxy mode`, and `Set system proxy`. VPN mode requires administrator privileges: either run the app as administrator, or let it restart itself in admin mode when needed.
+
+## 💡 Bug fixes and improvements
+
+- Made Chain Proxy MUX optional: Xray-core has removed global MUX and now only VLESS and VMess support it on TCP, WS and HTTPUpgrade transport. #20
+- Updated domain fronting config and Psiphon combination, fixed leaks and routing.
+- Fixed domain fronting ping bug.
+- Updated worker script to reduce races, errors etc. This worker update is optional but recommended.
+- Some other bug fixes and improvements.
+- Added MarkDown renderer for better release notes readability.
+- Updated UI components, country flags.
+- Refactored BPB core, added API and delegated running other cores and logs as a controller.
+- Updated scanner behaviour while pausing, stopping etc.
+- Updated logs page and removed caps.
+- Fixed DNS tester bug.
+- Improved Anti sanction rules performance.
+- Separated WARP and MASQUE scanner CIDRs.
+- Updated Psiphon tunnel core to v2.0.44.
+- Updated Tor expert bundle to v4.9.18.
+
+**Full Changelog**: https://github.com/bia-pain-bache/BPB-VPN/compare/v1.3.2...v1.4.0
+
+<table>
+  <thead>
+    <tr><th>OS</th><th>Download</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan="4">Android</td>
+      <td><a href="https://github.com/bia-pain-bache/BPB-VPN/releases/download/v1.4.0/bpb-1.4.0-universal.apk"><img alt="APK Universal" src="https://img.shields.io/badge/APK-Universal-green?logo=android"></a></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/bia-pain-bache/BPB-VPN/releases/download/v1.4.0/bpb-1.4.0-arm64-v8a.apk"><img alt="APK ARM64" src="https://img.shields.io/badge/APK-arm64--v8a-green?logo=android"></a></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/bia-pain-bache/BPB-VPN/releases/download/v1.4.0/bpb-1.4.0-armeabi-v7a.apk"><img alt="APK ARMv7" src="https://img.shields.io/badge/APK-armeabi--v7a-green?logo=android"></a></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/bia-pain-bache/BPB-VPN/releases/download/v1.4.0/bpb-1.4.0-x86_64.apk"><img alt="APK x86_64" src="https://img.shields.io/badge/APK-x86__64-green?logo=android"></a></td>
+    </tr>
+    <tr>
+      <td rowspan="4">Windows</td>
+      <td><a href="https://github.com/bia-pain-bache/BPB-VPN/releases/download/v1.4.0/bpb-1.4.0-windows-x64.zip"><img alt="x64" src="https://img.shields.io/badge/Portable%20ZIP-x64-blue?logo=windows"></a></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/bia-pain-bache/BPB-VPN/releases/download/v1.4.0/bpb-1.4.0-windows-arm64.zip"><img alt="x64" src="https://img.shields.io/badge/Portable%20ZIP-arm64-blue?logo=windows"></a></td>
+    </tr>
+  </tbody>
+</table>
+
+![GitHub Downloads (all assets, specific tag)](https://img.shields.io/github/downloads/bia-pain-bache/BPB-VPN/v1.4.0/total)
+
+
 ### BPB 1.3.4 (Pre-release)
 - Tag: `v1.3.4`
 - تاریخ انتشار: 2026-12-02T21:09:52Z
@@ -148,53 +213,18 @@
 ![GitHub Downloads (all assets, specific tag)](https://img.shields.io/github/downloads/bia-pain-bache/BPB-VPN/v1.3.1/total)
 
 
-### BPB 1.3.0 (Stable)
-- Tag: `v1.3.0`
-- تاریخ انتشار: 2026-11-21T15:03:35Z
-- صفحه رسمی: https://github.com/bia-pain-bache/BPB-VPN/releases/tag/v1.3.0
+## PattNG — `patterniha/PattNG`
+### PattNG v2.4.7-P84 (Stable)
+- Tag: `2.4.7-P84`
+- تاریخ انتشار: 2026-12-21T11:50:11Z
+- صفحه رسمی: https://github.com/patterniha/PattNG/releases/tag/2.4.7-P84
 - APKهای ARM64:
-  - [bpb-1.3.0-arm64-v8a.apk](https://github.com/bia-pain-bache/BPB-VPN/releases/download/v1.3.0/bpb-1.3.0-arm64-v8a.apk)
+  - [PattNG_2.4.7-P84_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.7-P84/PattNG_2.4.7-P84_arm64-v8a.apk)
+  - [PattNG_fdroid_2.4.7-P84_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.7-P84/PattNG_fdroid_2.4.7-P84_arm64-v8a.apk)
 
 **یادداشت توسعه‌دهنده:**
-# BPB VPN v1.3.0
+.
 
-This release introduces some important improvements like VLESS DNS compatibility and improvements, fallback DNS servers while using Exit Nodes and also supporting **SSH** connection for users who are not familiar with complicated VPS setups.
-
-## 🌟 SSH protocol
-
-Along with providing free private solutions for a wide range of users, I added this protocol to empower amateur users who have no knowledge of server configurations. It allows them to simply purchase a VPS in an emergency and connect via SSH with zero setup.  
-Right now SSH proxies endure more than some modern protocols like reality on some ISPs in Iran for low bandwidth connections.  
-It should be mentioned that SSH protocol only supports TCP traffic and you won't be able to use Telegram calls, Clubhouse etc.
-
-## 🌟 Global Remote DNS
-
-Merged all protocols' **Remote DNS** servers into one field in Global settings. VLESS now supports Cloudflare DNS servers and hijacks them into related DoH servers within worker.  
-The Remote DNS only accepts IPv4 and IPv6 now to boost up performance specially for **VLESS**.
-
-> [!IMPORTANT]
-> The worker scripts get updated in the background after you update to this version. however it needs to connect to the internet, You can confirm worker update by checking `Settings` > `VLESS` > `Cloudflare accounts`, there will be a manual update button in case the update was not successful.
-
-## 💡 Bug fixes and improvements
-
-- Added SSH protocol as it needs zero configuration skills for amateur users, supporting password, SSH key methods and Keep Alive settings.
-- Enabled Psiphon, Tor and Chain proxy (except WireGuard and Hysteria2) for SSH connection.
-- Made Remote DNS global, improved VLESS DNS performance and added Cloudflare DNS support to.
-- Added Tor and Psiphon DNS servers as a fallback to Remote DNS.
-- Added theme to config view page.
-- Added config download button.
-- Updated Log view page UI and added search box to it.
-- Updated worker minification setup.
-- Refactored the core logic.
-- Fixed Tor and Psiphon routing bug in 1.2.2.
-- Fixed scanner pause bug.
-- Fixed log view lag.
-
-**Full Changelog**: https://github.com/bia-pain-bache/BPB-VPN/compare/v1.2.1...v1.3.0
-
-![GitHub Downloads (all assets, specific tag)](https://img.shields.io/github/downloads/bia-pain-bache/BPB-VPN/v1.3.0/total)
-
-
-## PattNG — `patterniha/PattNG`
 ### PattNG v2.4.6-P83 (Stable)
 - Tag: `2.4.6-P83`
 - تاریخ انتشار: 2026-12-14T19:34:34Z
@@ -242,18 +272,22 @@ Use Aether core v2.5.0 by @CluvexStudio
 **یادداشت توسعه‌دهنده:**
 Fix geo files update bug
 
-### PattNG v2.4.5-P79 (Stable)
-- Tag: `2.4.5-P79`
-- تاریخ انتشار: 2026-12-05T12:15:00Z
-- صفحه رسمی: https://github.com/patterniha/PattNG/releases/tag/2.4.5-P79
+## Karing — `KaringX/karing`
+### v1.2.29.3207 (Pre-release)
+- Tag: `v1.2.29.3207`
+- تاریخ انتشار: 2026-12-21T05:51:36Z
+- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.29.3207
 - APKهای ARM64:
-  - [PattNG_2.4.5-P79_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.5-P79/PattNG_2.4.5-P79_arm64-v8a.apk)
-  - [PattNG_fdroid_2.4.5-P79_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.5-P79/PattNG_fdroid_2.4.5-P79_arm64-v8a.apk)
+  - [karing_1.2.29.3207_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.29.3207/karing_1.2.29.3207_android_arm64-v8a.apk)
 
 **یادداشت توسعه‌دهنده:**
-.
+1. Improve DNS routing rules #2257
+2. Migrate all routing rules to the 'logic' type
+3. Remove existing rules before importing new routing rules #2260
+4. Add support for new parameters in `install-config` #2258 (karing://install-config?url=https%3A%2F%2Fexample.com%2Fsub&name=Example&xhwid=true&download-mode=preferDirect&update-interval=12&reload-after-profile-update=true&test-latency-after-profile-update=true&support-x25519mlkem768=true)
 
-## Karing — `KaringX/karing`
+iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
+
 ### v1.2.29.3205 (Pre-release)
 - Tag: `v1.2.29.3205`
 - تاریخ انتشار: 2026-12-18T06:01:56Z
@@ -313,27 +347,6 @@ iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/k
 **یادداشت توسعه‌دهنده:**
 1. Fixed a network conversion error #2232
 2. Linux: Fixed an issue where the application would fail to launch on some systems #2233
-
-iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
-
-### v1.2.29.3201 (Pre-release)
-- Tag: `v1.2.29.3201`
-- تاریخ انتشار: 2026-12-16T04:35:42Z
-- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.29.3201
-- APKهای ARM64:
-  - [karing_1.2.29.3201_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.29.3201/karing_1.2.29.3201_android_arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-1. Fixed an error in default network conversion (introduced in 3005; subscriptions require a refresh) #2232 #2219
-2. Merged Russian (ru) translations #2228
-3. Fixed garbled text issues in 'netcheck' #2229
-4. Improved data type compatibility for xhttp conversions #2227
-5. Improved case-sensitivity handling during fingerprint conversion #2226
-6. Enhanced stack trace display for errors occurring when adding configurations
-7. Improved error messages related to YAML types
-8. Linux: Fixed a rendering issue that caused a black screen (introduced by Flutter 3.5.0)
-9. Linux: Added the `KARING_ENABLE_IMPELLER` environment variable; set to `1` to enable Impeller
-10. PC: Fixed an issue where the save path could not be selected during export (introduced in 3200)
 
 iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
 
@@ -773,6 +786,41 @@ d672acbe5fee46541d2adbb56881a81c0510639048875a3b07f8908bab01efb9  ArasClient_1.9
 
 
 ## Shroudly — `umutxyp/Shroudly`
+### Shroudly v2.7.9 (Stable)
+- Tag: `v2.7.9`
+- تاریخ انتشار: 2026-12-21T18:48:58Z
+- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.7.9
+- APKهای ARM64:
+  - [Shroudly-2.7.9-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.7.9/Shroudly-2.7.9-Android-arm64.apk)
+
+**یادداشت توسعه‌دهنده:**
+## Shroudly 2.7.9
+
+**The Mac download from our site and GitHub is now signed and notarized by Apple. Sites that wait for Tor now reach it once it is ready again after a network change. With Advanced mode on, Roblox is left alone.**
+
+### Mac: signed and notarized by Apple
+- The macOS download from the site and GitHub is signed with Shroudly's Developer ID, with the hardened runtime, and notarized by Apple (the ticket is stapled). macOS opens it without the "cannot be checked" warning, and the in-app update keeps it that way.
+
+### Tor after a network change (Windows, macOS, Linux, Android, Mac App Store)
+- When Tor started again over a new network (or switched to another of its ways in), the connections that were waiting on it ended. Shroudly took that as "Tor does not reach this site" and sent those sites the usual, blocked way for 10 minutes. So when Tor was ready a moment later, nothing went to it. A report from China: TikTok did not load "even with Tor connected".
+- Now only Tor saying that a site cannot be reached, or no answer in its time while it is carrying other sites, counts against a site. A Tor that went away, or one still starting, does not.
+
+### Roblox and Advanced mode (Windows)
+- With Advanced mode on, a Roblox program that ignores the proxy is carried by Advanced mode anyway. Shroudly no longer restarts it or says that it "went around Shroudly" every 45 seconds (#149).
+- When a Roblox program has to be left running (it could not be stopped, or not checked right before), Shroudly now asks for Advanced mode, which carries it as it is. A "no" you gave before is still respected.
+
+### Support
+- Support is through PayPal only. The bank-transfer details were removed from the app, the README and the website.
+
+Desktop (Windows, macOS, Linux) and Android; the Mac App Store app gets the Tor fix.
+
+### Tests
+- The Snowflake test says what the broker saw when no answer came.
+- New tests: a Tor that goes away under a request is not counted as a miss; the Roblox watch leaves programs alone under Advanced mode and asks for it when it cannot stop one.
+
+2.7.8's notes: [v2.7.8](https://github.com/umutxyp/Shroudly/releases/tag/v2.7.8).
+
+
 ### Shroudly v2.7.8 (Stable)
 - Tag: `v2.7.8`
 - تاریخ انتشار: 2026-12-19T18:16:59Z
@@ -900,35 +948,6 @@ Desktop, Android, iPhone, iPad, Mac and Apple TV: the engine is the same everywh
 - Android: the bridge lines (what is a bridge, "Bridge " and repeats taken off, plain bridges, at most 32), and Tor's settings with your own bridges alone (no transport line for plain bridges only).
 
 2.7.4's notes: [v2.7.4](https://github.com/umutxyp/Shroudly/releases/tag/v2.7.4).
-
-
-### Shroudly v2.7.4 (Stable)
-- Tag: `v2.7.4`
-- تاریخ انتشار: 2026-12-13T23:07:17Z
-- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.7.4
-- APKهای ARM64:
-  - [Shroudly-2.7.4-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.7.4/Shroudly-2.7.4-Android-arm64.apk)
-
-**یادداشت توسعه‌دهنده:**
-## Shroudly 2.7.4
-
-**Tor with your own bridges, for networks where Snowflake and Tor's usual bridges are all blocked (issue #128). On Android, Shroudly now says when the phone's own battery manager ends it, and where that maker's setting is.**
-
-### Tor with your own bridges (desktop)
-- Settings → the last way out (Tor) → **Your own bridges**. Paste bridges from bridges.torproject.org, the Telegram bot @GetBridgesBot, the email address bridges@torproject.org or a friend, one per line, as they come ("Bridge " in front or not). obfs4, webtunnel, snowflake, meek and plain bridges are taken; anything else is left out, and Shroudly says how many lines it left out.
-- When a site needs Tor, Tor tries your bridges first, alone. If they do not get through, the usual ways follow as before: Snowflake, then meek and obfs4 with it, then the bridges the Tor Project gives for your country.
-- Webtunnel bridges among them are looked up over encrypted DNS, not the network's (as since 2.6.93).
-- A report says only how many bridges of your own there are, never the bridges.
-
-### Android: the phone maker's own battery manager
-- Some phones end apps by themselves even when Android lets them run in the background (vivo, Xiaomi, Huawei, Samsung, OPPO and others). On a vivo with Android's setting already right, Shroudly was ended four times in an hour, and the Roblox game on it dropped each time.
-- When that happens, the card on the main screen now says so and gives that maker's own setting (autostart, background power, never-sleeping apps), not only Android's.
-
-### Tests
-- The bridge lines: what is a bridge and what is not, "Bridge " and repeats taken off, plain bridges without a transport; the order (your own first, then Snowflake when they stall; none of your own: Snowflake first as before).
-- Android unit tests for when the card shows and which maker's steps it gives.
-
-2.7.3's notes: [v2.7.3](https://github.com/umutxyp/Shroudly/releases/tag/v2.7.3).
 
 
 ## MahsaNG — `GFW-knocker/MahsaNG`
@@ -1210,5 +1229,9 @@ menu UI improved
 - Karing — `v1.2.29.3204` — Pre-release — https://github.com/KaringX/karing/releases/tag/v1.2.29.3204
 - Shroudly — `v2.7.7` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.7
 - Shroudly — `v2.7.8` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.8
+- BPB VPN — `v1.4.0` — Pre-release — https://github.com/bia-pain-bache/BPB-VPN/releases/tag/v1.4.0
+- PattNG — `2.4.7-P84` — Stable — https://github.com/patterniha/PattNG/releases/tag/2.4.7-P84
+- Karing — `v1.2.29.3207` — Pre-release — https://github.com/KaringX/karing/releases/tag/v1.2.29.3207
+- Shroudly — `v2.7.9` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.9
 
 برای ثبت آگاهی، پس از اعلام کاربر «متوجه شدم»، مورد مربوط باید از `state/pending_ack.json` حذف شود. تا پیش از آن، موارد pending در گزارش‌های بعدی تکرار می‌شوند.
