@@ -1,6 +1,6 @@
 # گزارش پایش نسخه‌ها
 
-آخرین بررسی (UTC): 2026-12-21T19:20:20.960082+00:00
+آخرین بررسی (UTC): 2026-12-22T17:05:51.798517+00:00
 
 > فقط داده‌های رسمی GitHub گزارش می‌شود؛ این ابزار درباره نصب یا ارتقا توصیه نمی‌کند.
 
@@ -273,6 +273,33 @@ Use Aether core v2.5.0 by @CluvexStudio
 Fix geo files update bug
 
 ## Karing — `KaringX/karing`
+### v1.2.29.3209 (Pre-release)
+- Tag: `v1.2.29.3209`
+- تاریخ انتشار: 2026-12-22T11:34:28Z
+- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.29.3209
+- APKهای ARM64:
+  - [karing_1.2.29.3209_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.29.3209/karing_1.2.29.3209_android_arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+1. Windows: Fixed an issue where the application window would fail to open after a restart when the "Hide window on startup" option was enabled #2263
+2. macOS: Fixed an issue where connection failures occurred due to incorrect formatting of split-routing paths #2270
+3. Fixed an issue where search result groups would not expand after performing a search in "My Profile" #2269
+
+iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
+
+### v1.2.29.3208 (Pre-release)
+- Tag: `v1.2.29.3208`
+- تاریخ انتشار: 2026-12-22T02:04:50Z
+- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.29.3208
+- APKهای ARM64:
+  - [karing_1.2.29.3208_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.29.3208/karing_1.2.29.3208_android_arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+1. Fixed an issue where 'Routing Rules' (process-related) failed to save correctly #2267
+2. iOS/Android: Added support for 'Auto Connect after Launch' (Note: This setting was enabled by default for existing installations; it is now disabled by default in the new version. Please toggle it off manually if you do not wish to use this feature.) #2264
+
+iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
+
 ### v1.2.29.3207 (Pre-release)
 - Tag: `v1.2.29.3207`
 - تاریخ انتشار: 2026-12-21T05:51:36Z
@@ -318,35 +345,6 @@ iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/k
 6. Fixed an exception that occurred during backup export due to an uninitialized variable.
 7. Windows/Linux: Fixed an issue where opening the file dialog multiple times during file import could cause an exception.
 
-
-iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
-
-### v1.2.29.3203 (Pre-release)
-- Tag: `v1.2.29.3203`
-- تاریخ انتشار: 2026-12-17T02:34:55Z
-- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.29.3203
-- APKهای ARM64:
-  - [karing_1.2.29.3203_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.29.3203/karing_1.2.29.3203_android_arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-1. Fixed an issue where existing routing rules would be overwritten when manually adding preset routing rules #1963
-2. Standardized the text editor background to black, ensuring all content remains visible when using the dark theme #2235
-3. PC: Fixed an issue where the window size could not be adjusted by dragging its edges (introduced in version 3200) #2238 #2234
-4. Improved latency testing: Long-press the "lightning icon" to test only those nodes that have failed or have not yet been tested #2204
-
-
-iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
-
-### v1.2.29.3202 (Pre-release)
-- Tag: `v1.2.29.3202`
-- تاریخ انتشار: 2026-12-16T09:07:59Z
-- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.29.3202
-- APKهای ARM64:
-  - [karing_1.2.29.3202_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.29.3202/karing_1.2.29.3202_android_arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-1. Fixed a network conversion error #2232
-2. Linux: Fixed an issue where the application would fail to launch on some systems #2233
 
 iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
 
@@ -1233,5 +1231,7 @@ menu UI improved
 - PattNG — `2.4.7-P84` — Stable — https://github.com/patterniha/PattNG/releases/tag/2.4.7-P84
 - Karing — `v1.2.29.3207` — Pre-release — https://github.com/KaringX/karing/releases/tag/v1.2.29.3207
 - Shroudly — `v2.7.9` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.9
+- Karing — `v1.2.29.3209` — Pre-release — https://github.com/KaringX/karing/releases/tag/v1.2.29.3209
+- Karing — `v1.2.29.3208` — Pre-release — https://github.com/KaringX/karing/releases/tag/v1.2.29.3208
 
 برای ثبت آگاهی، پس از اعلام کاربر «متوجه شدم»، مورد مربوط باید از `state/pending_ack.json` حذف شود. تا پیش از آن، موارد pending در گزارش‌های بعدی تکرار می‌شوند.

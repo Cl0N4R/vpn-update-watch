@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-21T19:20:20.960082+00:00",
+  "checked_at_utc": "2026-12-22T17:05:51.798517+00:00",
   "device": {
     "android_version": 13,
     "architecture": "arm64-v8a",
@@ -3041,6 +3041,140 @@
       "error": null,
       "releases": [
         {
+          "tag": "v1.2.29.3209",
+          "title": "v1.2.29.3209",
+          "published_at": "2026-12-22T11:34:28Z",
+          "prerelease": true,
+          "url": "https://github.com/KaringX/karing/releases/tag/v1.2.29.3209",
+          "notes": "1. Windows: Fixed an issue where the application window would fail to open after a restart when the \"Hide window on startup\" option was enabled #2263\r\n2. macOS: Fixed an issue where connection failures occurred due to incorrect formatting of split-routing paths #2270\r\n3. Fixed an issue where search result groups would not expand after performing a search in \"My Profile\" #2269\r\n\r\niOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552",
+          "arm64_apks": [
+            {
+              "name": "karing_1.2.29.3209_android_arm64-v8a.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3209/karing_1.2.29.3209_android_arm64-v8a.apk",
+              "size": 60979806
+            }
+          ],
+          "assets": [
+            {
+              "name": "karing_1.2.29.3209_android_arm.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3209/karing_1.2.29.3209_android_arm.apk",
+              "size": 107178318
+            },
+            {
+              "name": "karing_1.2.29.3209_android_arm64-v8a.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3209/karing_1.2.29.3209_android_arm64-v8a.apk",
+              "size": 60979806
+            },
+            {
+              "name": "karing_1.2.29.3209_android_armeabi-v7a.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3209/karing_1.2.29.3209_android_armeabi-v7a.apk",
+              "size": 61606780
+            },
+            {
+              "name": "karing_1.2.29.3209_linux_amd64.AppImage",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3209/karing_1.2.29.3209_linux_amd64.AppImage",
+              "size": 73284088
+            },
+            {
+              "name": "karing_1.2.29.3209_linux_amd64.deb",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3209/karing_1.2.29.3209_linux_amd64.deb",
+              "size": 50783712
+            },
+            {
+              "name": "karing_1.2.29.3209_linux_amd64.rpm",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3209/karing_1.2.29.3209_linux_amd64.rpm",
+              "size": 62523207
+            },
+            {
+              "name": "karing_1.2.29.3209_macos_universal.dmg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3209/karing_1.2.29.3209_macos_universal.dmg",
+              "size": 120625515
+            },
+            {
+              "name": "karing_1.2.29.3209_macos_universal.pkg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3209/karing_1.2.29.3209_macos_universal.pkg",
+              "size": 121413862
+            },
+            {
+              "name": "karing_1.2.29.3209_windows_x64.exe",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3209/karing_1.2.29.3209_windows_x64.exe",
+              "size": 52574065
+            },
+            {
+              "name": "karing_1.2.29.3209_windows_x64.zip",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3209/karing_1.2.29.3209_windows_x64.zip",
+              "size": 75706575
+            }
+          ]
+        },
+        {
+          "tag": "v1.2.29.3208",
+          "title": "v1.2.29.3208",
+          "published_at": "2026-12-22T02:04:50Z",
+          "prerelease": true,
+          "url": "https://github.com/KaringX/karing/releases/tag/v1.2.29.3208",
+          "notes": "1. Fixed an issue where 'Routing Rules' (process-related) failed to save correctly #2267\r\n2. iOS/Android: Added support for 'Auto Connect after Launch' (Note: This setting was enabled by default for existing installations; it is now disabled by default in the new version. Please toggle it off manually if you do not wish to use this feature.) #2264\r\n\r\niOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552",
+          "arm64_apks": [
+            {
+              "name": "karing_1.2.29.3208_android_arm64-v8a.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3208/karing_1.2.29.3208_android_arm64-v8a.apk",
+              "size": 60960782
+            }
+          ],
+          "assets": [
+            {
+              "name": "karing_1.2.29.3208_android_arm.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3208/karing_1.2.29.3208_android_arm.apk",
+              "size": 107135798
+            },
+            {
+              "name": "karing_1.2.29.3208_android_arm64-v8a.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3208/karing_1.2.29.3208_android_arm64-v8a.apk",
+              "size": 60960782
+            },
+            {
+              "name": "karing_1.2.29.3208_android_armeabi-v7a.apk",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3208/karing_1.2.29.3208_android_armeabi-v7a.apk",
+              "size": 61583656
+            },
+            {
+              "name": "karing_1.2.29.3208_linux_amd64.AppImage",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3208/karing_1.2.29.3208_linux_amd64.AppImage",
+              "size": 73263608
+            },
+            {
+              "name": "karing_1.2.29.3208_linux_amd64.deb",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3208/karing_1.2.29.3208_linux_amd64.deb",
+              "size": 50778230
+            },
+            {
+              "name": "karing_1.2.29.3208_linux_amd64.rpm",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3208/karing_1.2.29.3208_linux_amd64.rpm",
+              "size": 62500827
+            },
+            {
+              "name": "karing_1.2.29.3208_macos_universal.dmg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3208/karing_1.2.29.3208_macos_universal.dmg",
+              "size": 120589461
+            },
+            {
+              "name": "karing_1.2.29.3208_macos_universal.pkg",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3208/karing_1.2.29.3208_macos_universal.pkg",
+              "size": 123741952
+            },
+            {
+              "name": "karing_1.2.29.3208_windows_x64.exe",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3208/karing_1.2.29.3208_windows_x64.exe",
+              "size": 52528033
+            },
+            {
+              "name": "karing_1.2.29.3208_windows_x64.zip",
+              "url": "https://github.com/KaringX/karing/releases/download/v1.2.29.3208/karing_1.2.29.3208_windows_x64.zip",
+              "size": 75619247
+            }
+          ]
+        },
+        {
           "tag": "v1.2.29.3207",
           "title": "v1.2.29.3207",
           "published_at": "2026-12-21T05:51:36Z",
@@ -4243,140 +4377,6 @@
               "name": "karing_1.2.27.3003_windows_x64.zip",
               "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3003/karing_1.2.27.3003_windows_x64.zip",
               "size": 75505032
-            }
-          ]
-        },
-        {
-          "tag": "v1.2.27.3002",
-          "title": "v1.2.27.3002",
-          "published_at": "2026-11-30T07:47:01Z",
-          "prerelease": true,
-          "url": "https://github.com/KaringX/karing/releases/tag/v1.2.27.3002",
-          "notes": "1. Update core.\r\n2. Added a global toggle:TLS- \"Remove Reality-X25519MLKEM768\" (enabled by default). If your server requires a version >= v26.9.8, please disable this toggle manually. #2154\r\n3. Changed the default setting for \"Prioritize using DNS specified in the configuration for domain resolution\" to \"enabled.\" #2158\r\n4. iOS: Fixed an issue where the app would fail to open the configuration import screen when triggered via `karing://install-config?url=https://xxx.com` while the app was not already running.\r\n5. Core: Failures in `powerListener` startup no longer block the application startup process. #2163\r\n6. Addressed an issue where database files could exceed size limits due to statistics logging. #2151\r\n\r\n\r\niOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552",
-          "arm64_apks": [
-            {
-              "name": "karing_1.2.27.3002_android_arm64-v8a.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3002/karing_1.2.27.3002_android_arm64-v8a.apk",
-              "size": 61542116
-            }
-          ],
-          "assets": [
-            {
-              "name": "karing_1.2.27.3002_android_arm.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3002/karing_1.2.27.3002_android_arm.apk",
-              "size": 107987768
-            },
-            {
-              "name": "karing_1.2.27.3002_android_arm64-v8a.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3002/karing_1.2.27.3002_android_arm64-v8a.apk",
-              "size": 61542116
-            },
-            {
-              "name": "karing_1.2.27.3002_android_armeabi-v7a.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3002/karing_1.2.27.3002_android_armeabi-v7a.apk",
-              "size": 61969454
-            },
-            {
-              "name": "karing_1.2.27.3002_linux_amd64.AppImage",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3002/karing_1.2.27.3002_linux_amd64.AppImage",
-              "size": 73644536
-            },
-            {
-              "name": "karing_1.2.27.3002_linux_amd64.deb",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3002/karing_1.2.27.3002_linux_amd64.deb",
-              "size": 50932490
-            },
-            {
-              "name": "karing_1.2.27.3002_linux_amd64.rpm",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3002/karing_1.2.27.3002_linux_amd64.rpm",
-              "size": 62852667
-            },
-            {
-              "name": "karing_1.2.27.3002_macos_universal.dmg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3002/karing_1.2.27.3002_macos_universal.dmg",
-              "size": 119006751
-            },
-            {
-              "name": "karing_1.2.27.3002_macos_universal.pkg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3002/karing_1.2.27.3002_macos_universal.pkg",
-              "size": 119788088
-            },
-            {
-              "name": "karing_1.2.27.3002_windows_x64.exe",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3002/karing_1.2.27.3002_windows_x64.exe",
-              "size": 52374830
-            },
-            {
-              "name": "karing_1.2.27.3002_windows_x64.zip",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3002/karing_1.2.27.3002_windows_x64.zip",
-              "size": 75498384
-            }
-          ]
-        },
-        {
-          "tag": "v1.2.27.3001",
-          "title": "v1.2.27.3001",
-          "published_at": "2026-11-27T10:29:29Z",
-          "prerelease": true,
-          "url": "https://github.com/KaringX/karing/releases/tag/v1.2.27.3001",
-          "notes": "1. iOS: TUN reconnection and reuse (refer to the 3000 release notes)\r\n2. Update Flutter dependencies\r\n3. Fix ECH parsing error #2149\r\n4. Fix various exceptions\r\n\r\niOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552",
-          "arm64_apks": [
-            {
-              "name": "karing_1.2.27.3001_android_arm64-v8a.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3001/karing_1.2.27.3001_android_arm64-v8a.apk",
-              "size": 61272380
-            }
-          ],
-          "assets": [
-            {
-              "name": "karing_1.2.27.3001_android_arm.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3001/karing_1.2.27.3001_android_arm.apk",
-              "size": 107466764
-            },
-            {
-              "name": "karing_1.2.27.3001_android_arm64-v8a.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3001/karing_1.2.27.3001_android_arm64-v8a.apk",
-              "size": 61272380
-            },
-            {
-              "name": "karing_1.2.27.3001_android_armeabi-v7a.apk",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3001/karing_1.2.27.3001_android_armeabi-v7a.apk",
-              "size": 61718006
-            },
-            {
-              "name": "karing_1.2.27.3001_linux_amd64.AppImage",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3001/karing_1.2.27.3001_linux_amd64.AppImage",
-              "size": 73542136
-            },
-            {
-              "name": "karing_1.2.27.3001_linux_amd64.deb",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3001/karing_1.2.27.3001_linux_amd64.deb",
-              "size": 50837454
-            },
-            {
-              "name": "karing_1.2.27.3001_linux_amd64.rpm",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3001/karing_1.2.27.3001_linux_amd64.rpm",
-              "size": 62750136
-            },
-            {
-              "name": "karing_1.2.27.3001_macos_universal.dmg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3001/karing_1.2.27.3001_macos_universal.dmg",
-              "size": 118420771
-            },
-            {
-              "name": "karing_1.2.27.3001_macos_universal.pkg",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3001/karing_1.2.27.3001_macos_universal.pkg",
-              "size": 119202614
-            },
-            {
-              "name": "karing_1.2.27.3001_windows_x64.exe",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3001/karing_1.2.27.3001_windows_x64.exe",
-              "size": 52312696
-            },
-            {
-              "name": "karing_1.2.27.3001_windows_x64.zip",
-              "url": "https://github.com/KaringX/karing/releases/download/v1.2.27.3001/karing_1.2.27.3001_windows_x64.zip",
-              "size": 75419134
             }
           ]
         }
@@ -6637,12 +6637,12 @@
             {
               "name": "latest-mac.yml",
               "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.9/latest-mac.yml",
-              "size": 512
+              "size": 566
             },
             {
               "name": "latest.yml",
               "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.9/latest.yml",
-              "size": 646
+              "size": 680
             },
             {
               "name": "legacy-linux.yml",
@@ -6842,12 +6842,12 @@
             {
               "name": "tauri-linux-arm64.yml",
               "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.9/tauri-linux-arm64.yml",
-              "size": 550
+              "size": 584
             },
             {
               "name": "tauri-linux.yml",
               "url": "https://github.com/umutxyp/Shroudly/releases/download/v2.7.9/tauri-linux.yml",
-              "size": 874
+              "size": 908
             }
           ]
         },
@@ -12385,6 +12385,22 @@
       "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.9",
       "first_seen": "2026-12-21T19:20:20.578399+00:00",
       "prerelease": false
+    },
+    {
+      "app": "Karing",
+      "repo": "KaringX/karing",
+      "tag": "v1.2.29.3209",
+      "url": "https://github.com/KaringX/karing/releases/tag/v1.2.29.3209",
+      "first_seen": "2026-12-22T17:05:49.273141+00:00",
+      "prerelease": true
+    },
+    {
+      "app": "Karing",
+      "repo": "KaringX/karing",
+      "tag": "v1.2.29.3208",
+      "url": "https://github.com/KaringX/karing/releases/tag/v1.2.29.3208",
+      "first_seen": "2026-12-22T17:05:49.273164+00:00",
+      "prerelease": true
     }
   ]
 }
