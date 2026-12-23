@@ -1,10 +1,83 @@
 # گزارش پایش نسخه‌ها
 
-آخرین بررسی (UTC): 2026-12-22T17:05:51.798517+00:00
+آخرین بررسی (UTC): 2026-12-23T16:49:08.224363+00:00
 
 > فقط داده‌های رسمی GitHub گزارش می‌شود؛ این ابزار درباره نصب یا ارتقا توصیه نمی‌کند.
 
 ## BPB VPN — `bia-pain-bache/BPB-VPN`
+### BPB 1.4.1 (Stable)
+- Tag: `v1.4.1`
+- تاریخ انتشار: 2026-12-23T13:52:16Z
+- صفحه رسمی: https://github.com/bia-pain-bache/BPB-VPN/releases/tag/v1.4.1
+- APKهای ARM64:
+  - [bpb-1.4.1-android-arm64-v8a.apk](https://github.com/bia-pain-bache/BPB-VPN/releases/download/v1.4.1/bpb-1.4.1-android-arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+# 🎉 Windows release + SNI Spoofing
+
+The BPB core has been refactored several times to provide a fully consistent experience across all platforms, and this release is the result. Only `x64` and `arm64` architectures are supported.  
+Note that the Windows app waits for the TUN interface to come up before connecting, to prevent leaks. This takes a few seconds and is not a performance issue.  
+The Windows app has three modes: `VPN mode`, `Proxy mode`, and `Set system proxy`. VPN mode requires administrator privileges: either run the app as administrator, or let it restart itself in admin mode when needed.  
+Added SNI Spoof for VLESS on Windows x64, with 5 spoof methods and optional fragmentation. It requires administrator rights and currently works only in `Proxy` and `Set system proxy` modes. First two methods are recommended for Iran.
+
+> [!IMPORTANT]
+> You should close any Xray or v2ray clients (also from system tray) before connecting, to avoid port conflicts.
+
+## 💡 Bug fixes and improvements
+
+- Made Chain Proxy MUX optional: Xray-core has removed global MUX and now only VLESS and VMess support it on TCP, WS and HTTPUpgrade transport. #20
+- Updated domain fronting config and Psiphon combination, fixed leaks and routing.
+- Fixed domain fronting ping bug.
+- Updated worker script to reduce races, errors etc. This worker update is optional but recommended.
+- Some other bug fixes and improvements.
+- Added MarkDown renderer for better release notes readability.
+- Updated UI components, country flags.
+- Refactored BPB core, added API and delegated running other cores and logs as a controller.
+- Released Windows builds + 5 methods for SNI spoofing.
+- Updated scanner behaviour while pausing, stopping etc.
+- Updated logs page and removed caps.
+- Fixed DNS tester bug.
+- Improved Anti sanction rules performance.
+- Separated WARP and MASQUE scanner CIDRs.
+- Added optional battery optimization to Android app.
+- Added 3rd-party licenses for WinTun, WinDivert, sing-box etc.
+- Updated Psiphon tunnel core to v2.0.44.
+- Updated Tor expert bundle to v4.9.18.
+- Updated Xray core to v26.12.22.
+
+**Full Changelog**: https://github.com/bia-pain-bache/BPB-VPN/compare/v1.3.2...v1.4.1
+
+<table>
+  <thead>
+    <tr><th>OS</th><th>Download</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan="4">Android</td>
+      <td><a href="https://github.com/bia-pain-bache/BPB-VPN/releases/download/v1.4.1/bpb-1.4.1-android-universal.apk"><img alt="APK Universal" src="https://img.shields.io/badge/APK-Universal-green?logo=android"></a></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/bia-pain-bache/BPB-VPN/releases/download/v1.4.1/bpb-1.4.1-android-arm64-v8a.apk"><img alt="APK ARM64" src="https://img.shields.io/badge/APK-arm64--v8a-green?logo=android"></a></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/bia-pain-bache/BPB-VPN/releases/download/v1.4.1/bpb-1.4.1-android-armeabi-v7a.apk"><img alt="APK ARMv7" src="https://img.shields.io/badge/APK-armeabi--v7a-green?logo=android"></a></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/bia-pain-bache/BPB-VPN/releases/download/v1.4.1/bpb-1.4.1-android-x86_64.apk"><img alt="APK x86_64" src="https://img.shields.io/badge/APK-x86__64-green?logo=android"></a></td>
+    </tr>
+    <tr>
+      <td rowspan="2">Windows</td>
+      <td><a href="https://github.com/bia-pain-bache/BPB-VPN/releases/download/v1.4.1/bpb-1.4.1-windows-x64.zip"><img alt="x64" src="https://img.shields.io/badge/Portable%20ZIP-x64-blue?logo=windows"></a></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/bia-pain-bache/BPB-VPN/releases/download/v1.4.1/bpb-1.4.1-windows-arm64.zip"><img alt="arm64" src="https://img.shields.io/badge/Portable%20ZIP-arm64-blue?logo=windows"></a></td>
+    </tr>
+  </tbody>
+</table>
+
+![GitHub Downloads (all assets, specific tag)](https://img.shields.io/github/downloads/bia-pain-bache/BPB-VPN/v1.4.1/total)
+
+
 ### BPB 1.4.0 (Pre-release)
 - Tag: `v1.4.0`
 - تاریخ انتشار: 2026-12-20T18:36:49Z
@@ -185,35 +258,18 @@ The Windows app has three modes: `VPN mode`, `Proxy mode`, and `Set system proxy
 ![GitHub Downloads (all assets, specific tag)](https://img.shields.io/github/downloads/bia-pain-bache/BPB-VPN/v1.3.2/total)
 
 
-### BPB 1.3.1 (Pre-release)
-- Tag: `v1.3.1`
-- تاریخ انتشار: 2026-11-26T21:04:26Z
-- صفحه رسمی: https://github.com/bia-pain-bache/BPB-VPN/releases/tag/v1.3.1
+## PattNG — `patterniha/PattNG`
+### PattNG v2.4.7-P85 (Stable)
+- Tag: `2.4.7-P85`
+- تاریخ انتشار: 2026-12-23T01:09:16Z
+- صفحه رسمی: https://github.com/patterniha/PattNG/releases/tag/2.4.7-P85
 - APKهای ARM64:
-  - [bpb-1.3.1-arm64-v8a.apk](https://github.com/bia-pain-bache/BPB-VPN/releases/download/v1.3.1/bpb-1.3.1-arm64-v8a.apk)
+  - [PattNG_2.4.7-P85_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.7-P85/PattNG_2.4.7-P85_arm64-v8a.apk)
+  - [PattNG_fdroid_2.4.7-P85_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.7-P85/PattNG_fdroid_2.4.7-P85_arm64-v8a.apk)
 
 **یادداشت توسعه‌دهنده:**
-# 💡 Bug fixes and improvements
+.
 
-- Revised SSH connection failures.
-- Improved SSH error handling.
-- Improved SSH security by host key pinning and verification.
-- Handling SSH host key changes.
-- Added SSH key validatoin.
-- Updated Tor to 4.9.17
-- Updated Psiphon tunnel core to v2.0.43
-- Updated UI.
-- Refined My IP, Added ISP to connection metrics.
-- Enabled My IP while not connected (local ISP).
-- Changed LAN IP to **Share proxy** on homepage.
-- Fixed **Domain Fronting + Psiphon** bug; much faster connection now.
-
-**Full Changelog**: https://github.com/bia-pain-bache/BPB-VPN/compare/v1.3.0...v1.3.1
-
-![GitHub Downloads (all assets, specific tag)](https://img.shields.io/github/downloads/bia-pain-bache/BPB-VPN/v1.3.1/total)
-
-
-## PattNG — `patterniha/PattNG`
 ### PattNG v2.4.7-P84 (Stable)
 - Tag: `2.4.7-P84`
 - تاریخ انتشار: 2026-12-21T11:50:11Z
@@ -261,18 +317,25 @@ Use Aether core v2.5.0 by @CluvexStudio
 **یادداشت توسعه‌دهنده:**
 .
 
-### PattNG v2.4.5-P80 (Stable)
-- Tag: `2.4.5-P80`
-- تاریخ انتشار: 2026-12-05T21:11:39Z
-- صفحه رسمی: https://github.com/patterniha/PattNG/releases/tag/2.4.5-P80
+## Karing — `KaringX/karing`
+### v1.2.29.3210 (Stable)
+- Tag: `v1.2.29.3210`
+- تاریخ انتشار: 2026-12-23T04:20:40Z
+- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.29.3210
 - APKهای ARM64:
-  - [PattNG_2.4.5-P80_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.5-P80/PattNG_2.4.5-P80_arm64-v8a.apk)
-  - [PattNG_fdroid_2.4.5-P80_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.5-P80/PattNG_fdroid_2.4.5-P80_arm64-v8a.apk)
+  - [karing_1.2.29.3210_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.29.3210/karing_1.2.29.3210_android_arm64-v8a.apk)
 
 **یادداشت توسعه‌دهنده:**
-Fix geo files update bug
+1. Update the core.
+2. Update core dependencies #2266 #2272.
+3. macOS/Linux: When connecting, force the `system` property to `false` for WireGuard, Masque, OpenConnect, and OpenVPN client protocols #2254.
+4. Fix logic errors in `urltest` that could prevent nodes from switching #2126.
+5. macOS: Minimum system version requirement is now 13.0.
 
-## Karing — `KaringX/karing`
+Note: After updating, please initiate a connection manually from within the app. For Karing on tvOS, please perform a re-sync after upgrading (due to stricter field validation in the updated core, configurations generated by older versions may fail to connect).
+
+iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
+
 ### v1.2.29.3209 (Pre-release)
 - Tag: `v1.2.29.3209`
 - تاریخ انتشار: 2026-12-22T11:34:28Z
@@ -326,25 +389,6 @@ iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/k
 1. PC: Added logs for tray initialization failures to facilitate troubleshooting. #2239
 2. Windows: Fixed an issue where WebDAV synchronization would fail with a 502 error when connecting to a Tailscale IP while the engine was running (#2023).
 3. Linux: Resolved an issue involving excessive lag/wait times on the sudo password prompt screen (#1662).
-
-iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
-
-### v1.2.29.3204 (Pre-release)
-- Tag: `v1.2.29.3204`
-- تاریخ انتشار: 2026-12-18T03:44:03Z
-- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.29.3204
-- APKهای ARM64:
-  - [karing_1.2.29.3204_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.29.3204/karing_1.2.29.3204_android_arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-1. Linux: Fixed an issue where windows opened from the system sidebar would appear black or have incorrect dimensions.
-2. Fixed an issue where certain symbols in the text editor were not visible in dark mode, caused by a Flutter upgrade. #2247
-3. Fixed an ECH parsing error (requires a subscription update). #2237
-4. Fixed an issue where importing a profile file would automatically remove invalid servers (this also affects X25519MLKEM768 settings in profiles). #2245
-5. Fixed an issue where "uTLS is required by Reality client" (requires a subscription update). #2244
-6. Fixed an exception that occurred during backup export due to an uninitialized variable.
-7. Windows/Linux: Fixed an issue where opening the file dialog multiple times during file import could cause an exception.
-
 
 iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
 
@@ -784,6 +828,121 @@ d672acbe5fee46541d2adbb56881a81c0510639048875a3b07f8908bab01efb9  ArasClient_1.9
 
 
 ## Shroudly — `umutxyp/Shroudly`
+### Shroudly v2.7.13 (Stable)
+- Tag: `v2.7.13`
+- تاریخ انتشار: 2026-12-23T12:44:56Z
+- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.7.13
+- APKهای ARM64:
+  - [Shroudly-2.7.13-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.7.13/Shroudly-2.7.13-Android-arm64.apk)
+
+**یادداشت توسعه‌دهنده:**
+## Shroudly 2.7.13
+
+### Every platform
+- **Statistics is back to the page you knew.** Live download and upload speeds with their last minute drawn, the four counters (connections, sites bypassed, data, time on), ads stopped, connections by site and the people online. The day/week/month page told you less than the speeds each way did.
+- **The Protection screen sits in the middle,** larger when there is room, without the small title over the button: the round button, the state, the three numbers and the last site opened, the same on the computer, phone, tablet and TV.
+- **The same layout everywhere:** Statistics in the same order and with the same icons on Windows, macOS, Linux, Android, Android TV, iPhone, iPad, Mac and Apple TV.
+
+### Liquid glass
+- **Real glass instead of light effects.** Cards, buttons, search, the round button and the tab bar are clear, blurred panels with a fine lit edge over a plain page, with no coloured glow behind them and no bands of light. The tab bar floats over the page; the settings tabs no longer sit in a box of another colour. Text keeps its own colours, so nothing becomes harder to read.
+- **New on Android, iPhone, iPad, Mac and Apple TV:** Settings → Accent colour → Liquid glass. On iOS, macOS and tvOS 26 it is the system's own Liquid Glass; before them a frosted glass with a light rim.
+
+### Tor bridges (Windows, macOS, Linux, Android, Mac App Store)
+- **Hundreds of fresh bridges, renewed every 24 hours.** Shroudly used to carry only a handful of bridges, the first ones a censor blocks. Now it keeps hundreds: the Tor Project's own, those for your country, and those a public collector gathers from bridges.torproject.org and finds reachable. They come from our server or, when it cannot be reached, straight from those sources. Each Tor start takes a few of each kind at random before the built-in ones.
+- **Settings shows how many there are of each kind and when they were renewed, with an Update button.**
+
+
+### Shroudly v2.7.12 (Stable)
+- Tag: `v2.7.12`
+- تاریخ انتشار: 2026-12-22T22:17:42Z
+- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.7.12
+- APKهای ARM64:
+  - [Shroudly-2.7.12-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.7.12/Shroudly-2.7.12-Android-arm64.apk)
+
+**یادداشت توسعه‌دهنده:**
+## Shroudly 2.7.12
+
+### Windows, macOS and Linux
+- **Sites opened counts every blocked site again.** The number only went up when Shroudly learned a new way past a block, so a site it already knew from an earlier visit (most of them) was never counted and the screen could say 0 for hours. Now every blocked site that opens through a technique, Tor or your own server is counted once while protection runs, and the last one is shown with its technique.
+- **Protection:** under the state, three boxes that move: sites opened, how long it has been on, and the data it carried.
+- **Statistics:** the daily bars and the total now count all the traffic that went through Shroudly, so they grow on a network that blocks little. The names of sites that were not blocked are not kept; only one number a day is. The most opened sites list stays as it was: the blocked sites, with their technique.
+- **The menu at the bottom shows icons only.** The name of each tab appears when you hover over it, and screen readers still say it.
+
+### Android, iPhone, iPad and Mac App Store: every screen redesigned, the same as on the computer
+- **Protection:** one round button with the power sign and On / Off starts and stops protection (on the Mac too: click it). Under it are the state in large type, the same three boxes (sites opened, time on, data) and the last site opened, with its technique. The network you are on (Wi-Fi, mobile data or wired) is shown on top.
+- **Statistics:** today, 7 days or 30 days, with the traffic, how many sites were opened, how many opened on the first try, a bar for each day and the most opened sites with their technique. Everything is kept on your device for 30 days and never sent anywhere. The Connections list and the people online now stay below.
+- **Logs:** a search box, All / Warnings / Opened, and every line as a short card, newest first.
+- **Settings:** a large title and tabs underlined like the desktop's.
+
+
+### Shroudly v2.7.11 (Stable)
+- Tag: `v2.7.11`
+- تاریخ انتشار: 2026-12-22T19:45:39Z
+- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.7.11
+- APKهای ARM64:
+  - [Shroudly-2.7.11-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.7.11/Shroudly-2.7.11-Android-arm64.apk)
+
+**یادداشت توسعه‌دهنده:**
+## Shroudly 2.7.11
+
+**Every desktop screen redesigned: Protection, Statistics, Settings, Logs and a new welcome screen.**
+
+### Protection
+- One round button starts and stops protection. Under it: the state in large type, how many sites were opened and for how long, the modes at work (Games and apps, Advanced mode, Discord app) and the last blocked site opened, with the technique and the time it took.
+- On top: the network you are on (Wi-Fi, wired or mobile data) and its country.
+
+### Statistics
+- Today, 7 days or 30 days: the traffic Shroudly opened past a block, how many sites, how many opened on the first try, a bar for each day and the most opened sites with their technique. Kept on your computer for 30 days, never sent anywhere.
+- The Connections list (block a site, send a site through Tor, ads stopped) stays below.
+
+### Settings and Logs
+- Settings: a large title, tabs underlined, and the settings in grouped cards. The first tab starts with what most people look for: starting with the computer, the theme, the language, updates and the version.
+- Logs: newest first, each line with a title and its details, a search box and All / Warnings / Opened. "Send a report" is there when Shroudly itself went wrong.
+
+### Welcome screen
+- The first start shows what Shroudly does, the network it found and one button that starts protection, then the short tour.
+
+### Smaller things
+- The Inter typeface ships with the app, so text looks the same on Windows, macOS and Linux.
+- The "opened after N tries" log lines from newer engines are translated again.
+
+Android, iPhone, iPad and Mac App Store: the same design follows in the next version.
+
+
+### Shroudly v2.7.10 (Stable)
+- Tag: `v2.7.10`
+- تاریخ انتشار: 2026-12-22T17:23:35Z
+- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.7.10
+- APKهای ARM64:
+  - [Shroudly-2.7.10-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.7.10/Shroudly-2.7.10-Android-arm64.apk)
+
+**یادداشت توسعه‌دهنده:**
+## Shroudly 2.7.10
+
+**A new look on every platform, with a light theme that follows your system. On Linux, a missing system library no longer closes Shroudly without a word.**
+
+### A new look (Windows, macOS, Linux, Android, iPhone, iPad, Mac App Store, Apple TV)
+- One design everywhere: calmer colours on a deep navy background, cards with softer corners, one accent colour. The desktop window gets the floating tab bar the phones already had.
+- A light theme. Shroudly follows the system's light or dark look by default; Settings → Appearance → Theme picks System, Light or Dark. Every accent colour has a light version with readable text on it. Android TV stays dark, as TVs are watched in the dark.
+- On the desktop, a click on the circle in the middle starts and stops protection, as a tap does on the phones. The button under it stays, for the keyboard and screen readers.
+
+### Linux: missing system libraries
+- When a library Shroudly needs is missing (WebKitGTK on Arch and CachyOS, for one), Shroudly now says which, offers to install it with the system's package manager (apt, dnf, zypper or pacman, asking for the password) and then starts. Before, it closed with only a line in a terminal.
+- A system older than the download supports is told so, with the way to the download that runs on it.
+- Without a tray library (libayatana-appindicator), Shroudly starts without a tray icon instead of closing.
+
+### Roblox (Windows)
+- When Roblox cannot load its settings because they name a test channel that no longer exists, Shroudly now puts the normal channel back by itself (#154, thanks to @thecloudyy).
+
+### Smaller things
+- Linux: the "Games and apps mode could not be turned on" line no longer shows when none of the Flatpak programs it covers is installed.
+- Translations read more naturally in several languages (Turkish, Azerbaijani, Persian, German, Spanish, Portuguese, French, Russian, Urdu). Turkish, Azerbaijani and Persian now address you the same way on every screen.
+
+Desktop (Windows, macOS, Linux), Android, and the App Store apps.
+
+2.7.9's notes: [v2.7.9](https://github.com/umutxyp/Shroudly/releases/tag/v2.7.9).
+
+
 ### Shroudly v2.7.9 (Stable)
 - Tag: `v2.7.9`
 - تاریخ انتشار: 2026-12-21T18:48:58Z
@@ -817,135 +976,6 @@ Desktop (Windows, macOS, Linux) and Android; the Mac App Store app gets the Tor 
 - New tests: a Tor that goes away under a request is not counted as a miss; the Roblox watch leaves programs alone under Advanced mode and asks for it when it cannot stop one.
 
 2.7.8's notes: [v2.7.8](https://github.com/umutxyp/Shroudly/releases/tag/v2.7.8).
-
-
-### Shroudly v2.7.8 (Stable)
-- Tag: `v2.7.8`
-- تاریخ انتشار: 2026-12-19T18:16:59Z
-- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.7.8
-- APKهای ARM64:
-  - [Shroudly-2.7.8-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.7.8/Shroudly-2.7.8-Android-arm64.apk)
-
-**یادداشت توسعه‌دهنده:**
-## Shroudly 2.7.8
-
-**Fixes on top of 2.7.7: the window waits on a slow computer, a connection cut half-way no longer counts as an unexpected error, and games and calls through your own server start more reliably on iPhone, iPad and Mac.**
-
-### Desktop: the window waits on a slow computer
-- On a slow or busy computer, Shroudly's window could take longer to open than Shroudly waited for it (10 seconds), and was then closed again. Shroudly now waits up to two minutes for it on a thread of its own, so nothing else waits meanwhile, and a window that answers late is kept.
-
-### A connection cut half-way is an ordinary error
-- When a connection dropped half-way through an answer (asking the router to open a port, or reading which store copy is live in your country), the error reached nothing that handled it. It was logged as an unexpected error and, while Shroudly was starting, could close it. It is now handled like any other network error.
-- Errors while Shroudly starts are now written to the log as well, instead of being passed over.
-
-### iPhone, iPad and Mac App Store: your own server's games and calls
-- Games and calls (UDP) through your own server start more reliably: if the local port they use is busy for a moment, Shroudly tries it again before giving up.
-
-### Engine and security
-- The engine compares names the same way everywhere (one place used the system's own comparison).
-- A dependency used while building (semver) was updated to a version without a slow-pattern weakness, and one name-trimming pattern was rewritten by hand for the same reason.
-
-Desktop (Windows, macOS, Linux), Android, iPhone, iPad and Mac.
-
-### Tests
-- Apple: the own-server UDP tests check that the relay got a port instead of stopping the test run.
-
-2.7.7's notes: [v2.7.7](https://github.com/umutxyp/Shroudly/releases/tag/v2.7.7).
-
-
-### Shroudly v2.7.7 (Stable)
-- Tag: `v2.7.7`
-- تاریخ انتشار: 2026-12-17T22:58:24Z
-- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.7.7
-- APKهای ARM64:
-  - [Shroudly-2.7.7-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.7.7/Shroudly-2.7.7-Android-arm64.apk)
-
-**یادداشت توسعه‌دهنده:**
-## Shroudly 2.7.7
-
-**Shroudly starts first and stays the way you left it: apps that open with the computer no longer get stuck, Advanced mode stays on after a restart, and the Mac Dock stays clear after you sign in.**
-
-### Windows: Shroudly starts before other programs
-- Discord, Roblox and other apps that open with Windows often started before Shroudly at sign-in, got nowhere and stayed stuck until you restarted them. Shroudly now also starts from a sign-in task of its own (your user only, no administrator rights), which Windows runs at sign-in ahead of the usual startup list, so it is ready by the time the other apps connect.
-- The usual "start with Windows" entry stays as a second way in; a second copy started by it just steps aside.
-- Uninstalling removes the task.
-
-### Advanced mode stays on after a restart
-- When you turn Advanced mode on, Shroudly now also starts it with itself from then on (the "Start Advanced mode with Shroudly" setting follows your choice unless you set it yourself). Before, it came back off after a restart or a sign-in.
-- **Linux:** Advanced mode asks for your password only once. With that one permission, Shroudly keeps a copy of its engine that only root can change, and a polkit rule lets your user (signed in at this computer, not over SSH) start only that copy, only with Shroudly's own request. After that, Advanced mode turns on without a password, at start-up too. If the permission cannot be used (an old polkit, a changed copy), Shroudly asks for the password as before and says why in the log. Removing the package removes the rule and the copy.
-
-### Mac: no Dock icon after you sign in
-- At sign-in, macOS sometimes started Shroudly a second time right after the first; that second start counted as "open the window", so the window and its Dock icon came up by themselves. Shroudly now ignores it for the first moments after the sign-in and stays in the menu bar until you open it.
-- When Shroudly quits, its window goes with it, so no Dock icon is left behind.
-
-### Tor connects again right after a network change
-- When you switch networks (Wi-Fi to mobile data and back, another Wi-Fi, a VPN going up or down), Tor now connects again right away over the new network, instead of minutes later when its old connections timed out.
-- iPhone, iPad and Mac App Store: the engine is told about the new network too, so it does not start with what worked on the old one.
-
-Desktop (Windows, macOS, Linux), Android, iPhone, iPad and Mac.
-
-### Tests
-- Windows: a lab creates a standard user and checks that the sign-in task starts Shroudly as that user, before the startup list.
-- Linux: a lab gives the permission once and turns Advanced mode on as a normal user with no password; the copy refuses any other command, a request file that is a link and a request from another user. Package tests on Ubuntu, Debian, Fedora and Arch install the permission and check that removing the package removes it.
-- macOS: the app's end-to-end test opens the window, quits Shroudly and checks that the window's process ended with it.
-- Tor: a network change starts Tor again only when it was running or starting.
-
-2.7.6's notes: [v2.7.6](https://github.com/umutxyp/Shroudly/releases/tag/v2.7.6).
-
-
-### Shroudly v2.7.6 (Stable)
-- Tag: `v2.7.6`
-- تاریخ انتشار: 2026-12-16T07:39:47Z
-- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.7.6
-- APKهای ARM64:
-  - [Shroudly-2.7.6-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.7.6/Shroudly-2.7.6-Android-arm64.apk)
-
-**یادداشت توسعه‌دهنده:**
-## Shroudly 2.7.6
-
-**A name that a network blocks by its own address now opens at another of its site's servers that answers there (issue #129: Roblox Studio on TTNet).**
-
-### Another server of the same site
-- Some networks block a site by the addresses on their censor's list. TTNet in Turkey cuts the address roblox.com itself has, and the Roblox names that share it (pulsar.roblox.com, silver.roblox.com, which Roblox Studio waits on) went nowhere: "could not be reached", even with Advanced mode on. Meanwhile www.roblox.com opened at another Roblox server, which answers for those names too.
-- Shroudly now keeps, for each site, the servers where its connections got an answer lately. When every address of a name gets nowhere (the network's own DNS included), the name is tried at one of those servers, on the same connection. The server has to be in the same network block as the name's own address: the same company's network, never another provider's. If it gets through, the name goes there for half an hour.
-- The app still checks the site's certificate against the name, so no other server can pass for the site. Only for HTTPS (port 443), and never with "Only this server" for DNS.
-- The log says so: "its addresses get nowhere here; trying another of its site's servers that answers here".
-
-Desktop, Android, iPhone, iPad, Mac and Apple TV: the engine is the same everywhere.
-
-### Tests
-- The engine: a blocked name is answered at its site's other server on its first connection, its next connection goes straight there, a name in another network is never sent there, and nothing of this happens with "Only this server".
-- Android: the new log lines.
-
-2.7.5's notes: [v2.7.5](https://github.com/umutxyp/Shroudly/releases/tag/v2.7.5).
-
-
-### Shroudly v2.7.5 (Stable)
-- Tag: `v2.7.5`
-- تاریخ انتشار: 2026-12-15T00:02:16Z
-- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.7.5
-- APKهای ARM64:
-  - [Shroudly-2.7.5-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.7.5/Shroudly-2.7.5-Android-arm64.apk)
-
-**یادداشت توسعه‌دهنده:**
-## Shroudly 2.7.5
-
-**Your own Tor bridges now on Android too (issue #133). On Windows, Microsoft account sign-in windows that games, launchers or Office open now get through Shroudly (issue #132).**
-
-### Android: Tor with your own bridges
-- Settings → the last way out (Tor) → **Your own bridges**, as on the desktop since 2.7.4. Paste bridges from bridges.torproject.org, the Telegram bot @GetBridgesBot or a friend, one per line ("Bridge " in front or not). obfs4, webtunnel, snowflake, meek and plain bridges are taken; anything else is left out, and Shroudly says how many lines it kept and left out.
-- When a site needs Tor, Tor tries your bridges first, alone. If they do not get through, the usual ways follow as before: Snowflake, then meek and obfs4, then the bridges the Tor Project gives for your country.
-- A report says only how many bridges of your own there are, never the bridges.
-
-### Windows: Microsoft account sign-in windows
-- A program that is not from the Store (a game launcher, Office and others) has Windows open its Microsoft account sign-in window. That window runs in Windows' app sandbox, which Windows keeps away from Shroudly unless it is allowed, so it only said "You'll need the Internet for this" (0x800704cf).
-- Shroudly used to leave Windows' own parts alone, including this window. Now, while the sign-in window is on screen, Shroudly asks Windows for permission once, as it does for Store apps: one permission prompt, and the "Ask for permission by itself" and "Microsoft Store apps" settings work as before. The same sign-in parts running in the background, with no window, are still left alone.
-
-### Tests
-- Desktop: the sign-in window on screen counts (both Windows sign-in parts); the same parts with no window, and Start, do not.
-- Android: the bridge lines (what is a bridge, "Bridge " and repeats taken off, plain bridges, at most 32), and Tor's settings with your own bridges alone (no transport line for plain bridges only).
-
-2.7.4's notes: [v2.7.4](https://github.com/umutxyp/Shroudly/releases/tag/v2.7.4).
 
 
 ## MahsaNG — `GFW-knocker/MahsaNG`
@@ -1233,5 +1263,12 @@ menu UI improved
 - Shroudly — `v2.7.9` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.9
 - Karing — `v1.2.29.3209` — Pre-release — https://github.com/KaringX/karing/releases/tag/v1.2.29.3209
 - Karing — `v1.2.29.3208` — Pre-release — https://github.com/KaringX/karing/releases/tag/v1.2.29.3208
+- BPB VPN — `v1.4.1` — Stable — https://github.com/bia-pain-bache/BPB-VPN/releases/tag/v1.4.1
+- PattNG — `2.4.7-P85` — Stable — https://github.com/patterniha/PattNG/releases/tag/2.4.7-P85
+- Karing — `v1.2.29.3210` — Stable — https://github.com/KaringX/karing/releases/tag/v1.2.29.3210
+- Shroudly — `v2.7.13` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.13
+- Shroudly — `v2.7.12` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.12
+- Shroudly — `v2.7.11` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.11
+- Shroudly — `v2.7.10` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.10
 
 برای ثبت آگاهی، پس از اعلام کاربر «متوجه شدم»، مورد مربوط باید از `state/pending_ack.json` حذف شود. تا پیش از آن، موارد pending در گزارش‌های بعدی تکرار می‌شوند.

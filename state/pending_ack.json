@@ -1014,5 +1014,61 @@
     "url": "https://github.com/KaringX/karing/releases/tag/v1.2.29.3208",
     "first_seen": "2026-12-22T17:05:49.273164+00:00",
     "prerelease": true
+  },
+  "bia-pain-bache/BPB-VPN@v1.4.1": {
+    "app": "BPB VPN",
+    "repo": "bia-pain-bache/BPB-VPN",
+    "tag": "v1.4.1",
+    "url": "https://github.com/bia-pain-bache/BPB-VPN/releases/tag/v1.4.1",
+    "first_seen": "2026-12-23T16:49:04.135383+00:00",
+    "prerelease": false
+  },
+  "patterniha/PattNG@2.4.7-P85": {
+    "app": "PattNG",
+    "repo": "patterniha/PattNG",
+    "tag": "2.4.7-P85",
+    "url": "https://github.com/patterniha/PattNG/releases/tag/2.4.7-P85",
+    "first_seen": "2026-12-23T16:49:04.820796+00:00",
+    "prerelease": false
+  },
+  "KaringX/karing@v1.2.29.3210": {
+    "app": "Karing",
+    "repo": "KaringX/karing",
+    "tag": "v1.2.29.3210",
+    "url": "https://github.com/KaringX/karing/releases/tag/v1.2.29.3210",
+    "first_seen": "2026-12-23T16:49:05.382908+00:00",
+    "prerelease": false
+  },
+  "umutxyp/Shroudly@v2.7.13": {
+    "app": "Shroudly",
+    "repo": "umutxyp/Shroudly",
+    "tag": "v2.7.13",
+    "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.13",
+    "first_seen": "2026-12-23T16:49:07.691914+00:00",
+    "prerelease": false
+  },
+  "umutxyp/Shroudly@v2.7.12": {
+    "app": "Shroudly",
+    "repo": "umutxyp/Shroudly",
+    "tag": "v2.7.12",
+    "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.12",
+    "first_seen": "2026-12-23T16:49:07.691931+00:00",
+    "prerelease": false
+  },
+  "umutxyp/Shroudly@v2.7.11": {
+    "app": "Shroudly",
+    "repo": "umutxyp/Shroudly",
+    "tag": "v2.7.11",
+    "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.11",
+    "first_seen": "2026-12-23T16:49:07.691934+00:00",
+    "prerelease": false
+  },
+  "umutxyp/Shroudly@v2.7.10": {
+    "app": "Shroudly",
+    "repo": "umutxyp/Shroudly",
+    "tag": "v2.7.10",
+    "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.10",
+    "first_seen": "2026-12-23T16:49:07.691936+00:00",
+    "prerelease": false
   }
 }
