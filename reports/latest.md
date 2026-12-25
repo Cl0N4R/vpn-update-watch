@@ -1,6 +1,6 @@
 # گزارش پایش نسخه‌ها
 
-آخرین بررسی (UTC): 2026-12-23T16:49:08.224363+00:00
+آخرین بررسی (UTC): 2026-12-25T16:45:29.099309+00:00
 
 > فقط داده‌های رسمی GitHub گزارش می‌شود؛ این ابزار درباره نصب یا ارتقا توصیه نمی‌کند.
 
@@ -318,6 +318,34 @@ Use Aether core v2.5.0 by @CluvexStudio
 .
 
 ## Karing — `KaringX/karing`
+### v1.2.29.3212 (Stable)
+- Tag: `v1.2.29.3212`
+- تاریخ انتشار: 2026-12-24T10:20:18Z
+- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.29.3212
+- APKهای ARM64:
+  - [karing_1.2.29.3212_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.29.3212/karing_1.2.29.3212_android_arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+1. Fixed an issue in 'Custom Auto Select' where deleted candidate terms would fail to disappear from the display (which caused errors in node filtering based on those terms) #2276
+
+iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
+
+### v1.2.29.3211 (Stable)
+- Tag: `v1.2.29.3211`
+- تاریخ انتشار: 2026-12-24T03:40:08Z
+- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.29.3211
+- APKهای ARM64:
+  - [karing_1.2.29.3211_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.29.3211/karing_1.2.29.3211_android_arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+1. Linux: Fixed an issue where Karing would fail to launch on Debian Sid #2233
+2. Linux: Merged fixes for emoji-related issues #1881 #2278
+3. Fixed an incorrect background color for the autocomplete feature in "detour" when using dark mode #2283
+4. Merged "Improve Persian translations" #2273
+
+
+iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
+
 ### v1.2.29.3210 (Stable)
 - Tag: `v1.2.29.3210`
 - تاریخ انتشار: 2026-12-23T04:20:40Z
@@ -363,35 +391,6 @@ iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/k
 
 iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
 
-### v1.2.29.3207 (Pre-release)
-- Tag: `v1.2.29.3207`
-- تاریخ انتشار: 2026-12-21T05:51:36Z
-- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.29.3207
-- APKهای ARM64:
-  - [karing_1.2.29.3207_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.29.3207/karing_1.2.29.3207_android_arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-1. Improve DNS routing rules #2257
-2. Migrate all routing rules to the 'logic' type
-3. Remove existing rules before importing new routing rules #2260
-4. Add support for new parameters in `install-config` #2258 (karing://install-config?url=https%3A%2F%2Fexample.com%2Fsub&name=Example&xhwid=true&download-mode=preferDirect&update-interval=12&reload-after-profile-update=true&test-latency-after-profile-update=true&support-x25519mlkem768=true)
-
-iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
-
-### v1.2.29.3205 (Pre-release)
-- Tag: `v1.2.29.3205`
-- تاریخ انتشار: 2026-12-18T06:01:56Z
-- صفحه رسمی: https://github.com/KaringX/karing/releases/tag/v1.2.29.3205
-- APKهای ARM64:
-  - [karing_1.2.29.3205_android_arm64-v8a.apk](https://github.com/KaringX/karing/releases/download/v1.2.29.3205/karing_1.2.29.3205_android_arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-1. PC: Added logs for tray initialization failures to facilitate troubleshooting. #2239
-2. Windows: Fixed an issue where WebDAV synchronization would fail with a 502 error when connecting to a Tailscale IP while the engine was running (#2023).
-3. Linux: Resolved an issue involving excessive lag/wait times on the sudo password prompt screen (#1662).
-
-iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/karing/id6472431552
-
 ## MLM VPN — `mlmvpn/mlmvpn_android`
 ### v1.2.49 — گروه‌های لحظه‌ای مثل تلگرام، خبر پاسخ و سنجاق، و اینترنت و باتری کمتر در گره (Stable)
 - Tag: `v1.2.49`
@@ -428,6 +427,20 @@ iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/k
 
 
 ## Exclave — `ExclaveNetwork/Exclave`
+### 0.17.86 (Stable)
+- Tag: `0.17.86`
+- تاریخ انتشار: 2026-12-23T18:03:18Z
+- صفحه رسمی: https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.86
+- APKهای ARM64:
+  - [Exclave-0.17.86-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.86/Exclave-0.17.86-arm64-v8a.apk)
+  - [Exclave-0.17.86-legacy-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.86/Exclave-0.17.86-legacy-arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+- Bug fixes.
+- X25519 and P-256 key exchanges are deprioritized in SSH (https://github.com/golang/crypto/commit/e051483b303a6d3aec9e50d50ccae8d4e4588a39).
+- Better work with subscriptions with self-signed certificate (co-authored-by [Jonnyan404](https://github.com/Jonnyan404)).
+- When ALPN is not "h3" or "http/1.1", XHTTP now uses HTTP version based on the actual negotiation result of ALPN.
+
 ### 0.17.85 (Stable)
 - Tag: `0.17.85`
 - تاریخ انتشار: 2026-12-15T07:30:28Z
@@ -485,23 +498,6 @@ Compared to 0.17.75:
 The only difference from 0.17.84 is that this version is compiled with `tlsdemote256ecc=0`.
 
 A separate version with `tlsdemote256ecc=0` enabled will no longer be provided. Upgrade to 0.17.84 and set GODEBUG `tlsdemote256ecc=0` on your own instead.
-
-### 0.17.77 (Stable)
-- Tag: `0.17.77`
-- تاریخ انتشار: 2026-12-14T15:06:02Z
-- صفحه رسمی: https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.77
-- APKهای ARM64:
-  - [Exclave-0.17.77-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.77/Exclave-0.17.77-arm64-v8a.apk)
-  - [Exclave-0.17.77-legacy-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.77/Exclave-0.17.77-legacy-arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-Compared to 0.17.75:
-
-- Fix Hysteria 2 Chrome Parrot causing connection failure if QUIC handshake encounters Hello Retry Request. See https://github.com/HyNetworks/quic-go/pull/11.
-
-The only difference from 0.17.83 is that this version is compiled with `tlsdemote256ecc=0`.
-
-A separate version with `tlsdemote256ecc=0` enabled will no longer be provided. Upgrade to 0.17.83 and set GODEBUG `tlsdemote256ecc=0` on your own instead.
 
 ## ArasClient — `ArasTey/ArasClient`
 ### ArasClient 1.9.5 (Stable)
@@ -828,154 +824,187 @@ d672acbe5fee46541d2adbb56881a81c0510639048875a3b07f8908bab01efb9  ArasClient_1.9
 
 
 ## Shroudly — `umutxyp/Shroudly`
-### Shroudly v2.7.13 (Stable)
-- Tag: `v2.7.13`
-- تاریخ انتشار: 2026-12-23T12:44:56Z
-- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.7.13
+### Shroudly v2.7.19 (Stable)
+- Tag: `v2.7.19`
+- تاریخ انتشار: 2026-12-25T15:12:25Z
+- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.7.19
 - APKهای ARM64:
-  - [Shroudly-2.7.13-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.7.13/Shroudly-2.7.13-Android-arm64.apk)
+  - [Shroudly-2.7.19-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.7.19/Shroudly-2.7.19-Android-arm64.apk)
 
 **یادداشت توسعه‌دهنده:**
-## Shroudly 2.7.13
+## Shroudly 2.7.19
 
-### Every platform
-- **Statistics is back to the page you knew.** Live download and upload speeds with their last minute drawn, the four counters (connections, sites bypassed, data, time on), ads stopped, connections by site and the people online. The day/week/month page told you less than the speeds each way did.
-- **The Protection screen sits in the middle,** larger when there is room, without the small title over the button: the round button, the state, the three numbers and the last site opened, the same on the computer, phone, tablet and TV.
-- **The same layout everywhere:** Statistics in the same order and with the same icons on Windows, macOS, Linux, Android, Android TV, iPhone, iPad, Mac and Apple TV.
+Three things seen in 2.7.18 on the day it came out, put right.
 
-### Liquid glass
-- **Real glass instead of light effects.** Cards, buttons, search, the round button and the tab bar are clear, blurred panels with a fine lit edge over a plain page, with no coloured glow behind them and no bands of light. The tab bar floats over the page; the settings tabs no longer sit in a box of another colour. Text keeps its own colours, so nothing becomes harder to read.
-- **New on Android, iPhone, iPad, Mac and Apple TV:** Settings → Accent colour → Liquid glass. On iOS, macOS and tvOS 26 it is the system's own Liquid Glass; before them a frosted glass with a light rim.
+### Mac: one icon in the Dock, and only while the window is open
+- With **Start at sign-in** on, Shroudly could stay in the Dock from the moment the Mac was turned on, and a click on it brought a second Shroudly icon beside the first. The part of it that runs all the time belongs in the menu bar only; it now starts there and is never in the Dock, not even for a moment. The window brings its one icon and takes it away when it is closed.
+- **Windows:** the window tells the taskbar the same name Shroudly's shortcuts carry, so it goes under a pinned Shroudly instead of beside it. The versions since 2.6.97 did not say it.
 
-### Tor bridges (Windows, macOS, Linux, Android, Mac App Store)
-- **Hundreds of fresh bridges, renewed every 24 hours.** Shroudly used to carry only a handful of bridges, the first ones a censor blocks. Now it keeps hundreds: the Tor Project's own, those for your country, and those a public collector gathers from bridges.torproject.org and finds reachable. They come from our server or, when it cannot be reached, straight from those sources. Each Tor start takes a few of each kind at random before the built-in ones.
-- **Settings shows how many there are of each kind and when they were renewed, with an Update button.**
+### The network beside "Protected"
+- A **"?"** could stay there for as long as Shroudly ran: at sign-in it starts before the Wi-Fi is up, and it looked only once. It looks again until there is a network, and once more when you change networks; until then nothing is written there.
+
+### The live total and the map
+- **Stats now says how many of those online the map shows.** The countries on the map add up to less than the total, because versions before 2.7.16 do not send their country, and for some it is not known. They are counted in the total and are not on the map; as people update, the two come together.
+
+### From 2.7.18, released the same day
+- The map names the countries in your language, with how many have Shroudly open in each; your dot is on your own city; Liquid glass is made anew. Android 16 and 17 phones on which the app closed as it opened are fixed. Notes: [v2.7.18](https://github.com/umutxyp/Shroudly/releases/tag/v2.7.18).
+
+New texts are in all 31 languages.
 
 
-### Shroudly v2.7.12 (Stable)
-- Tag: `v2.7.12`
-- تاریخ انتشار: 2026-12-22T22:17:42Z
-- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.7.12
+### Shroudly v2.7.18 (Stable)
+- Tag: `v2.7.18`
+- تاریخ انتشار: 2026-12-25T00:51:54Z
+- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.7.18
 - APKهای ARM64:
-  - [Shroudly-2.7.12-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.7.12/Shroudly-2.7.12-Android-arm64.apk)
+  - [Shroudly-2.7.18-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.7.18/Shroudly-2.7.18-Android-arm64.apk)
 
 **یادداشت توسعه‌دهنده:**
-## Shroudly 2.7.12
+## Shroudly 2.7.18
+
+2.7.17 was not released; its changes are all here. Everything below is on Windows, macOS, Linux, Android, iPhone, iPad, the Mac App Store app and Apple TV unless it says otherwise.
+
+### The map
+- **Countries' names in your language,** more of them as you bring the map closer.
+- **How many have Shroudly open in each country right now,** in green after the country's name and on the card of your own country: only numbers, nothing about anyone.
+- **Your dot is on your own city,** not in the middle of the country, and smaller. The server tells the app the city its own ping came from (Cloudflare's, by address); the app keeps it on the device for this dot alone, and only while no server of your own is in between.
+- **It moves to every edge and corner:** drag it with the mouse or a finger, zoom with the wheel, two fingers or the + and − keys; a double click or tap puts it back. This is new on Android, iPhone and iPad.
+- **The heat stays inside each country's borders** and no longer covers its neighbours. Those whose city is not known tint their whole country instead of a point in the middle of it; countries too small for the map to draw, such as Bahrain, Singapore and Malta, have their glow, name and number too.
+
+### Liquid glass, made anew
+- The map lies under every page, and the menu, the cards, the site list and the buttons are whole panes of glass over it, on every page and in every window size. Nothing is cut at the bottom of the menu any more.
+- **Nothing to read or press lies straight on the map:** lists, switches and forms are on cards on every page, and the map behind them is faint.
+- On iPhone, iPad, Mac and Apple TV it is the system's own Liquid Glass; on Android 12 and later a real blur of the map behind.
+
+### The menus
+- The page you are on has its icon in the accent colour, without a box behind it.
+
+### Android
+- **Tablets get the wide layout:** the menu at the side, the map in the middle and, where the screen is wide enough, the site list beside it.
+- The card at the bottom of the Protection screen sits at the bottom of the screen, so the map and your place on it are free in the middle.
+- **The app closed as soon as it was opened on phones with the newest Android 16 and Android 17** (#165; seen on a Xiaomi 15T Pro). It asked the system something before its window was ready, which those versions no longer allow. Thanks to @yldz14 for the full error text.
+- **If the app ever closes by itself as it opens**, its next start shows what happened, with *Share logs*, instead of closing again. The last crash is part of *Share logs* from now on. Nothing is sent by itself.
+- **Small phones:** Start and Stop are always in sight, also with a message above them, and a page longer than the screen scrolls instead of moving the map.
+- **Persian, Arabic, Hebrew, Urdu and the other languages read from the right:** the country, the network and the time on the home card and the names in the app lists are where they belong. Sentences that begin with "Shroudly" read in the right order (Android, iPhone, iPad, Mac and Apple TV).
+- **Foldables, split screen and windows you resize** get the layout for their new size at once, and the app stays on the page it was on, also when you turn the phone.
+- **Liquid glass** switched on or off in Settings changes every page right away.
+- The last link on the Follow page was there but not to be seen.
+
+### iPad and the Mac App Store app
+- **The same wide layout as on the computer:** the menu at the side, the map in the middle, and the site list where there is room for it.
+- What you typed in a report or in Settings is still there after a look at another page, and the graphs under Stats go on meanwhile.
 
 ### Windows, macOS and Linux
-- **Sites opened counts every blocked site again.** The number only went up when Shroudly learned a new way past a block, so a site it already knew from an earlier visit (most of them) was never counted and the screen could say 0 for hours. Now every blocked site that opens through a technique, Tor or your own server is counted once while protection runs, and the last one is shown with its technique.
-- **Protection:** under the state, three boxes that move: sites opened, how long it has been on, and the data it carried.
-- **Statistics:** the daily bars and the total now count all the traffic that went through Shroudly, so they grow on a network that blocks little. The names of sites that were not blocked are not kept; only one number a day is. The most opened sites list stays as it was: the blocked sites, with their technique.
-- **The menu at the bottom shows icons only.** The name of each tab appears when you hover over it, and screen readers still say it.
+- **Windows, in Azerbaijani, Belarusian, Burmese, Kazakh, Kurdish, Kyrgyz, Pashto, Tajik, Turkmen and Uzbek:** country names, times and numbers are in the language too. Windows' browser engine has none of them and wrote "Germany" and "-2 min".
+- **A proxy that closes the connection without a word** no longer leaves Shroudly's own requests (updates among them) waiting forever; they fail at once with a message.
+- **A request that is redirected to another host** no longer carries the first host's name or the old body's headers.
+- **App mode:** when turning it on fails halfway, the settings already written are taken back. Settings that another tool cleared while Shroudly is on are put back, but never over another program's proxy.
+- **Changing the data folder** restarts Shroudly with the options it was started with, after a clean shutdown.
+- **Games and apps mode uses less memory** when many connections are open: the trusted certificates are read once, not again for every connection.
 
-### Android, iPhone, iPad and Mac App Store: every screen redesigned, the same as on the computer
-- **Protection:** one round button with the power sign and On / Off starts and stops protection (on the Mac too: click it). Under it are the state in large type, the same three boxes (sites opened, time on, data) and the last site opened, with its technique. The network you are on (Wi-Fi, mobile data or wired) is shown on top.
-- **Statistics:** today, 7 days or 30 days, with the traffic, how many sites were opened, how many opened on the first try, a bar for each day and the most opened sites with their technique. Everything is kept on your device for 30 days and never sent anywhere. The Connections list and the people online now stay below.
-- **Logs:** a search box, All / Warnings / Opened, and every line as a short card, newest first.
-- **Settings:** a large title and tabs underlined like the desktop's.
+### Fixed after a review of the whole code
+thecloudyy read through Shroudly and reported 25 things in #177; each one was checked, and what held was fixed with a test of its own. Those you may have met:
+- **"Count me in the live total"** holds the moment you switch it, on or off. If protection ends by itself, nothing more is sent, and Stop leaves the count before protection goes off.
+- **The X in Shroudly's own title bar** does what the system's does: with "Keep running in the tray" on, Shroudly stays.
+- **Windows:** start at sign-in, once turned off in Task Manager, can be turned on again from Shroudly. 32-bit Windows is offered the 32-bit installer.
+- **Your own server:** a Shadowsocks server with an IPv6 address carries UDP too, and an HTTP proxy with a very long user name and password works.
+- **DNS servers given by an IPv6 address** work over HTTP/2.
+- **Linux:** a Flatpak program that has a proxy of its own keeps it, and Shroudly's goes away after a crash too. Large packets of networks with jumbo frames get through.
+- **"Reset all settings"** resets the newer settings as well.
+- Tor's download says what went wrong when the disk is full, instead of hanging.
+
+### From 2.7.16
+- The window opens wide, and the map shows where Shroudly is open right now as a heat map by country and city. Notes: [v2.7.16](https://github.com/umutxyp/Shroudly/releases/tag/v2.7.16).
+
+New texts are in all 31 languages.
 
 
-### Shroudly v2.7.11 (Stable)
-- Tag: `v2.7.11`
-- تاریخ انتشار: 2026-12-22T19:45:39Z
-- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.7.11
+### Shroudly v2.7.16 (Stable)
+- Tag: `v2.7.16`
+- تاریخ انتشار: 2026-12-24T20:39:25Z
+- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.7.16
 - APKهای ARM64:
-  - [Shroudly-2.7.11-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.7.11/Shroudly-2.7.11-Android-arm64.apk)
+  - [Shroudly-2.7.16-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.7.16/Shroudly-2.7.16-Android-arm64.apk)
 
 **یادداشت توسعه‌دهنده:**
-## Shroudly 2.7.11
+## Shroudly 2.7.16
 
-**Every desktop screen redesigned: Protection, Statistics, Settings, Logs and a new welcome screen.**
+### Windows, macOS and Linux
+- **The window opens wide:** the site list on the left, the map in the middle, the menu on the right. In 2.7.15 the window could not be made wider than 720 pixels, and this layout is drawn from 980, so nobody could see it. It now opens wide on every screen with room for it, can be made as large as you like, and opens next time at the size you left it.
+- **The map shows where Shroudly is open right now,** as a heat map by country and city. It refreshes by itself every 15 seconds while protection is on and the window is open.
+- **The map moves:** drag it, zoom with the wheel, two fingers or the + and − keys; a double click puts it back.
+- **"Location not known yet" fixed:** your country was looked up once, and a failed try was never repeated. It is now tried again, also after sleep and on a new network, remembered, and shown while protection is off.
+- **Windows: the network settings of a running Shroudly are recognised correctly.** The check for "is the copy that set the proxy still running" looked for the wrong program name.
+- **A download that is redirected to an invalid address** now fails with a message instead of an uncaught error (Roblox installer).
 
-### Protection
-- One round button starts and stops protection. Under it: the state in large type, how many sites were opened and for how long, the modes at work (Games and apps, Advanced mode, Discord app) and the last blocked site opened, with the technique and the time it took.
-- On top: the network you are on (Wi-Fi, wired or mobile data) and its country.
+### Android
+- **The heat map of where Shroudly is open right now,** on the Protection screen.
+- **The Direct icon on the Routes page** is drawn on Android 9 too.
 
-### Statistics
-- Today, 7 days or 30 days: the traffic Shroudly opened past a block, how many sites, how many opened on the first try, a bar for each day and the most opened sites with their technique. Kept on your computer for 30 days, never sent anywhere.
-- The Connections list (block a site, send a site through Tor, ads stopped) stays below.
+### What the map knows about you
+The live count sends a random id, made fresh each time protection starts, and from this version the two-letter code of your country. The server adds the approximate city Cloudflare reports for the connection. Country and city are held only in memory while you are counted, never written to disk, and no history is kept. The map shows only numbers, and a city only when at least three apps are open there. *Count me in the live total* in Settings turns all of it off. The [privacy policy](https://codeshare.me/projects/shroudly/privacy) says it in full.
 
-### Settings and Logs
-- Settings: a large title, tabs underlined, and the settings in grouped cards. The first tab starts with what most people look for: starting with the computer, the theme, the language, updates and the version.
-- Logs: newest first, each line with a title and its details, a search box and All / Warnings / Opened. "Send a report" is there when Shroudly itself went wrong.
-
-### Welcome screen
-- The first start shows what Shroudly does, the network it found and one button that starts protection, then the short tour.
-
-### Smaller things
-- The Inter typeface ships with the app, so text looks the same on Windows, macOS and Linux.
-- The "opened after N tries" log lines from newer engines are translated again.
-
-Android, iPhone, iPad and Mac App Store: the same design follows in the next version.
+New texts are in all 31 languages.
 
 
-### Shroudly v2.7.10 (Stable)
-- Tag: `v2.7.10`
-- تاریخ انتشار: 2026-12-22T17:23:35Z
-- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.7.10
+### Shroudly v2.7.15 (Stable)
+- Tag: `v2.7.15`
+- تاریخ انتشار: 2026-12-24T18:53:31Z
+- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.7.15
 - APKهای ARM64:
-  - [Shroudly-2.7.10-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.7.10/Shroudly-2.7.10-Android-arm64.apk)
+  - [Shroudly-2.7.15-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.7.15/Shroudly-2.7.15-Android-arm64.apk)
 
 **یادداشت توسعه‌دهنده:**
-## Shroudly 2.7.10
+## Shroudly 2.7.15
 
-**A new look on every platform, with a light theme that follows your system. On Linux, a missing system library no longer closes Shroudly without a word.**
+### Windows, macOS and Linux
+- **A new Protection screen, built around a map.** Your country is lit on a world map. How things stand is on top: how long protection has run, the sites opened, the address sites see, the technique, the data and the download and upload speed. At the bottom a card says where sites open from, with one Start / Stop button. When the sites go out through your own server, the map draws the way to that server's country and the card shows its address.
+- **In a wide window, the sites opened since protection started are listed beside the map,** the newest first, each with the way it took (not blocked, a technique and its name, your own server, Tor) and how many connections it had.
+- **A new Routes page.** It shows the ways a site can take in the order Shroudly really tries them: the direct techniques first, then Tor as the last way out (only if you allow it); with your own server, every site goes through it. Below, every site with the way it took and when it was last opened. A site can be sent through Tor from here, or back to the usual way.
+- **Quick switches beside the menu** for ad blocking, games and apps, Advanced mode and the Discord app (each only where this computer has it); in a narrow window they sit on the Protection screen. They do what their switch in Settings does.
+- **The title bar shows the logo you picked,** the Settings tabs have icons, and the colours are the same as on the phone and the Mac.
+- **"Start Advanced mode with Shroudly" now also works when protection was left off:** Advanced mode comes on with your first Start of the session, so it no longer has to be turned on by hand each time (#171).
 
-### A new look (Windows, macOS, Linux, Android, iPhone, iPad, Mac App Store, Apple TV)
-- One design everywhere: calmer colours on a deep navy background, cards with softer corners, one accent colour. The desktop window gets the floating tab bar the phones already had.
-- A light theme. Shroudly follows the system's light or dark look by default; Settings → Appearance → Theme picks System, Light or Dark. Every accent colour has a light version with readable text on it. Android TV stays dark, as TVs are watched in the dark.
-- On the desktop, a click on the circle in the middle starts and stops protection, as a tap does on the phones. The button under it stays, for the keyboard and screen readers.
+### Android
+- **The same Protection screen with the map,** the status on top, and the card with Start / Stop at the bottom. The home country is taken from the phone's network, then its SIM, then its region; with your own server, the way to its country is drawn, as on the computer.
+- **Five tabs, as on the computer:** Protection, Routes, Statistics, Logs and Settings. About and Follow open from Settings.
+- **The Routes page** (the ways in their real order, and the way each site took); with Tor in the app, a site can be sent through Tor from here.
+- **Quick switches on the Protection screen** for ad blocking and for Tor as the last way out.
 
-### Linux: missing system libraries
-- When a library Shroudly needs is missing (WebKitGTK on Arch and CachyOS, for one), Shroudly now says which, offers to install it with the system's package manager (apt, dnf, zypper or pacman, asking for the password) and then starts. Before, it closed with only a line in a terminal.
-- A system older than the download supports is told so, with the way to the download that runs on it.
-- Without a tray library (libayatana-appindicator), Shroudly starts without a tray icon instead of closing.
+### iPhone, iPad, Mac and Apple TV
+- **The same Protection screen with the map;** with your own server, the way to its country is drawn, as on the computer.
+- **Five tabs on iPhone and iPad** (About and Follow are in Settings); Routes is in the Mac's sidebar and on Apple TV.
+- **The Routes page;** on the Mac a site can be sent through Tor from here.
+- **Quick switches on the Protection screen:** ad blocking on iPhone, iPad and Mac, and Tor as the last way out on the Mac.
 
-### Roblox (Windows)
-- When Roblox cannot load its settings because they name a test channel that no longer exists, Shroudly now puts the normal channel back by itself (#154, thanks to @thecloudyy).
-
-### Smaller things
-- Linux: the "Games and apps mode could not be turned on" line no longer shows when none of the Flatpak programs it covers is installed.
-- Translations read more naturally in several languages (Turkish, Azerbaijani, Persian, German, Spanish, Portuguese, French, Russian, Urdu). Turkish, Azerbaijani and Persian now address you the same way on every screen.
-
-Desktop (Windows, macOS, Linux), Android, and the App Store apps.
-
-2.7.9's notes: [v2.7.9](https://github.com/umutxyp/Shroudly/releases/tag/v2.7.9).
+New texts are in all 31 languages.
 
 
-### Shroudly v2.7.9 (Stable)
-- Tag: `v2.7.9`
-- تاریخ انتشار: 2026-12-21T18:48:58Z
-- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.7.9
+### Shroudly v2.7.14 (Stable)
+- Tag: `v2.7.14`
+- تاریخ انتشار: 2026-12-23T17:12:07Z
+- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.7.14
 - APKهای ARM64:
-  - [Shroudly-2.7.9-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.7.9/Shroudly-2.7.9-Android-arm64.apk)
+  - [Shroudly-2.7.14-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.7.14/Shroudly-2.7.14-Android-arm64.apk)
 
 **یادداشت توسعه‌دهنده:**
-## Shroudly 2.7.9
+## Shroudly 2.7.14
 
-**The Mac download from our site and GitHub is now signed and notarized by Apple. Sites that wait for Tor now reach it once it is ready again after a network change. With Advanced mode on, Roblox is left alone.**
+### Windows, macOS and Linux
+- **Liquid glass stays glass when you change tabs.** Each screen used to fade in, and while it faded the glass had nothing behind it to blur, so for a moment every panel looked like the plain look and then turned back into glass. In the glass look a screen now comes in at once.
+- **Settings: the row under the pointer lights up all the way to the card's edges.** A highlighted first or last row left an empty band between it and the card's rounded border.
+- **Settings: no more flickering band behind the tabs.** The tabs had a blurred ground of their own all the time, a band of another shade that flickered while a screen came in (and in the glass look smeared the cards under it). They now get a ground, in the page's own colour, only while the page scrolls under them.
+- **Unofficial Discord apps are noticed (#166).** With Discord app mode on, a Discord name looked up around Shroudly was left to that mode, which covers only the official Discord. A client of its own such as RustCord, whose sign-in the network cut, was never noticed. Now that is so only while the official Discord runs (or ran in the last 10 minutes); otherwise Shroudly offers Advanced mode for it, as for any program that goes around it. The same for Roblox.
 
-### Mac: signed and notarized by Apple
-- The macOS download from the site and GitHub is signed with Shroudly's Developer ID, with the hardened runtime, and notarized by Apple (the ticket is stapled). macOS opens it without the "cannot be checked" warning, and the in-app update keeps it that way.
+### Android, iPhone, iPad and Mac App Store
+- **A crash that could close Shroudly while protection was on is fixed (#165).** It came from inside the tunnel that carries the phone's traffic to Shroudly (hev-socks5-tunnel), whose TCP layer could free the same memory twice while it cleaned up a closed connection. The tunnel is now its newest release (2.18.0 → 2.21.0), with that layer rewritten to use plain memory allocation, and it also uses less memory per idle connection.
 
-### Tor after a network change (Windows, macOS, Linux, Android, Mac App Store)
-- When Tor started again over a new network (or switched to another of its ways in), the connections that were waiting on it ended. Shroudly took that as "Tor does not reach this site" and sent those sites the usual, blocked way for 10 minutes. So when Tor was ready a moment later, nothing went to it. A report from China: TikTok did not load "even with Tor connected".
-- Now only Tor saying that a site cannot be reached, or no answer in its time while it is carrying other sites, counts against a site. A Tor that went away, or one still starting, does not.
-
-### Roblox and Advanced mode (Windows)
-- With Advanced mode on, a Roblox program that ignores the proxy is carried by Advanced mode anyway. Shroudly no longer restarts it or says that it "went around Shroudly" every 45 seconds (#149).
-- When a Roblox program has to be left running (it could not be stopped, or not checked right before), Shroudly now asks for Advanced mode, which carries it as it is. A "no" you gave before is still respected.
-
-### Support
-- Support is through PayPal only. The bank-transfer details were removed from the app, the README and the website.
-
-Desktop (Windows, macOS, Linux) and Android; the Mac App Store app gets the Tor fix.
-
-### Tests
-- The Snowflake test says what the broker saw when no answer came.
-- New tests: a Tor that goes away under a request is not counted as a miss; the Roblox watch leaves programs alone under Advanced mode and asks for it when it cannot stop one.
-
-2.7.8's notes: [v2.7.8](https://github.com/umutxyp/Shroudly/releases/tag/v2.7.8).
+### Also new today (2.7.11 – 2.7.13)
+- **Every screen redesigned,** with a new welcome screen; the Protection screen sits in the middle, larger, the same on every device; the menu shows icons only.
+- **Statistics is back to the old page:** live download and upload speeds, the four counters, connections by site and the people online.
+- **Hundreds of fresh Tor bridges, renewed every 24 hours** (Windows, macOS, Linux, Android, Mac App Store); Settings shows how many and can update them by hand.
+- **Liquid glass is real glass:** clear, blurred cards, buttons and tab bar with a fine lit edge. New on Android, iPhone, iPad, Mac and Apple TV: Settings → Accent colour → Liquid glass.
+- **Sites opened counts every blocked site Shroudly opens,** also the ones it already knew (it could stay at 0).
 
 
 ## MahsaNG — `GFW-knocker/MahsaNG`
@@ -1270,5 +1299,13 @@ menu UI improved
 - Shroudly — `v2.7.12` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.12
 - Shroudly — `v2.7.11` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.11
 - Shroudly — `v2.7.10` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.10
+- Karing — `v1.2.29.3212` — Stable — https://github.com/KaringX/karing/releases/tag/v1.2.29.3212
+- Karing — `v1.2.29.3211` — Stable — https://github.com/KaringX/karing/releases/tag/v1.2.29.3211
+- Exclave — `0.17.86` — Stable — https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.86
+- Shroudly — `v2.7.19` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.19
+- Shroudly — `v2.7.18` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.18
+- Shroudly — `v2.7.16` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.16
+- Shroudly — `v2.7.15` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.15
+- Shroudly — `v2.7.14` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.14
 
 برای ثبت آگاهی، پس از اعلام کاربر «متوجه شدم»، مورد مربوط باید از `state/pending_ack.json` حذف شود. تا پیش از آن، موارد pending در گزارش‌های بعدی تکرار می‌شوند.

@@ -1070,5 +1070,69 @@
     "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.10",
     "first_seen": "2026-12-23T16:49:07.691936+00:00",
     "prerelease": false
+  },
+  "KaringX/karing@v1.2.29.3212": {
+    "app": "Karing",
+    "repo": "KaringX/karing",
+    "tag": "v1.2.29.3212",
+    "url": "https://github.com/KaringX/karing/releases/tag/v1.2.29.3212",
+    "first_seen": "2026-12-25T16:45:26.983145+00:00",
+    "prerelease": false
+  },
+  "KaringX/karing@v1.2.29.3211": {
+    "app": "Karing",
+    "repo": "KaringX/karing",
+    "tag": "v1.2.29.3211",
+    "url": "https://github.com/KaringX/karing/releases/tag/v1.2.29.3211",
+    "first_seen": "2026-12-25T16:45:26.983164+00:00",
+    "prerelease": false
+  },
+  "ExclaveNetwork/Exclave@0.17.86": {
+    "app": "Exclave",
+    "repo": "ExclaveNetwork/Exclave",
+    "tag": "0.17.86",
+    "url": "https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.86",
+    "first_seen": "2026-12-25T16:45:27.638138+00:00",
+    "prerelease": false
+  },
+  "umutxyp/Shroudly@v2.7.19": {
+    "app": "Shroudly",
+    "repo": "umutxyp/Shroudly",
+    "tag": "v2.7.19",
+    "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.19",
+    "first_seen": "2026-12-25T16:45:28.728196+00:00",
+    "prerelease": false
+  },
+  "umutxyp/Shroudly@v2.7.18": {
+    "app": "Shroudly",
+    "repo": "umutxyp/Shroudly",
+    "tag": "v2.7.18",
+    "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.18",
+    "first_seen": "2026-12-25T16:45:28.728211+00:00",
+    "prerelease": false
+  },
+  "umutxyp/Shroudly@v2.7.16": {
+    "app": "Shroudly",
+    "repo": "umutxyp/Shroudly",
+    "tag": "v2.7.16",
+    "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.16",
+    "first_seen": "2026-12-25T16:45:28.728214+00:00",
+    "prerelease": false
+  },
+  "umutxyp/Shroudly@v2.7.15": {
+    "app": "Shroudly",
+    "repo": "umutxyp/Shroudly",
+    "tag": "v2.7.15",
+    "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.15",
+    "first_seen": "2026-12-25T16:45:28.728217+00:00",
+    "prerelease": false
+  },
+  "umutxyp/Shroudly@v2.7.14": {
+    "app": "Shroudly",
+    "repo": "umutxyp/Shroudly",
+    "tag": "v2.7.14",
+    "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.14",
+    "first_seen": "2026-12-25T16:45:28.728219+00:00",
+    "prerelease": false
   }
 }
