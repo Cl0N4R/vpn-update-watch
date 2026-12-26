@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-25T16:45:29.099309+00:00",
+  "checked_at_utc": "2026-12-26T15:49:59.027577+00:00",
   "device": {
     "android_version": 13,
     "architecture": "arm64-v8a",
@@ -544,6 +544,133 @@
       "installed_version": "2.3.12-P66",
       "error": null,
       "releases": [
+        {
+          "tag": "2.4.9-P86",
+          "title": "PattNG v2.4.9-P86",
+          "published_at": "2026-12-25T22:49:44Z",
+          "prerelease": false,
+          "url": "https://github.com/patterniha/PattNG/releases/tag/2.4.9-P86",
+          "notes": ".",
+          "arm64_apks": [
+            {
+              "name": "PattNG_2.4.9-P86_arm64-v8a.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.9-P86/PattNG_2.4.9-P86_arm64-v8a.apk",
+              "size": 85000339
+            },
+            {
+              "name": "PattNG_fdroid_2.4.9-P86_arm64-v8a.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.9-P86/PattNG_fdroid_2.4.9-P86_arm64-v8a.apk",
+              "size": 85000447
+            }
+          ],
+          "assets": [
+            {
+              "name": "PattNG-public-key.asc",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.9-P86/PattNG-public-key.asc",
+              "size": 1688
+            },
+            {
+              "name": "PattNG_2.4.9-P86_arm64-v8a.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.9-P86/PattNG_2.4.9-P86_arm64-v8a.apk",
+              "size": 85000339
+            },
+            {
+              "name": "PattNG_2.4.9-P86_arm64-v8a.apk.sig",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.9-P86/PattNG_2.4.9-P86_arm64-v8a.apk.sig",
+              "size": 566
+            },
+            {
+              "name": "PattNG_2.4.9-P86_armeabi-v7a.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.9-P86/PattNG_2.4.9-P86_armeabi-v7a.apk",
+              "size": 85412051
+            },
+            {
+              "name": "PattNG_2.4.9-P86_armeabi-v7a.apk.sig",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.9-P86/PattNG_2.4.9-P86_armeabi-v7a.apk.sig",
+              "size": 566
+            },
+            {
+              "name": "PattNG_2.4.9-P86_universal.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.9-P86/PattNG_2.4.9-P86_universal.apk",
+              "size": 172121155
+            },
+            {
+              "name": "PattNG_2.4.9-P86_universal.apk.sig",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.9-P86/PattNG_2.4.9-P86_universal.apk.sig",
+              "size": 566
+            },
+            {
+              "name": "PattNG_2.4.9-P86_x86.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.9-P86/PattNG_2.4.9-P86_x86.apk",
+              "size": 64509566
+            },
+            {
+              "name": "PattNG_2.4.9-P86_x86.apk.sig",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.9-P86/PattNG_2.4.9-P86_x86.apk.sig",
+              "size": 566
+            },
+            {
+              "name": "PattNG_2.4.9-P86_x86_64.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.9-P86/PattNG_2.4.9-P86_x86_64.apk",
+              "size": 88509193
+            },
+            {
+              "name": "PattNG_2.4.9-P86_x86_64.apk.sig",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.9-P86/PattNG_2.4.9-P86_x86_64.apk.sig",
+              "size": 566
+            },
+            {
+              "name": "PattNG_fdroid_2.4.9-P86_arm64-v8a.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.9-P86/PattNG_fdroid_2.4.9-P86_arm64-v8a.apk",
+              "size": 85000447
+            },
+            {
+              "name": "PattNG_fdroid_2.4.9-P86_arm64-v8a.apk.sig",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.9-P86/PattNG_fdroid_2.4.9-P86_arm64-v8a.apk.sig",
+              "size": 566
+            },
+            {
+              "name": "PattNG_fdroid_2.4.9-P86_armeabi-v7a.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.9-P86/PattNG_fdroid_2.4.9-P86_armeabi-v7a.apk",
+              "size": 85412159
+            },
+            {
+              "name": "PattNG_fdroid_2.4.9-P86_armeabi-v7a.apk.sig",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.9-P86/PattNG_fdroid_2.4.9-P86_armeabi-v7a.apk.sig",
+              "size": 566
+            },
+            {
+              "name": "PattNG_fdroid_2.4.9-P86_universal.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.9-P86/PattNG_fdroid_2.4.9-P86_universal.apk",
+              "size": 172121263
+            },
+            {
+              "name": "PattNG_fdroid_2.4.9-P86_universal.apk.sig",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.9-P86/PattNG_fdroid_2.4.9-P86_universal.apk.sig",
+              "size": 566
+            },
+            {
+              "name": "PattNG_fdroid_2.4.9-P86_x86.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.9-P86/PattNG_fdroid_2.4.9-P86_x86.apk",
+              "size": 64509674
+            },
+            {
+              "name": "PattNG_fdroid_2.4.9-P86_x86.apk.sig",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.9-P86/PattNG_fdroid_2.4.9-P86_x86.apk.sig",
+              "size": 566
+            },
+            {
+              "name": "PattNG_fdroid_2.4.9-P86_x86_64.apk",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.9-P86/PattNG_fdroid_2.4.9-P86_x86_64.apk",
+              "size": 88509301
+            },
+            {
+              "name": "PattNG_fdroid_2.4.9-P86_x86_64.apk.sig",
+              "url": "https://github.com/patterniha/PattNG/releases/download/2.4.9-P86/PattNG_fdroid_2.4.9-P86_x86_64.apk.sig",
+              "size": 566
+            }
+          ]
+        },
         {
           "tag": "2.4.7-P85",
           "title": "PattNG v2.4.7-P85",
@@ -2953,133 +3080,6 @@
             {
               "name": "PattNG_fdroid_2.3.12-P67_x86_64.apk.sig",
               "url": "https://github.com/patterniha/PattNG/releases/download/2.3.12-P67/PattNG_fdroid_2.3.12-P67_x86_64.apk.sig",
-              "size": 566
-            }
-          ]
-        },
-        {
-          "tag": "2.3.12-P66",
-          "title": "PattNG v2.3.12-P66",
-          "published_at": "2026-10-19T12:00:26Z",
-          "prerelease": false,
-          "url": "https://github.com/patterniha/PattNG/releases/tag/2.3.12-P66",
-          "notes": "Use Xray Tun by default",
-          "arm64_apks": [
-            {
-              "name": "PattNG_2.3.12-P66_arm64-v8a.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.12-P66/PattNG_2.3.12-P66_arm64-v8a.apk",
-              "size": 76029099
-            },
-            {
-              "name": "PattNG_fdroid_2.3.12-P66_arm64-v8a.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.12-P66/PattNG_fdroid_2.3.12-P66_arm64-v8a.apk",
-              "size": 76028463
-            }
-          ],
-          "assets": [
-            {
-              "name": "PattNG-public-key.asc",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.12-P66/PattNG-public-key.asc",
-              "size": 1688
-            },
-            {
-              "name": "PattNG_2.3.12-P66_arm64-v8a.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.12-P66/PattNG_2.3.12-P66_arm64-v8a.apk",
-              "size": 76029099
-            },
-            {
-              "name": "PattNG_2.3.12-P66_arm64-v8a.apk.sig",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.12-P66/PattNG_2.3.12-P66_arm64-v8a.apk.sig",
-              "size": 566
-            },
-            {
-              "name": "PattNG_2.3.12-P66_armeabi-v7a.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.12-P66/PattNG_2.3.12-P66_armeabi-v7a.apk",
-              "size": 76600083
-            },
-            {
-              "name": "PattNG_2.3.12-P66_armeabi-v7a.apk.sig",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.12-P66/PattNG_2.3.12-P66_armeabi-v7a.apk.sig",
-              "size": 566
-            },
-            {
-              "name": "PattNG_2.3.12-P66_universal.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.12-P66/PattNG_2.3.12-P66_universal.apk",
-              "size": 160945779
-            },
-            {
-              "name": "PattNG_2.3.12-P66_universal.apk.sig",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.12-P66/PattNG_2.3.12-P66_universal.apk.sig",
-              "size": 566
-            },
-            {
-              "name": "PattNG_2.3.12-P66_x86.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.12-P66/PattNG_2.3.12-P66_x86.apk",
-              "size": 55740962
-            },
-            {
-              "name": "PattNG_2.3.12-P66_x86.apk.sig",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.12-P66/PattNG_2.3.12-P66_x86.apk.sig",
-              "size": 566
-            },
-            {
-              "name": "PattNG_2.3.12-P66_x86_64.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.12-P66/PattNG_2.3.12-P66_x86_64.apk",
-              "size": 79549401
-            },
-            {
-              "name": "PattNG_2.3.12-P66_x86_64.apk.sig",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.12-P66/PattNG_2.3.12-P66_x86_64.apk.sig",
-              "size": 566
-            },
-            {
-              "name": "PattNG_fdroid_2.3.12-P66_arm64-v8a.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.12-P66/PattNG_fdroid_2.3.12-P66_arm64-v8a.apk",
-              "size": 76028463
-            },
-            {
-              "name": "PattNG_fdroid_2.3.12-P66_arm64-v8a.apk.sig",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.12-P66/PattNG_fdroid_2.3.12-P66_arm64-v8a.apk.sig",
-              "size": 566
-            },
-            {
-              "name": "PattNG_fdroid_2.3.12-P66_armeabi-v7a.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.12-P66/PattNG_fdroid_2.3.12-P66_armeabi-v7a.apk",
-              "size": 76599447
-            },
-            {
-              "name": "PattNG_fdroid_2.3.12-P66_armeabi-v7a.apk.sig",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.12-P66/PattNG_fdroid_2.3.12-P66_armeabi-v7a.apk.sig",
-              "size": 566
-            },
-            {
-              "name": "PattNG_fdroid_2.3.12-P66_universal.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.12-P66/PattNG_fdroid_2.3.12-P66_universal.apk",
-              "size": 160945143
-            },
-            {
-              "name": "PattNG_fdroid_2.3.12-P66_universal.apk.sig",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.12-P66/PattNG_fdroid_2.3.12-P66_universal.apk.sig",
-              "size": 566
-            },
-            {
-              "name": "PattNG_fdroid_2.3.12-P66_x86.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.12-P66/PattNG_fdroid_2.3.12-P66_x86.apk",
-              "size": 55740326
-            },
-            {
-              "name": "PattNG_fdroid_2.3.12-P66_x86.apk.sig",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.12-P66/PattNG_fdroid_2.3.12-P66_x86.apk.sig",
-              "size": 566
-            },
-            {
-              "name": "PattNG_fdroid_2.3.12-P66_x86_64.apk",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.12-P66/PattNG_fdroid_2.3.12-P66_x86_64.apk",
-              "size": 79548765
-            },
-            {
-              "name": "PattNG_fdroid_2.3.12-P66_x86_64.apk.sig",
-              "url": "https://github.com/patterniha/PattNG/releases/download/2.3.12-P66/PattNG_fdroid_2.3.12-P66_x86_64.apk.sig",
               "size": 566
             }
           ]
@@ -5729,6 +5729,63 @@
       "error": null,
       "releases": [
         {
+          "tag": "v1.9.6",
+          "title": "ArasClient 1.9.6",
+          "published_at": "2026-12-25T20:26:34Z",
+          "prerelease": false,
+          "url": "https://github.com/ArasTey/ArasClient/releases/tag/v1.9.6",
+          "notes": "# ArasClient 1.9.6\n\nThese APKs were compiled and signed by this workflow run, from the\npinned sources — not copied off a developer machine. Take the file\nthat matches your phone; the universal build installs anywhere and is\nthe largest.\n\n## What changed\n\nSince `v1.9.5`:\n\n\nPorted PattNG 2.4.7-P84 and 2.4.7-P85, refreshed the bundled cores, and rebuilt the app's look around a liquid-glass theme with custom and wallpaper-derived colours.\n\n### New\n- Glass theme: the app now has two rendering modes, Normal (the familiar Material surfaces) and Glass (liquid-glass panes built from NullUI's material presets, with AGSL runtime shaders on Android 13+ and solid-body fallbacks on older devices). Glass styles the top and bottom bars, group rail, server cards, editors, settings rows, dialogs, menus, sheets, snackbars and connect button, and adds press-scale feedback and spring selection transitions\n- Theme chooser rebuilt around a mode and an appearance: each mode offers Dark, Light, Dynamic Dark, Dynamic Light and Custom. Dynamic follows Material You on Android 12+ and, on Android 7–11, derives a readable scheme from the wallpaper's palette (kept current when the wallpaper changes); Custom lets you pick the primary and background colours with HSV sliders, hex input or Reset, and the rest of the palette is derived to keep text and controls readable. All appearances work in both Normal and Glass modes, and existing theme choices migrate automatically\n- The Theme screen now previews every mode, appearance, custom colour and column layout live instead of showing fixed captures\n- Settings > Ping: when Fast Ping is selected, “Fetch location after fast ping” (on by default) follows a successful fast delay measurement with the usual exit-country and IP lookup and keeps the fast delay\n- Hysteria2 Gecko support: pick the Gecko obfuscation type and its optional minimum and maximum packet sizes in the profile editor; `hysteria2://` links carry them both ways\n- Aether's TLS fingerprints now include shuffled-extension variants (`chrome-shuffle`, `chrome-120-shuffle`, `firefox-shuffle`, `semi-python-shuffle`, `go-shuffle`) in the fingerprint picker and shared links. Plain fingerprints keep BoringSSL's one extension order with the server name first, and the Chrome fingerprint no longer requests server padding\n\n### Improved\n- Aether's MASQUE default SNI is now `chatgpt.com` instead of `www.cloudflare.com`, in the editor hints and in the default note\n- TV and unified screens pick up PattNG's TV batches: focus rings on shared controls, Logcat's Update action, scanner image picking and camera fallback without a camera, and focusable About/Translators/Backup rows\n- Server cards in the two-column layout keep their protocol chip on one line: the chip text, padding and corner shrink together when space is tight and ellipsize only at the minimum scale\n- Long menu tile labels can wrap to two lines instead of being cut off in Glass mode\n\n### Fixed\n- Importing a link, QR code or shared text no longer replaces the default group's profiles, and a blank subscription ID is handled when appending profiles\n- Switching subscription groups reuses cached profiles and invalidates the All group's order when a group is saved/edited; a cancelled test now flushes any results the service saved\n- Routing: process-scoped rules are skipped when no UID can match, app-specific routing exceptions no longer leak into global DNS/LAN policy, failed rule imports and preset writes are reported without replacing the previous rules, conflicting edits are blocked during an import, and cancelled imports stop before touching storage\n- Download URLs are validated before OkHttp requests are built, malformed URLs are rejected cleanly\n- QR scanning: large images are sampled to limit memory use, camera frames are decoded through a reusable ZXing frame decoder, imports are preserved across activity recreation, and the scanner falls back to an external/front camera or image picking on devices without a camera\n- Asset sources: saving an edited source now checks the storage write before removing the old download and leaves the editor open when the write fails; the old file is kept on failure\n- Profile editor restore keeps unfinished outbound values, incompatible TCP/KCP headers reset when the transport changes, and Hysteria2's stale Gecko packet sizes are cleared when obfuscation changes\n- Logcat keeps the displayed snapshot when a logcat command fails, reads/clears logs off the main thread, and exposes Update for TV\n- Backup: archive creation runs off the main thread, failed WebDAV settings saves are reported without replacing the saved configuration, and WebDAV settings refresh after a restore\n- The About licenses dialog and its scroll position survive activity recreation\n- Psiphon exit countries are available in the Aether editor on a fresh install, and Psiphon data creation creates missing directories\n- Custom themes: a mid-tone background such as `#808080` now gets dark ink with readable contrast instead of light ink at about 3.9:1, a primary that matches the background is lifted until it is visible, and secondary/tertiary colours stay in the chosen primary's hue instead of drifting to orange; the tinted palette now reaches Normal mode's accents, chips and rails as well as Material widgets\n- Form fields, action buttons, notes, checkboxes and dialogs follow the active Glass palette on every screen instead of mixing stock Material surfaces with glass ones\n\n### Under the hood\n- Updated the xray core and bindings to patterniha xray-core v26.12.22 / AndroidLibXrayLite v26.12.23 (`15ae2f7b`, with 2dust's stats integration), keeping ArasClient's delay and egress probe; the AAR embeds FDeghy/Iran-v2ray-rules `202612251144` geoip/geosite data\n- Updated Aether to 2.5.4 and `hev-socks5-tunnel` to 2.21.0 (rebuilt with ArasClient's package and emulated TLS)\n- Refreshed the bundled Psiphon server list (published 2026-12-20, 426 servers) and updated the Mieru client binary to v3.41.0\n- Added AndroidX Palette 1.0.0 for the wallpaper colour backport below Android 12\n- Gradle wrapper bumped to 9.9.4\n\n\n## Install\n\n1. Download the APK for your architecture (`arm64-v8a` fits most modern phones).\n2. Allow installs from unknown sources for the app you downloaded with.\n3. Install. An existing ArasClient is upgraded in place: the signing key has not changed.\n\nThe in-app updater downloads these same files, so a release without\nits assets leaves people on the old version until they are attached.\n\n## Build information\n\n| | |\n|---|---|\n| versionName | `1.9.6` |\n| versionCode | `1906` (per-ABI builds use +1..+4) |\n| commit | `10e2db9bae2b1dc26bb526f66430546466c5c267` |\n| xray core | `ArasTey/xray-core@facb82a36091050e9171ca57b3b3ee8434006b27` |\n| core bindings | `ArasTey/AndroidLibXrayLite@15ae2f7b742f1e5ba2cb04fa840905c60db97061` |\n| Go / JDK / NDK | `1.27` / `17` / `27.2.12479018` |\n| signing certificate | `3b2a6fa9c328d002ff737976a7b384423ad844346927d208052bb49ed920b5ba` |\n| build run | [51841665973](https://github.com/ArasTey/ArasClient/actions/runs/51841665973) |\n\n## Checksums\n\n```\nc30df5f08c2b8774d4b2d964b2d853308343c45342ecc2f71eb4cbfc42589e33  ArasClient_1.9.6_arm64-v8a.apk\ndcb9ca82125680070ba02e9af780945179459cd4ae8a5c22ec8b447e627aeac7  ArasClient_1.9.6_armeabi-v7a.apk\n31698323caff35c3532fc850284b3683597f9eba444f728360076d1eb2d48950  ArasClient_1.9.6_x86_64.apk\n1484894228dc0cbe8fd49591fe314f4256de3d79bd15ceeb4259b0beaae2f597  ArasClient_1.9.6_x86.apk\n394d7ebd18e1e054f9a45f4254bfbe602b5bb45ed188c1310da661de622d5b46  ArasClient_1.9.6_universal.apk\n```\n",
+          "arm64_apks": [
+            {
+              "name": "ArasClient_1.9.6_arm64-v8a.apk",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.6/ArasClient_1.9.6_arm64-v8a.apk",
+              "size": 65598001
+            }
+          ],
+          "assets": [
+            {
+              "name": "ArasClient_1.9.6_arm64-v8a.apk",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.6/ArasClient_1.9.6_arm64-v8a.apk",
+              "size": 65598001
+            },
+            {
+              "name": "ArasClient_1.9.6_armeabi-v7a.apk",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.6/ArasClient_1.9.6_armeabi-v7a.apk",
+              "size": 60416226
+            },
+            {
+              "name": "ArasClient_1.9.6_universal.apk",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.6/ArasClient_1.9.6_universal.apk",
+              "size": 153486617
+            },
+            {
+              "name": "ArasClient_1.9.6_x86.apk",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.6/ArasClient_1.9.6_x86.apk",
+              "size": 39809709
+            },
+            {
+              "name": "ArasClient_1.9.6_x86_64.apk",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.6/ArasClient_1.9.6_x86_64.apk",
+              "size": 63669884
+            },
+            {
+              "name": "build-info.json",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.6/build-info.json",
+              "size": 676
+            },
+            {
+              "name": "release-notes.md",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.6/release-notes.md",
+              "size": 7608
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.9.6/SHA256SUMS.txt",
+              "size": 478
+            }
+          ]
+        },
+        {
           "tag": "v1.9.5",
           "title": "ArasClient 1.9.5",
           "published_at": "2026-12-16T07:17:51Z",
@@ -6603,48 +6660,6 @@
               "name": "ArasClient_1.6.8_universal.apk",
               "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.6.8/ArasClient_1.6.8_universal.apk",
               "size": 73475172
-            }
-          ]
-        },
-        {
-          "tag": "v1.6.7",
-          "title": "ArasClient v1.6.7 — Free sub fetches from repo, delete enabled",
-          "published_at": "2026-09-10T21:42:32Z",
-          "prerelease": false,
-          "url": "https://github.com/ArasTey/ArasClient/releases/tag/v1.6.7",
-          "notes": "## 🎁 Free sub — real configs + delete\n\n- **Real configs in Free group**: the bundled config.txt now contains the actual channel configs (Lunel-Aras: vless/ss/trojan/xhttp) — imported automatically on first launch\n- **Delete enabled**: protected configs can now be deleted by the user (only view/edit/share remain blocked)\n- **URL-based sync**: the Free group fetches from the raw GitHub config.txt URL on every update — ArasTey edits the file, users get new configs with one tap of update\n- Sub settings shows the Free sub (visible, but protected from data-layer)\n- versionCode 135\n\n**Downloads:** arm64-v8a (most phones) · armeabi-v7a (older phones) · universal",
-          "arm64_apks": [
-            {
-              "name": "ArasClient_1.6.7_arm64-v8a.apk",
-              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.6.7/ArasClient_1.6.7_arm64-v8a.apk",
-              "size": 32364002
-            }
-          ],
-          "assets": [
-            {
-              "name": "ArasClient_1.6.7_arm64-v8a.apk",
-              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.6.7/ArasClient_1.6.7_arm64-v8a.apk",
-              "size": 32364002
-            },
-            {
-              "name": "ArasClient_1.6.7_armeabi-v7a.apk",
-              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.6.7/ArasClient_1.6.7_armeabi-v7a.apk",
-              "size": 32760176
-            },
-            {
-              "name": "ArasClient_1.6.7_universal.apk",
-              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.6.7/ArasClient_1.6.7_universal.apk",
-              "size": 72863691
-            },
-            {
-              "name": "ArasClient_1.6.7_x86.apk",
-              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.6.7/ArasClient_1.6.7_x86.apk",
-              "size": 33848408
-            },
-            {
-              "name": "ArasClient_1.6.7_x86_64.apk",
-              "url": "https://github.com/ArasTey/ArasClient/releases/download/v1.6.7/ArasClient_1.6.7_x86_64.apk",
-              "size": 33349865
             }
           ]
         }
@@ -13397,6 +13412,22 @@
       "tag": "v2.7.14",
       "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.14",
       "first_seen": "2026-12-25T16:45:28.728219+00:00",
+      "prerelease": false
+    },
+    {
+      "app": "PattNG",
+      "repo": "patterniha/PattNG",
+      "tag": "2.4.9-P86",
+      "url": "https://github.com/patterniha/PattNG/releases/tag/2.4.9-P86",
+      "first_seen": "2026-12-26T15:49:56.168297+00:00",
+      "prerelease": false
+    },
+    {
+      "app": "ArasClient",
+      "repo": "ArasTey/ArasClient",
+      "tag": "v1.9.6",
+      "url": "https://github.com/ArasTey/ArasClient/releases/tag/v1.9.6",
+      "first_seen": "2026-12-26T15:49:57.914728+00:00",
       "prerelease": false
     }
   ]

@@ -1134,5 +1134,21 @@
     "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.14",
     "first_seen": "2026-12-25T16:45:28.728219+00:00",
     "prerelease": false
+  },
+  "patterniha/PattNG@2.4.9-P86": {
+    "app": "PattNG",
+    "repo": "patterniha/PattNG",
+    "tag": "2.4.9-P86",
+    "url": "https://github.com/patterniha/PattNG/releases/tag/2.4.9-P86",
+    "first_seen": "2026-12-26T15:49:56.168297+00:00",
+    "prerelease": false
+  },
+  "ArasTey/ArasClient@v1.9.6": {
+    "app": "ArasClient",
+    "repo": "ArasTey/ArasClient",
+    "tag": "v1.9.6",
+    "url": "https://github.com/ArasTey/ArasClient/releases/tag/v1.9.6",
+    "first_seen": "2026-12-26T15:49:57.914728+00:00",
+    "prerelease": false
   }
 }

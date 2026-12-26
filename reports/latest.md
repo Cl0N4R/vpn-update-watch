@@ -1,6 +1,6 @@
 # گزارش پایش نسخه‌ها
 
-آخرین بررسی (UTC): 2026-12-25T16:45:29.099309+00:00
+آخرین بررسی (UTC): 2026-12-26T15:49:59.027577+00:00
 
 > فقط داده‌های رسمی GitHub گزارش می‌شود؛ این ابزار درباره نصب یا ارتقا توصیه نمی‌کند.
 
@@ -259,6 +259,17 @@ The Windows app has three modes: `VPN mode`, `Proxy mode`, and `Set system proxy
 
 
 ## PattNG — `patterniha/PattNG`
+### PattNG v2.4.9-P86 (Stable)
+- Tag: `2.4.9-P86`
+- تاریخ انتشار: 2026-12-25T22:49:44Z
+- صفحه رسمی: https://github.com/patterniha/PattNG/releases/tag/2.4.9-P86
+- APKهای ARM64:
+  - [PattNG_2.4.9-P86_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.9-P86/PattNG_2.4.9-P86_arm64-v8a.apk)
+  - [PattNG_fdroid_2.4.9-P86_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.9-P86/PattNG_fdroid_2.4.9-P86_arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+.
+
 ### PattNG v2.4.7-P85 (Stable)
 - Tag: `2.4.7-P85`
 - تاریخ انتشار: 2026-12-23T01:09:16Z
@@ -305,17 +316,6 @@ Add SNI-Spoofing (zero copy) by @parsa222
 
 Use Aether core v2.5.0 by @CluvexStudio
 
-
-### PattNG v2.4.5-P81 (Stable)
-- Tag: `2.4.5-P81`
-- تاریخ انتشار: 2026-12-09T10:10:13Z
-- صفحه رسمی: https://github.com/patterniha/PattNG/releases/tag/2.4.5-P81
-- APKهای ARM64:
-  - [PattNG_2.4.5-P81_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.5-P81/PattNG_2.4.5-P81_arm64-v8a.apk)
-  - [PattNG_fdroid_2.4.5-P81_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.5-P81/PattNG_fdroid_2.4.5-P81_arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-.
 
 ## Karing — `KaringX/karing`
 ### v1.2.29.3212 (Stable)
@@ -500,6 +500,98 @@ The only difference from 0.17.84 is that this version is compiled with `tlsdemot
 A separate version with `tlsdemote256ecc=0` enabled will no longer be provided. Upgrade to 0.17.84 and set GODEBUG `tlsdemote256ecc=0` on your own instead.
 
 ## ArasClient — `ArasTey/ArasClient`
+### ArasClient 1.9.6 (Stable)
+- Tag: `v1.9.6`
+- تاریخ انتشار: 2026-12-25T20:26:34Z
+- صفحه رسمی: https://github.com/ArasTey/ArasClient/releases/tag/v1.9.6
+- APKهای ARM64:
+  - [ArasClient_1.9.6_arm64-v8a.apk](https://github.com/ArasTey/ArasClient/releases/download/v1.9.6/ArasClient_1.9.6_arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+# ArasClient 1.9.6
+
+These APKs were compiled and signed by this workflow run, from the
+pinned sources — not copied off a developer machine. Take the file
+that matches your phone; the universal build installs anywhere and is
+the largest.
+
+## What changed
+
+Since `v1.9.5`:
+
+
+Ported PattNG 2.4.7-P84 and 2.4.7-P85, refreshed the bundled cores, and rebuilt the app's look around a liquid-glass theme with custom and wallpaper-derived colours.
+
+### New
+- Glass theme: the app now has two rendering modes, Normal (the familiar Material surfaces) and Glass (liquid-glass panes built from NullUI's material presets, with AGSL runtime shaders on Android 13+ and solid-body fallbacks on older devices). Glass styles the top and bottom bars, group rail, server cards, editors, settings rows, dialogs, menus, sheets, snackbars and connect button, and adds press-scale feedback and spring selection transitions
+- Theme chooser rebuilt around a mode and an appearance: each mode offers Dark, Light, Dynamic Dark, Dynamic Light and Custom. Dynamic follows Material You on Android 12+ and, on Android 7–11, derives a readable scheme from the wallpaper's palette (kept current when the wallpaper changes); Custom lets you pick the primary and background colours with HSV sliders, hex input or Reset, and the rest of the palette is derived to keep text and controls readable. All appearances work in both Normal and Glass modes, and existing theme choices migrate automatically
+- The Theme screen now previews every mode, appearance, custom colour and column layout live instead of showing fixed captures
+- Settings > Ping: when Fast Ping is selected, “Fetch location after fast ping” (on by default) follows a successful fast delay measurement with the usual exit-country and IP lookup and keeps the fast delay
+- Hysteria2 Gecko support: pick the Gecko obfuscation type and its optional minimum and maximum packet sizes in the profile editor; `hysteria2://` links carry them both ways
+- Aether's TLS fingerprints now include shuffled-extension variants (`chrome-shuffle`, `chrome-120-shuffle`, `firefox-shuffle`, `semi-python-shuffle`, `go-shuffle`) in the fingerprint picker and shared links. Plain fingerprints keep BoringSSL's one extension order with the server name first, and the Chrome fingerprint no longer requests server padding
+
+### Improved
+- Aether's MASQUE default SNI is now `chatgpt.com` instead of `www.cloudflare.com`, in the editor hints and in the default note
+- TV and unified screens pick up PattNG's TV batches: focus rings on shared controls, Logcat's Update action, scanner image picking and camera fallback without a camera, and focusable About/Translators/Backup rows
+- Server cards in the two-column layout keep their protocol chip on one line: the chip text, padding and corner shrink together when space is tight and ellipsize only at the minimum scale
+- Long menu tile labels can wrap to two lines instead of being cut off in Glass mode
+
+### Fixed
+- Importing a link, QR code or shared text no longer replaces the default group's profiles, and a blank subscription ID is handled when appending profiles
+- Switching subscription groups reuses cached profiles and invalidates the All group's order when a group is saved/edited; a cancelled test now flushes any results the service saved
+- Routing: process-scoped rules are skipped when no UID can match, app-specific routing exceptions no longer leak into global DNS/LAN policy, failed rule imports and preset writes are reported without replacing the previous rules, conflicting edits are blocked during an import, and cancelled imports stop before touching storage
+- Download URLs are validated before OkHttp requests are built, malformed URLs are rejected cleanly
+- QR scanning: large images are sampled to limit memory use, camera frames are decoded through a reusable ZXing frame decoder, imports are preserved across activity recreation, and the scanner falls back to an external/front camera or image picking on devices without a camera
+- Asset sources: saving an edited source now checks the storage write before removing the old download and leaves the editor open when the write fails; the old file is kept on failure
+- Profile editor restore keeps unfinished outbound values, incompatible TCP/KCP headers reset when the transport changes, and Hysteria2's stale Gecko packet sizes are cleared when obfuscation changes
+- Logcat keeps the displayed snapshot when a logcat command fails, reads/clears logs off the main thread, and exposes Update for TV
+- Backup: archive creation runs off the main thread, failed WebDAV settings saves are reported without replacing the saved configuration, and WebDAV settings refresh after a restore
+- The About licenses dialog and its scroll position survive activity recreation
+- Psiphon exit countries are available in the Aether editor on a fresh install, and Psiphon data creation creates missing directories
+- Custom themes: a mid-tone background such as `#808080` now gets dark ink with readable contrast instead of light ink at about 3.9:1, a primary that matches the background is lifted until it is visible, and secondary/tertiary colours stay in the chosen primary's hue instead of drifting to orange; the tinted palette now reaches Normal mode's accents, chips and rails as well as Material widgets
+- Form fields, action buttons, notes, checkboxes and dialogs follow the active Glass palette on every screen instead of mixing stock Material surfaces with glass ones
+
+### Under the hood
+- Updated the xray core and bindings to patterniha xray-core v26.12.22 / AndroidLibXrayLite v26.12.23 (`15ae2f7b`, with 2dust's stats integration), keeping ArasClient's delay and egress probe; the AAR embeds FDeghy/Iran-v2ray-rules `202612251144` geoip/geosite data
+- Updated Aether to 2.5.4 and `hev-socks5-tunnel` to 2.21.0 (rebuilt with ArasClient's package and emulated TLS)
+- Refreshed the bundled Psiphon server list (published 2026-12-20, 426 servers) and updated the Mieru client binary to v3.41.0
+- Added AndroidX Palette 1.0.0 for the wallpaper colour backport below Android 12
+- Gradle wrapper bumped to 9.9.4
+
+
+## Install
+
+1. Download the APK for your architecture (`arm64-v8a` fits most modern phones).
+2. Allow installs from unknown sources for the app you downloaded with.
+3. Install. An existing ArasClient is upgraded in place: the signing key has not changed.
+
+The in-app updater downloads these same files, so a release without
+its assets leaves people on the old version until they are attached.
+
+## Build information
+
+| | |
+|---|---|
+| versionName | `1.9.6` |
+| versionCode | `1906` (per-ABI builds use +1..+4) |
+| commit | `10e2db9bae2b1dc26bb526f66430546466c5c267` |
+| xray core | `ArasTey/xray-core@facb82a36091050e9171ca57b3b3ee8434006b27` |
+| core bindings | `ArasTey/AndroidLibXrayLite@15ae2f7b742f1e5ba2cb04fa840905c60db97061` |
+| Go / JDK / NDK | `1.27` / `17` / `27.2.12479018` |
+| signing certificate | `3b2a6fa9c328d002ff737976a7b384423ad844346927d208052bb49ed920b5ba` |
+| build run | [51841665973](https://github.com/ArasTey/ArasClient/actions/runs/51841665973) |
+
+## Checksums
+
+```
+c30df5f08c2b8774d4b2d964b2d853308343c45342ecc2f71eb4cbfc42589e33  ArasClient_1.9.6_arm64-v8a.apk
+dcb9ca82125680070ba02e9af780945179459cd4ae8a5c22ec8b447e627aeac7  ArasClient_1.9.6_armeabi-v7a.apk
+31698323caff35c3532fc850284b3683597f9eba444f728360076d1eb2d48950  ArasClient_1.9.6_x86_64.apk
+1484894228dc0cbe8fd49591fe314f4256de3d79bd15ceeb4259b0beaae2f597  ArasClient_1.9.6_x86.apk
+394d7ebd18e1e054f9a45f4254bfbe602b5bb45ed188c1310da661de622d5b46  ArasClient_1.9.6_universal.apk
+```
+
+
 ### ArasClient 1.9.5 (Stable)
 - Tag: `v1.9.5`
 - تاریخ انتشار: 2026-12-16T07:17:51Z
@@ -750,75 +842,6 @@ c0d4133769e0ac66e1914fe9f3a252e8272ec6e8b9984468a19c2a0156790af7  ArasClient_1.9
 cac72da5033f5b81b0fc8e84638ba4ef2a9eabba37fbbb2d36f4a3b5f3289073  ArasClient_1.9.2_x86_64.apk
 d2f676d61908a5ea9c1665dc5d3fe3e7b7455ba9bff538babfc3ae4727fac17b  ArasClient_1.9.2_x86.apk
 d14412ef4f9b85dce869a43744ff1b3d8f15bb5bc61b483fe6d5957d7b4b390e  ArasClient_1.9.2_universal.apk
-```
-
-
-
-### ArasClient 1.9.1 (Stable)
-- Tag: `v1.9.1`
-- تاریخ انتشار: 2026-12-08T15:55:36Z
-- صفحه رسمی: https://github.com/ArasTey/ArasClient/releases/tag/v1.9.1
-- APKهای ARM64:
-  - [ArasClient_1.9.1_arm64-v8a.apk](https://github.com/ArasTey/ArasClient/releases/download/v1.9.1/ArasClient_1.9.1_arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-# ArasClient 1.9.1
-
-These APKs were compiled and signed by this workflow run, from the
-pinned sources — not copied off a developer machine. Take the file
-that matches your phone; the universal build installs anywhere and is
-the largest.
-
-## What changed
-
-Since `v1.9.0`:
-
-
-### New
-- Smart MASQUE SNI Manager for Aether: AUTO tries the SNI pool over a real tunnel and keeps the first name that passes, MANUAL and CUSTOM pin one name, and DEFAULT sends the core's own. The pool is editable device-wide, the choice is saved per profile, and a scan-and-test panel shows which names actually work
-- Android TV support: the layout is scrolled back to a readable 960dp frame with overscan-safe margins, every control the D-pad can reach draws a focus ring, and each config carries a ⋮ button that opens share, edit and delete (the inline icons cannot be reached with a remote)
-
-### Fixed
-- 32-bit Android could not load the tunnel library: the daemon died with `dlopen failed: unknown reloc type 17`, the VPN key icon dropped, and the connect button spun forever. The library is rebuilt with emulated TLS, and a test plus a CI audit now reject a rebuild that brings the relocation back
-- A core or tunnel that fails to start now reports the reason and clears the spinner instead of leaving a session that never connects; a core process that dies mid-connect is detected within seconds
-- A failed or cancelled start no longer leaves the VPN interface or its key icon behind
-
-### Under the hood
-- Updated the xray core to patterniha v26.12.1: TLS record handling fix, HTTPUpgrade data-loss fix, uTLS fingerprint selection, and a batch of upstream security and stability fixes
-- Geo data now comes from the maintained FDeghy/Iran-v2ray-rules fork (Chocolate4U is inactive)
-- Fixed MASQUE server-side forwarding so client TCP/UDP flows reach the dispatcher
-
-
-## Install
-
-1. Download the APK for your architecture (`arm64-v8a` fits most modern phones).
-2. Allow installs from unknown sources for the app you downloaded with.
-3. Install. An existing ArasClient is upgraded in place: the signing key has not changed.
-
-The in-app updater downloads these same files, so a release without
-its assets leaves people on the old version until they are attached.
-
-## Build information
-
-| | |
-|---|---|
-| versionName | `1.9.1` |
-| versionCode | `1901` (per-ABI builds use +1..+4) |
-| commit | `404e40f0ec87038eb27c53477c251c225af1d480` |
-| xray core | `ArasTey/xray-core@aras-core-26.12.1` |
-| core bindings | `ArasTey/AndroidLibXrayLite@33f200abc13762b5c79a11597f2273fdef1d21e7` |
-| Go / JDK / NDK | `1.27` / `17` / `27.2.12479018` |
-| signing certificate | `3b2a6fa9c328d002ff737976a7b384423ad844346927d208052bb49ed920b5ba` |
-| build run | [48096676613](https://github.com/ArasTey/ArasClient/actions/runs/48096676613) |
-
-## Checksums
-
-```
-92929aa6cfcd33a198dede60601f553150c1b9c192a09d865d9516cdd05208d5  ArasClient_1.9.1_arm64-v8a.apk
-52b8c351dc0c3def1492ab7d42fee27c3a16e6c40839c7064d39ff7dd6e48b44  ArasClient_1.9.1_armeabi-v7a.apk
-d672acbe5fee46541d2adbb56881a81c0510639048875a3b07f8908bab01efb9  ArasClient_1.9.1_x86_64.apk
-8280aae6a6de967b31788b605813ad0c80c2372210dab190edb958e4514cfc69  ArasClient_1.9.1_x86.apk
-9ea1e468e1281ee954330e93d2dcd842a623a6e5de129024975b34d253e9df6a  ArasClient_1.9.1_universal.apk
 ```
 
 
@@ -1307,5 +1330,7 @@ menu UI improved
 - Shroudly — `v2.7.16` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.16
 - Shroudly — `v2.7.15` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.15
 - Shroudly — `v2.7.14` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.14
+- PattNG — `2.4.9-P86` — Stable — https://github.com/patterniha/PattNG/releases/tag/2.4.9-P86
+- ArasClient — `v1.9.6` — Stable — https://github.com/ArasTey/ArasClient/releases/tag/v1.9.6
 
 برای ثبت آگاهی، پس از اعلام کاربر «متوجه شدم»، مورد مربوط باید از `state/pending_ack.json` حذف شود. تا پیش از آن، موارد pending در گزارش‌های بعدی تکرار می‌شوند.
