@@ -1,6 +1,6 @@
 # گزارش پایش نسخه‌ها
 
-آخرین بررسی (UTC): 2026-12-27T16:29:32.227545+00:00
+آخرین بررسی (UTC): 2026-12-28T20:15:31.174584+00:00
 
 > فقط داده‌های رسمی GitHub گزارش می‌شود؛ این ابزار درباره نصب یا ارتقا توصیه نمی‌کند.
 
@@ -844,6 +844,88 @@ d14412ef4f9b85dce869a43744ff1b3d8f15bb5bc61b483fe6d5957d7b4b390e  ArasClient_1.9
 
 
 ## Shroudly — `umutxyp/Shroudly`
+### Shroudly v2.7.23 (Stable)
+- Tag: `v2.7.23`
+- تاریخ انتشار: 2026-12-28T11:53:50Z
+- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.7.23
+- APKهای ARM64:
+  - [Shroudly-2.7.23-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.7.23/Shroudly-2.7.23-Android-arm64.apk)
+
+**یادداشت توسعه‌دهنده:**
+## Shroudly 2.7.23
+
+Any app or program of your choice always through Tor, Roblox where DNS points it back at the computer itself, two doors closed, and real logos.
+
+### Any app always through Tor
+- **Pick any app on your device and everything it opens goes through Tor, blocked or not.** Until now there was only a fixed list of well-known apps.
+- **Android 10 and newer:** Settings, "Apps always through Tor", right under the apps that skip Shroudly. The same list is on the Connections page.
+- **Windows, macOS and Linux:** Statistics, "Connections by site", under "Programs on this computer". A program shows up there once it has opened something through Shroudly.
+- An app in the list is slower, and its servers see a Tor address instead of yours. Its voice and video calls and its games keep going the usual way, because Tor cannot carry them. While Tor is still starting, the app goes the usual way too.
+- Which app a connection belongs to is asked from the system on your device, only for this, and is not kept or sent anywhere.
+- Not on iPhone, iPad, Apple TV and the Mac App Store version: Apple does not tell an app whose connection it is. Not while your own server is on, since everything goes through that.
+- **Fixed on Android:** on a phone where Tor had never been used, sending a site or an app through Tor did nothing until protection was turned off and on again.
+
+### Games and apps
+- **Roblox and other programs connect when DNS answers with `127.0.0.1` (#188).** Some computers are told that a blocked site is the computer itself: by a hosts file, by a DNS filter, or by the provider. Shroudly took that for a server of your own and tried to connect there, so Roblox got `connect ECONNREFUSED 127.0.0.1:443` for everything it asked.
+- Now Shroudly looks at your computer first, for half a second at most. If a server of yours answers, it is used as before. If nothing answers, the connection goes through Shroudly, which asks its own encrypted DNS.
+
+### Games and apps, and Share my connection
+- A server that speaks first, such as SSH or mail, no longer leaves both sides waiting. Its first words were lost when they arrived together with the message that the connection was made. Web sites were not affected.
+
+### Better guarded
+- **A proxy settings file (PAC) that a network hands out no longer runs inside Shroudly.** 2.7.22 said such a file could reach nothing on the computer. That was wrong: two ways out were left (#183). Each question to the file is now asked in a separate process that can open no file, start no program, and closes once it has answered.
+- **Share my connection, together with your own server:** the people you share with could reach what runs on that server itself by using a name that points there. Shroudly now looks the name up and passes on only addresses on the internet.
+
+### Real logos
+- **Discord, Roblox, YouTube, Telegram and about forty other services are shown with their own logo** instead of a letter: in the list of sites, on Routes, in the logs and in Statistics. The Discord switch has Discord's logo too, and so do the accounts on the Follow page. White on dark, black on light.
+- The logos are inside the app. Nothing is fetched for them.
+- **Any other site shows its own icon,** the one a browser shows in the tab, in the same one colour. Shroudly asks the site itself for it, through the protected connection, and only while you have that site open. No icon service is asked, so nobody else learns which sites you open; no cookies are sent, and the icons are never written to disk. A site that gives none keeps its first letter.
+
+### The quick switches say what they do
+- Pressing Ads, Games, Advanced mode or Discord beside the map (Ads and Tor on phones and tablets) now says that it was turned on and what it is for, or that it was turned off. Until now only a small dot changed.
+
+### Also new in 2.7.22, a day earlier
+- **Windows, with Advanced mode on:** programs reach Microsoft and Xbox sign-in, Outlook, Windows Update and some banks again.
+
+On Android, sending any app through Tor, the logos, the icons and the switches are what is new; on iPhone, iPad and Apple TV the logos, the icons and the switches. Thanks to neox060606-web for the report, and to thecloudyy for finding its cause and both open doors. New texts are in all 31 languages.
+
+
+### Shroudly v2.7.22 (Stable)
+- Tag: `v2.7.22`
+- تاریخ انتشار: 2026-12-27T17:07:36Z
+- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.7.22
+- APKهای ARM64:
+  - [Shroudly-2.7.22-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.7.22/Shroudly-2.7.22-Android-arm64.apk)
+
+**یادداشت توسعه‌دهنده:**
+## Shroudly 2.7.22
+
+Microsoft, Xbox and bank sites with Advanced mode on Windows, the first message of games and calls on phones and tablets, and what a second outside audit found.
+
+### Windows, with Advanced mode on
+- **Programs reach Microsoft and Xbox sign-in, Outlook, Windows Update and some banks again.** Since 2.7.2, Advanced mode sent the first message of every secure connection in two pieces. We asked 254 well-known names both ways: 45 of the 245 that answered do not accept two pieces, all of Microsoft's and Xbox's sign-ins among them. Browsers were mostly fine, because they go through Shroudly itself; other programs were not.
+- That message now goes in two pieces only for services known to be blocked, and for a name this network has been seen to stop. A server that does not accept it gets it in one piece from then on.
+- Tried on Windows with the real driver: `login.live.com`, `login.microsoftonline.com`, Xbox sign-in, Outlook and Windows Update's delivery server answer programs of their own, and Discord still opens.
+- This is also the most likely reason for Store and Gaming Services downloads failing with `0x89235106` (#183).
+
+### Games and voice calls on phones and tablets
+- **Android, iPhone, iPad, Apple TV and Mac App Store:** before a game or a call starts, the app sends its server one small message and waits for the answer. Some networks drop that message without a word, and the app can wait for about forty seconds. When nothing comes back and the app sends it again, Shroudly now sends it from a new port, with a few empty packets ahead of it that end on the way and never reach the server.
+- What got an answer is remembered until the network changes. Where the first message is answered, nothing changes and nothing extra is sent.
+- This came out of a report about Roblox taking 40 to 50 seconds to join a game. We could not make that happen here, so we cannot say that this was the cause.
+
+### DNS server you chose, on phones and tablets
+- A server that stops halfway through an answer, or keeps sending answers to other questions, no longer keeps a lookup waiting: one time limit covers the whole question, and Shroudly's own servers are asked instead.
+
+### Better guarded
+- A proxy settings file (PAC) that a network hands out can no longer reach anything on the computer.
+- A shared connection cannot be used to reach the computer itself or its home network by a name that points there, and strangers who connect and say nothing are let go.
+- On Windows computers with several users, Tor's folder is readable by its own user only.
+- Android: what the app's window is opened to do (start, stop, install) is taken only from Shroudly itself, not from other apps.
+- A macOS update whose checksum cannot be computed is refused.
+
+Thanks to thecloudyy for the measurements and both audits. The full list is in #183. New texts are in all 31 languages.
+
+
 ### Shroudly v2.7.21 (Stable)
 - Tag: `v2.7.21`
 - تاریخ انتشار: 2026-12-27T12:57:21Z
@@ -955,101 +1037,6 @@ Three things seen in 2.7.18 on the day it came out, put right.
 
 ### From 2.7.18, released the same day
 - The map names the countries in your language, with how many have Shroudly open in each; your dot is on your own city; Liquid glass is made anew. Android 16 and 17 phones on which the app closed as it opened are fixed. Notes: [v2.7.18](https://github.com/umutxyp/Shroudly/releases/tag/v2.7.18).
-
-New texts are in all 31 languages.
-
-
-### Shroudly v2.7.18 (Stable)
-- Tag: `v2.7.18`
-- تاریخ انتشار: 2026-12-25T00:51:54Z
-- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.7.18
-- APKهای ARM64:
-  - [Shroudly-2.7.18-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.7.18/Shroudly-2.7.18-Android-arm64.apk)
-
-**یادداشت توسعه‌دهنده:**
-## Shroudly 2.7.18
-
-2.7.17 was not released; its changes are all here. Everything below is on Windows, macOS, Linux, Android, iPhone, iPad, the Mac App Store app and Apple TV unless it says otherwise.
-
-### The map
-- **Countries' names in your language,** more of them as you bring the map closer.
-- **How many have Shroudly open in each country right now,** in green after the country's name and on the card of your own country: only numbers, nothing about anyone.
-- **Your dot is on your own city,** not in the middle of the country, and smaller. The server tells the app the city its own ping came from (Cloudflare's, by address); the app keeps it on the device for this dot alone, and only while no server of your own is in between.
-- **It moves to every edge and corner:** drag it with the mouse or a finger, zoom with the wheel, two fingers or the + and − keys; a double click or tap puts it back. This is new on Android, iPhone and iPad.
-- **The heat stays inside each country's borders** and no longer covers its neighbours. Those whose city is not known tint their whole country instead of a point in the middle of it; countries too small for the map to draw, such as Bahrain, Singapore and Malta, have their glow, name and number too.
-
-### Liquid glass, made anew
-- The map lies under every page, and the menu, the cards, the site list and the buttons are whole panes of glass over it, on every page and in every window size. Nothing is cut at the bottom of the menu any more.
-- **Nothing to read or press lies straight on the map:** lists, switches and forms are on cards on every page, and the map behind them is faint.
-- On iPhone, iPad, Mac and Apple TV it is the system's own Liquid Glass; on Android 12 and later a real blur of the map behind.
-
-### The menus
-- The page you are on has its icon in the accent colour, without a box behind it.
-
-### Android
-- **Tablets get the wide layout:** the menu at the side, the map in the middle and, where the screen is wide enough, the site list beside it.
-- The card at the bottom of the Protection screen sits at the bottom of the screen, so the map and your place on it are free in the middle.
-- **The app closed as soon as it was opened on phones with the newest Android 16 and Android 17** (#165; seen on a Xiaomi 15T Pro). It asked the system something before its window was ready, which those versions no longer allow. Thanks to @yldz14 for the full error text.
-- **If the app ever closes by itself as it opens**, its next start shows what happened, with *Share logs*, instead of closing again. The last crash is part of *Share logs* from now on. Nothing is sent by itself.
-- **Small phones:** Start and Stop are always in sight, also with a message above them, and a page longer than the screen scrolls instead of moving the map.
-- **Persian, Arabic, Hebrew, Urdu and the other languages read from the right:** the country, the network and the time on the home card and the names in the app lists are where they belong. Sentences that begin with "Shroudly" read in the right order (Android, iPhone, iPad, Mac and Apple TV).
-- **Foldables, split screen and windows you resize** get the layout for their new size at once, and the app stays on the page it was on, also when you turn the phone.
-- **Liquid glass** switched on or off in Settings changes every page right away.
-- The last link on the Follow page was there but not to be seen.
-
-### iPad and the Mac App Store app
-- **The same wide layout as on the computer:** the menu at the side, the map in the middle, and the site list where there is room for it.
-- What you typed in a report or in Settings is still there after a look at another page, and the graphs under Stats go on meanwhile.
-
-### Windows, macOS and Linux
-- **Windows, in Azerbaijani, Belarusian, Burmese, Kazakh, Kurdish, Kyrgyz, Pashto, Tajik, Turkmen and Uzbek:** country names, times and numbers are in the language too. Windows' browser engine has none of them and wrote "Germany" and "-2 min".
-- **A proxy that closes the connection without a word** no longer leaves Shroudly's own requests (updates among them) waiting forever; they fail at once with a message.
-- **A request that is redirected to another host** no longer carries the first host's name or the old body's headers.
-- **App mode:** when turning it on fails halfway, the settings already written are taken back. Settings that another tool cleared while Shroudly is on are put back, but never over another program's proxy.
-- **Changing the data folder** restarts Shroudly with the options it was started with, after a clean shutdown.
-- **Games and apps mode uses less memory** when many connections are open: the trusted certificates are read once, not again for every connection.
-
-### Fixed after a review of the whole code
-thecloudyy read through Shroudly and reported 25 things in #177; each one was checked, and what held was fixed with a test of its own. Those you may have met:
-- **"Count me in the live total"** holds the moment you switch it, on or off. If protection ends by itself, nothing more is sent, and Stop leaves the count before protection goes off.
-- **The X in Shroudly's own title bar** does what the system's does: with "Keep running in the tray" on, Shroudly stays.
-- **Windows:** start at sign-in, once turned off in Task Manager, can be turned on again from Shroudly. 32-bit Windows is offered the 32-bit installer.
-- **Your own server:** a Shadowsocks server with an IPv6 address carries UDP too, and an HTTP proxy with a very long user name and password works.
-- **DNS servers given by an IPv6 address** work over HTTP/2.
-- **Linux:** a Flatpak program that has a proxy of its own keeps it, and Shroudly's goes away after a crash too. Large packets of networks with jumbo frames get through.
-- **"Reset all settings"** resets the newer settings as well.
-- Tor's download says what went wrong when the disk is full, instead of hanging.
-
-### From 2.7.16
-- The window opens wide, and the map shows where Shroudly is open right now as a heat map by country and city. Notes: [v2.7.16](https://github.com/umutxyp/Shroudly/releases/tag/v2.7.16).
-
-New texts are in all 31 languages.
-
-
-### Shroudly v2.7.16 (Stable)
-- Tag: `v2.7.16`
-- تاریخ انتشار: 2026-12-24T20:39:25Z
-- صفحه رسمی: https://github.com/umutxyp/Shroudly/releases/tag/v2.7.16
-- APKهای ARM64:
-  - [Shroudly-2.7.16-Android-arm64.apk](https://github.com/umutxyp/Shroudly/releases/download/v2.7.16/Shroudly-2.7.16-Android-arm64.apk)
-
-**یادداشت توسعه‌دهنده:**
-## Shroudly 2.7.16
-
-### Windows, macOS and Linux
-- **The window opens wide:** the site list on the left, the map in the middle, the menu on the right. In 2.7.15 the window could not be made wider than 720 pixels, and this layout is drawn from 980, so nobody could see it. It now opens wide on every screen with room for it, can be made as large as you like, and opens next time at the size you left it.
-- **The map shows where Shroudly is open right now,** as a heat map by country and city. It refreshes by itself every 15 seconds while protection is on and the window is open.
-- **The map moves:** drag it, zoom with the wheel, two fingers or the + and − keys; a double click puts it back.
-- **"Location not known yet" fixed:** your country was looked up once, and a failed try was never repeated. It is now tried again, also after sleep and on a new network, remembered, and shown while protection is off.
-- **Windows: the network settings of a running Shroudly are recognised correctly.** The check for "is the copy that set the proxy still running" looked for the wrong program name.
-- **A download that is redirected to an invalid address** now fails with a message instead of an uncaught error (Roblox installer).
-
-### Android
-- **The heat map of where Shroudly is open right now,** on the Protection screen.
-- **The Direct icon on the Routes page** is drawn on Android 9 too.
-
-### What the map knows about you
-The live count sends a random id, made fresh each time protection starts, and from this version the two-letter code of your country. The server adds the approximate city Cloudflare reports for the connection. Country and city are held only in memory while you are counted, never written to disk, and no history is kept. The map shows only numbers, and a city only when at least three apps are open there. *Count me in the live total* in Settings turns all of it off. The [privacy policy](https://codeshare.me/projects/shroudly/privacy) says it in full.
 
 New texts are in all 31 languages.
 
@@ -1359,5 +1346,7 @@ menu UI improved
 - PattNG — `2.4.9-P87` — Stable — https://github.com/patterniha/PattNG/releases/tag/2.4.9-P87
 - Shroudly — `v2.7.21` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.21
 - Shroudly — `v2.7.20` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.20
+- Shroudly — `v2.7.23` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.23
+- Shroudly — `v2.7.22` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.22
 
 برای ثبت آگاهی، پس از اعلام کاربر «متوجه شدم»، مورد مربوط باید از `state/pending_ack.json` حذف شود. تا پیش از آن، موارد pending در گزارش‌های بعدی تکرار می‌شوند.

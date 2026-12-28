@@ -1174,5 +1174,21 @@
     "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.20",
     "first_seen": "2026-12-27T16:29:31.784257+00:00",
     "prerelease": false
+  },
+  "umutxyp/Shroudly@v2.7.23": {
+    "app": "Shroudly",
+    "repo": "umutxyp/Shroudly",
+    "tag": "v2.7.23",
+    "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.23",
+    "first_seen": "2026-12-28T20:15:30.565584+00:00",
+    "prerelease": false
+  },
+  "umutxyp/Shroudly@v2.7.22": {
+    "app": "Shroudly",
+    "repo": "umutxyp/Shroudly",
+    "tag": "v2.7.22",
+    "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.22",
+    "first_seen": "2026-12-28T20:15:30.565611+00:00",
+    "prerelease": false
   }
 }
