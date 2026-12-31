@@ -1,6 +1,6 @@
 # گزارش پایش نسخه‌ها
 
-آخرین بررسی (UTC): 2026-12-30T17:14:35.226752+00:00
+آخرین بررسی (UTC): 2026-12-31T17:26:53.589952+00:00
 
 > فقط داده‌های رسمی GitHub گزارش می‌شود؛ این ابزار درباره نصب یا ارتقا توصیه نمی‌کند.
 
@@ -259,6 +259,17 @@ The Windows app has three modes: `VPN mode`, `Proxy mode`, and `Set system proxy
 
 
 ## PattNG — `patterniha/PattNG`
+### PattNG v2.4.9-P88 (Stable)
+- Tag: `2.4.9-P88`
+- تاریخ انتشار: 2026-12-31T03:51:38Z
+- صفحه رسمی: https://github.com/patterniha/PattNG/releases/tag/2.4.9-P88
+- APKهای ARM64:
+  - [PattNG_2.4.9-P88_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.9-P88/PattNG_2.4.9-P88_arm64-v8a.apk)
+  - [PattNG_fdroid_2.4.9-P88_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.9-P88/PattNG_fdroid_2.4.9-P88_arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+Improved Decoy222
+
 ### PattNG v2.4.9-P87 (Stable)
 - Tag: `2.4.9-P87`
 - تاریخ انتشار: 2026-12-26T22:57:19Z
@@ -299,17 +310,6 @@ The Windows app has three modes: `VPN mode`, `Proxy mode`, and `Set system proxy
 - APKهای ARM64:
   - [PattNG_2.4.7-P84_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.7-P84/PattNG_2.4.7-P84_arm64-v8a.apk)
   - [PattNG_fdroid_2.4.7-P84_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.7-P84/PattNG_fdroid_2.4.7-P84_arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-.
-
-### PattNG v2.4.6-P83 (Stable)
-- Tag: `2.4.6-P83`
-- تاریخ انتشار: 2026-12-14T19:34:34Z
-- صفحه رسمی: https://github.com/patterniha/PattNG/releases/tag/2.4.6-P83
-- APKهای ARM64:
-  - [PattNG_2.4.6-P83_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.6-P83/PattNG_2.4.6-P83_arm64-v8a.apk)
-  - [PattNG_fdroid_2.4.6-P83_arm64-v8a.apk](https://github.com/patterniha/PattNG/releases/download/2.4.6-P83/PattNG_fdroid_2.4.6-P83_arm64-v8a.apk)
 
 **یادداشت توسعه‌دهنده:**
 .
@@ -424,6 +424,20 @@ iOS/tvOS AppStore: (Search Keywords: karing vpn) https://apps.apple.com/us/app/k
 
 
 ## Exclave — `ExclaveNetwork/Exclave`
+### 0.17.87-beta.1 (Pre-release)
+- Tag: `0.17.87-beta.1`
+- تاریخ انتشار: 2026-12-31T14:41:33Z
+- صفحه رسمی: https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.87-beta.1
+- APKهای ARM64:
+  - [Exclave-0.17.87-beta.1-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.87-beta.1/Exclave-0.17.87-beta.1-arm64-v8a.apk)
+  - [Exclave-0.17.87-beta.1-legacy-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.87-beta.1/Exclave-0.17.87-beta.1-legacy-arm64-v8a.apk)
+
+**یادداشت توسعه‌دهنده:**
+- Increase TCP idle timeout to try solving some TCP long-lived connection issues.
+- Breaking change: User ID in manually-input VMess and VLESS profiles now only supports a standard UUID in hex-dash format or hex format. V2Ray's lenient and buggy UUID format and Xray's stupid "UUID v5 mapping" are no longer supported. Profile import is still supported for interoperability. Motivation: https://github.com/XTLS/Xray-core/commit/15d4c8414e515fec8ea223de5e550379624339a9.
+- Let profile import be compatible with Xray's yet another stupid breaking change for VMess and VLESS User ID (https://github.com/XTLS/Xray-core/commit/15d4c8414e515fec8ea223de5e550379624339a9).
+
+
 ### 0.17.86 (Stable)
 - Tag: `0.17.86`
 - تاریخ انتشار: 2026-12-23T18:03:18Z
@@ -479,24 +493,94 @@ Compared to 0.17.81:
 
 - Fix Hysteria 2 Chrome Parrot causing connection failure if QUIC handshake encounters Hello Retry Request. See https://github.com/HyNetworks/quic-go/pull/11.
 
-### 0.17.78 (Stable)
-- Tag: `0.17.78`
-- تاریخ انتشار: 2026-12-14T17:32:30Z
-- صفحه رسمی: https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.78
+## ArasClient — `ArasTey/ArasClient`
+### ArasClient 2.0.0 (Stable)
+- Tag: `v2.0.0`
+- تاریخ انتشار: 2026-12-30T19:05:04Z
+- صفحه رسمی: https://github.com/ArasTey/ArasClient/releases/tag/v2.0.0
 - APKهای ARM64:
-  - [Exclave-0.17.78-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.78/Exclave-0.17.78-arm64-v8a.apk)
-  - [Exclave-0.17.78-legacy-arm64-v8a.apk](https://github.com/ExclaveNetwork/Exclave/releases/download/0.17.78/Exclave-0.17.78-legacy-arm64-v8a.apk)
+  - [ArasClient_2.0.0_arm64-v8a.apk](https://github.com/ArasTey/ArasClient/releases/download/v2.0.0/ArasClient_2.0.0_arm64-v8a.apk)
 
 **یادداشت توسعه‌دهنده:**
-Compared to 0.17.75:
+# ArasClient 2.0.0
 
-- Fix Hysteria 2 Chrome Parrot causing connection failure if QUIC handshake encounters Hello Retry Request. See https://github.com/HyNetworks/quic-go/pull/11.
+These APKs were compiled and signed locally from the tagged commit, using the
+same release key and verification checks as the release workflow. Take the file
+that matches your phone; the universal build installs anywhere and is the largest.
 
-The only difference from 0.17.84 is that this version is compiled with `tlsdemote256ecc=0`.
+## What changed
 
-A separate version with `tlsdemote256ecc=0` enabled will no longer be provided. Upgrade to 0.17.84 and set GODEBUG `tlsdemote256ecc=0` on your own instead.
+Since `v1.9.7`:
 
-## ArasClient — `ArasTey/ArasClient`
+A major release: the Liquid Glass interface is rebuilt around a shared refracting wallpaper, the connect button becomes a single halo ring, Aether can register a WARP key before a profile is saved, and the networking, storage and process layers pick up every fix from the 1.9.8–1.9.10 work.
+
+### New
+- Liquid Glass 2.0: Glass mode paints one shared wallpaper behind every screen (custom background colours tint it) and every pane samples the pixels behind itself through an AGSL runtime shader on Android 13+: the rim refracts and magnifies the backdrop, RGB channels disperse at the refracting edge, frost is a pre-blurred copy, and a rim light and spring motion finish the material. Android 7–12 devices keep the blurred backdrop, tint and rim without the per-pixel shader. Glass and Normal now share the same rounded corners on cards, dialogs, menus, sheets and buttons
+- Halo connect button: idle is a thin accent ring with a matching play glyph; connecting turns the ring into an amber track with a rotating arc and an amber play glyph (tapping again cancels); connected fills the ring with the running-green disc and a contrast-picked stop glyph. TV builds get a focus ring
+- Aether key prompt: saving an Aether profile without a WARP key offers to register one with Cloudflare first, shows progress while the registration runs, and saves the profile once the key job ends; a failed renewal keeps the previous key. Entering Aether without a key also tries one silent background registration when VPN access is already granted, and the identity card keeps its manual control
+- Pre-tunnel DNS bootstrap: proxy hostnames are resolved before the tunnel exists by racing strict DNS-over-HTTPS (POST over TLS to bare-IP providers, wire-validated answers) against the system resolver. Validated DoH answers win, system answers are accepted only after a grace period or when DoH fails, results are cached for their TTL, concurrency, retries, timeouts and reply sizes are bounded, and the cache is cleared on every session start, network change and core reload
+- Profile editors are grouped under Server, Protocol, Stream security, Routing, Connection and Certificate section headers, and the custom config editor shows its live line count
+
+### Improved
+- Glass appearance and top bar: Glass Dark and Glass Light share one top bar geometry with the wordmark on the canvas, circular glass action buttons and a shared glass search field; the search toolbar and its query survive rotation and process death; server cards use unified matte/glass surfaces and standard corners in both modes; palette tokens were refreshed across themes
+- Main screen and testing: Real Delay and Smart Connect run as independent lanes with their own jobs, trackers and request IDs; solo card pings run concurrently; Smart Connect only chooses a target and never reorders or removes profiles or writes shared delay results; finished probes patch every live tab; a failed probe clears its stale country flag; the subscription gauge's stop button cancels only its own Real Delay round; drag reorder persists the full cached list even while a search filter is active; the banner toggle follows what is actually visible
+- Connection notification: throughput updates are re-posted through the foreground service so the system always sees the running service's notification, zero-speed proxy/direct lines stay while the screen is off, a failed stats query no longer stops later updates, and the notification uses immediate foreground-service behaviour
+- Connection reliability: a core that stops itself now ends the whole session (VPN interface, notification and root routing rules) instead of leaving them behind; a failed core reload stops the service; a browser-dialer start/finish race is closed; daemon reachability trusts a definitive no-receiver answer and only falls back to the process table on timeout; standard delay and ping budgets cover the native probes so working profiles are no longer reported as `-`; service events queue in full instead of dropping bursts; Aether scanning accepts an old core's combined endpoint/acceptance line
+- DNS and routing: the default remote DNS is the bare-IP `https://1.1.1.1/dns-query`; user DNS host entries accept IPv6 values, trim whitespace and drop incomplete entries; DNS server lists are trimmed and validated before use; IP literals are skipped during bootstrap; the compact `geoip-only-cn-private.dat` rewrite happens only when that file is installed and contains the requested code; per-app proxy in proxy mode stops with a reason when no installed app can be proxied instead of becoming a full-device VPN, and no longer lists ArasClient itself
+- Root mode: SOCKS credentials with single quotes are escaped in the hev-socks5-tunnel YAML, and IPv6 DNS redirect rules target an IPv6 resolver instead of an IPv4 address that ip6tables rejects
+- Formats and editors: Aether gateway fields are validated as IPv4/IPv6 with a port (and a two-hop tunnel requires both different endpoints); link query parsing keeps `=` inside values and bare flags; VLESS profiles always carry an explicit encryption value; Hysteria2 profiles always get the TLS block the core requires and Sing-box imports keep its server name and insecure flag; IKEv2 now requires Android 11 or newer
+- Backup, export and assets: import files are read and copied with hard byte limits, oversized files are refused and partial targets removed, and the `.arasc` password buffer is cleared after use; export busy state clears when the file picker is dismissed; picked asset file names are reduced to one safe path component and invalid asset remarks are rejected; opening `.arasc` files works from providers that report a host
+- Process and storage cleanup: deleting a profile clears its raw custom payload and export-protection record, and removing a subscription clears them for every member; starting a multi-hop chain rolls back helpers that already started when a later hop fails; stale Aether and Mieru reaping matches the full owner environment entry so a pid prefix never matches another process; process helpers fall back cleanly on Android 7
+- Network handovers ignore loss and capability callbacks from a replaced network, keep the new upstream on make-before-break switches, and cancel a pending reload when the new network is lost
+
+### Fixed
+- ZIP extraction rejects path traversal entries, enforces entry count and total size limits, creates missing nested directories, and no longer removes an existing non-file target when archiving fails; WebDAV downloads and backup restore use the same bounded archive copy
+- DNS-over-HTTPS replies are read with a hard 65,535-byte limit before buffering
+- The QR scanner no longer binds the camera after its preview has been disposed
+- WebDAV passwords and password settings dialogs are masked
+- The quick-connect workflow flag is reset after a finished run, and the widget and quick-settings tile read session state consistently
+- Version comparison in the update checker uses arbitrary-precision numbers so date-like version tags cannot overflow
+
+### Under the hood
+- Version 2.0.0 (2000)
+- Updated `libpsiphon-tunnel-core.so` and `liblyrebird.so` to the Aether 2.5.4 release builds (same pinned commits `83aa73b9` and `fc105a03`, Go 1.26.12), refreshed the bundled Psiphon server list (published 2026-12-28, 428 servers) and pointed its source at the dual-stack S3 endpoint
+- Added unit tests for bounded input, ZIP safety, daemon reachability, environment entry matching, asset file names, upstream network tracking, DNS bootstrap and wire validation, per-app proxy rules and view model, root-mode config and DNS rules, search scope, group selection and version comparison
+
+## Install
+
+1. Download the APK for your architecture (`arm64-v8a` fits most modern phones).
+2. Allow installs from unknown sources for the app you downloaded with.
+3. Install. An existing ArasClient is upgraded in place: the signing key has not changed.
+
+The in-app updater downloads these same files, so a release without its assets
+leaves people on the old version until they are attached.
+
+## Build information
+
+| | |
+|---|---|
+| versionName | `2.0.0` |
+| versionCode | `2000` (per-ABI builds use +1..+4) |
+| commit | `08db6e954c232cb6e5bd8981bdfbe51933dd575b` |
+| tag | `v2.0.0` |
+| xray core | `ArasTey/xray-core@b3c9a4e487d0113ebb715c3faf176690f31db71b` |
+| core bindings | `ArasTey/AndroidLibXrayLite@15ae2f7b742f1e5ba2cb04fa840905c60db97061` |
+| core AAR SHA-256 | `ebd7bd4ce00ba0a4d23e94ec40c84920e4b2c076bd298112cec91a741f935e27` |
+| Go / JDK / NDK | `1.27` / `17` / `27.2.12479018` |
+| signing certificate | `3b2a6fa9c328d002ff737976a7b384423ad844346927d208052bb49ed920b5ba` |
+| build | local Gradle release build |
+
+## Checksums
+
+```
+8dbbbd69e2e24592b932769da86026b474093bfe5f98078adf1d672df9728bf7  ArasClient_2.0.0_arm64-v8a.apk
+0bdc2488e13aa435632d3b2a0379132160755fac85ee161d8e64c0f0a620f15c  ArasClient_2.0.0_armeabi-v7a.apk
+fbc016c3d31870bb5cdc0af9215b8372c1eef9dadbd6310fe27b28e99e9aa106  ArasClient_2.0.0_x86_64.apk
+b9d3b4aaaf164e24a58514090c2fdc54ad217ec6cece60ee81611c32a8c27933  ArasClient_2.0.0_x86.apk
+621db40e4a5e3a4da6c930afe43e0998192e656c6db7e9d25db4b855d60c9da7  ArasClient_2.0.0_universal.apk
+```
+
+
 ### ArasClient 1.9.6 (Stable)
 - Tag: `v1.9.6`
 - تاریخ انتشار: 2026-12-25T20:26:34Z
@@ -780,67 +864,6 @@ ec130a5173d2ec7fdaaad4e1fb0b1f85729703947633a6e7a2b92c4d8e860ddf  ArasClient_1.9
 72f7d4bc6645d4cf06980b42a256dd3a5bc46f6aaf29b849d1d8cc31b5edf8ca  ArasClient_1.9.3-beta_x86.apk
 8648643883ccb911dab81e998a2c8922f748f41263223aa0e74927ced9c0da2c  ArasClient_1.9.3-beta_universal.apk
 ```
-
-
-### ArasClient 1.9.2 (Stable)
-- Tag: `v1.9.2`
-- تاریخ انتشار: 2026-12-12T16:31:20Z
-- صفحه رسمی: https://github.com/ArasTey/ArasClient/releases/tag/v1.9.2
-- APKهای ARM64:
-  - [ArasClient_1.9.2_arm64-v8a.apk](https://github.com/ArasTey/ArasClient/releases/download/v1.9.2/ArasClient_1.9.2_arm64-v8a.apk)
-
-**یادداشت توسعه‌دهنده:**
-# ArasClient 1.9.2
-
-These APKs were compiled and signed by this workflow run, from the
-pinned sources — not copied off a developer machine. Take the file
-that matches your phone; the universal build installs anywhere and is
-the largest.
-
-## What changed
-
-Since `v1.9.1`:
-
-
-### New
-- Aether 2.4 settings now survive import, editing and export instead of being dropped: Zero Trust enrolment, organization gateway, core route block/direct lists, upstream proxy, keepalive and startup/validation/reconnect timers, data-check and profile-retry switches, QUIC v2, gateway TLS pinning, resource profile and SO_MARK
-
-### Fixed
-- The Asset screen still pointed its geosite/geoip downloads at the inactive Iran rules source, so a fresh fetch could pull stale tables. It now defaults to FDeghy/Iran-v2ray-rules, and installs carrying a saved source that no longer exists are moved to it automatically.
-
-
-## Install
-
-1. Download the APK for your architecture (`arm64-v8a` fits most modern phones).
-2. Allow installs from unknown sources for the app you downloaded with.
-3. Install. An existing ArasClient is upgraded in place: the signing key has not changed.
-
-The in-app updater downloads these same files, so a release without
-its assets leaves people on the old version until they are attached.
-
-## Build information
-
-| | |
-|---|---|
-| versionName | `1.9.2` |
-| versionCode | `1902` (per-ABI builds use +1..+4) |
-| commit | `1917e93989a51d96f06a41d5da6e4121d4a1bf79` |
-| xray core | `ArasTey/xray-core@aras-core-26.12.1` |
-| core bindings | `ArasTey/AndroidLibXrayLite@33f200abc13762b5c79a11597f2273fdef1d21e7` |
-| Go / JDK / NDK | `1.27` / `17` / `27.2.12479018` |
-| signing certificate | `3b2a6fa9c328d002ff737976a7b384423ad844346927d208052bb49ed920b5ba` |
-| build run | [48997033335](https://github.com/ArasTey/ArasClient/actions/runs/48997033335) |
-
-## Checksums
-
-```
-1acc1e78c913857b7cfaebf519497f325da8fd9a33773a14214f16a8fb62ba98  ArasClient_1.9.2_arm64-v8a.apk
-c0d4133769e0ac66e1914fe9f3a252e8272ec6e8b9984468a19c2a0156790af7  ArasClient_1.9.2_armeabi-v7a.apk
-cac72da5033f5b81b0fc8e84638ba4ef2a9eabba37fbbb2d36f4a3b5f3289073  ArasClient_1.9.2_x86_64.apk
-d2f676d61908a5ea9c1665dc5d3fe3e7b7455ba9bff538babfc3ae4727fac17b  ArasClient_1.9.2_x86.apk
-d14412ef4f9b85dce869a43744ff1b3d8f15bb5bc61b483fe6d5957d7b4b390e  ArasClient_1.9.2_universal.apk
-```
-
 
 
 ## Shroudly — `umutxyp/Shroudly`
@@ -1351,5 +1374,8 @@ menu UI improved
 - Shroudly — `v2.7.22` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.22
 - Shroudly — `v2.7.26` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.26
 - Shroudly — `v2.7.24` — Stable — https://github.com/umutxyp/Shroudly/releases/tag/v2.7.24
+- PattNG — `2.4.9-P88` — Stable — https://github.com/patterniha/PattNG/releases/tag/2.4.9-P88
+- Exclave — `0.17.87-beta.1` — Pre-release — https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.87-beta.1
+- ArasClient — `v2.0.0` — Stable — https://github.com/ArasTey/ArasClient/releases/tag/v2.0.0
 
 برای ثبت آگاهی، پس از اعلام کاربر «متوجه شدم»، مورد مربوط باید از `state/pending_ack.json` حذف شود. تا پیش از آن، موارد pending در گزارش‌های بعدی تکرار می‌شوند.

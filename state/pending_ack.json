@@ -1206,5 +1206,29 @@
     "url": "https://github.com/umutxyp/Shroudly/releases/tag/v2.7.24",
     "first_seen": "2026-12-29T17:28:52.837022+00:00",
     "prerelease": false
+  },
+  "patterniha/PattNG@2.4.9-P88": {
+    "app": "PattNG",
+    "repo": "patterniha/PattNG",
+    "tag": "2.4.9-P88",
+    "url": "https://github.com/patterniha/PattNG/releases/tag/2.4.9-P88",
+    "first_seen": "2026-12-31T17:26:49.181307+00:00",
+    "prerelease": false
+  },
+  "ExclaveNetwork/Exclave@0.17.87-beta.1": {
+    "app": "Exclave",
+    "repo": "ExclaveNetwork/Exclave",
+    "tag": "0.17.87-beta.1",
+    "url": "https://github.com/ExclaveNetwork/Exclave/releases/tag/0.17.87-beta.1",
+    "first_seen": "2026-12-31T17:26:51.102648+00:00",
+    "prerelease": true
+  },
+  "ArasTey/ArasClient@v2.0.0": {
+    "app": "ArasClient",
+    "repo": "ArasTey/ArasClient",
+    "tag": "v2.0.0",
+    "url": "https://github.com/ArasTey/ArasClient/releases/tag/v2.0.0",
+    "first_seen": "2026-12-31T17:26:51.830823+00:00",
+    "prerelease": false
   }
 }
